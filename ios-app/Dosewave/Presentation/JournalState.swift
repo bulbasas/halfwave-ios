@@ -6,6 +6,37 @@ struct TrainingSlot: Codable, Hashable {
     var durationMinutes: Int
 }
 
+/// What the person had chosen for Apple Health before switching it off altogether.
+struct HealthChoices: Codable, Hashable {
+    var workouts: Bool
+    var caffeine: Bool
+    var nutrients: Bool
+    var medications: Bool
+}
+
+extension UserSettings {
+    /// The single Apple Health switch. Off stops reading and writing; entries already imported stay until they are erased.
+    var usesHealth: Bool {
+        get { healthPaused == nil }
+        set {
+            if newValue, let kept = healthPaused {
+                useHealthWorkouts = kept.workouts
+                importHealthCaffeine = kept.caffeine
+                writeNutrientsToHealth = kept.nutrients
+                importHealthMedications = kept.medications
+                healthPaused = nil
+            } else if !newValue, healthPaused == nil {
+                healthPaused = HealthChoices(workouts: useHealthWorkouts, caffeine: importHealthCaffeine,
+                                             nutrients: writeNutrientsToHealth, medications: importHealthMedications)
+                useHealthWorkouts = false
+                importHealthCaffeine = false
+                writeNutrientsToHealth = false
+                importHealthMedications = false
+            }
+        }
+    }
+}
+
 struct UserSettings: Codable, Hashable {
     /// Manual bedtime — the fallback while Health has fewer than 3 nights or sleep import is off.
     var bedtimeMinutes = 23 * 60
@@ -21,6 +52,8 @@ struct UserSettings: Codable, Hashable {
     var importHealthCaffeine = true
     var writeNutrientsToHealth = false
     var importHealthMedications = false
+    /// One switch for everything Apple Health. Not nil = switched off: the four choices above are off and kept here for switching on again.
+    var healthPaused: HealthChoices?
     /// Health medication display name (lowercased) → product id.
     var medicationMap: [String: String] = [:]
     var manualMedicationKeys: Set<String>?
@@ -53,6 +86,7 @@ struct UserSettings: Codable, Hashable {
         importHealthCaffeine = try c.decodeIfPresent(Bool.self, forKey: .importHealthCaffeine) ?? d.importHealthCaffeine
         writeNutrientsToHealth = try c.decodeIfPresent(Bool.self, forKey: .writeNutrientsToHealth) ?? d.writeNutrientsToHealth
         importHealthMedications = try c.decodeIfPresent(Bool.self, forKey: .importHealthMedications) ?? d.importHealthMedications
+        healthPaused = try c.decodeIfPresent(HealthChoices.self, forKey: .healthPaused)
         medicationMap = try c.decodeIfPresent([String: String].self, forKey: .medicationMap) ?? d.medicationMap
         manualMedicationKeys = try c.decodeIfPresent(Set<String>.self, forKey: .manualMedicationKeys)
         claudeModel = try c.decodeIfPresent(String.self, forKey: .claudeModel) ?? d.claudeModel

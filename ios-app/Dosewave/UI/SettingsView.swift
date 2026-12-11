@@ -16,10 +16,16 @@ struct SettingsView: View {
                 medicationsSection
 
                 Section {
-                    Button("Connect Health") { Task { await model.connectHealth() } }
-                    Toggle("Workouts from Health", isOn: model.binding(\.settings.useHealthWorkouts))
-                    Toggle("Caffeine from other apps", isOn: model.binding(\.settings.importHealthCaffeine))
-                    Toggle("Write nutrients to Health", isOn: model.binding(\.settings.writeNutrientsToHealth))
+                    Toggle("Use Apple Health", isOn: model.binding(\.settings.usesHealth))
+                        .onChange(of: model.state.settings.usesHealth) { _, on in
+                            if on { Task { await model.connectHealth() } }
+                        }
+                    if model.state.settings.usesHealth {
+                        Button("Connect Health") { Task { await model.connectHealth() } }
+                        Toggle("Workouts from Health", isOn: model.binding(\.settings.useHealthWorkouts))
+                        Toggle("Caffeine from other apps", isOn: model.binding(\.settings.importHealthCaffeine))
+                        Toggle("Write nutrients to Health", isOn: model.binding(\.settings.writeNutrientsToHealth))
+                    }
                     Button("Erase Health data from Halfwave", role: .destructive) { confirmingErase = true }
                         .confirmationDialog("Remove imported entries, Health matches and derived data?", isPresented: $confirmingErase) {
                             Button("Erase Health data from Halfwave", role: .destructive) {
@@ -28,7 +34,9 @@ struct SettingsView: View {
                             Button("Cancel", role: .cancel) {}
                         }
                     if let msg = model.healthMessage { Text(msg).font(.subheadline).foregroundStyle(Theme.amber) }
-                } header: { Text("Apple Health") }
+                } header: { Text("Apple Health") } footer: {
+                    if !model.state.settings.usesHealth { Text("Halfwave does not read from or write to Health. Entries imported earlier stay until you erase them.") }
+                }
 
                 Section {
                     NavigationLink("Add a reminder") { ReminderEditor() }
@@ -121,7 +129,7 @@ struct SettingsView: View {
             }
             .pickerStyle(.segmented)
             // Never lock the switch on "Health": a state restored on an older iOS must be able to come back here.
-            .disabled(!model.health.medicationsSupported && !model.state.settings.importHealthMedications)
+            .disabled(!model.state.settings.usesHealth || (!model.health.medicationsSupported && !model.state.settings.importHealthMedications))
             if model.state.settings.importHealthMedications {
                 Button("Choose medications in Health") {
                     Task {

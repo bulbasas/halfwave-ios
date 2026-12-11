@@ -1633,6 +1633,22 @@
         }
       }
     },
+    "Halfwave does not read from or write to Health. Entries imported earlier stay until you erase them.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halfwave не читает «Здоровье» и не пишет в него. Импортированные раньше записи остаются, пока вы их не сотрёте."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Halfwave“ neskaito „Sveikatos“ ir į ją nerašo. Anksčiau importuoti įrašai lieka, kol juos ištrinsite."
+          }
+        }
+      }
+    },
     "Halfwave draws approximate curves from population averages. It is not a medical device and does not replace a doctor. Take medicines strictly as the label or your prescription says.": {
       "extractionState": "manual",
       "localizations": {
@@ -4280,6 +4296,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Didžiausias leidžiamas suvartojimo kiekis"
+          }
+        }
+      }
+    },
+    "Use Apple Health": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использовать Apple Health"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naudoti „Apple Health“"
           }
         }
       }

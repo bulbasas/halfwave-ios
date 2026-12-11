@@ -1112,5 +1112,13 @@
  "workout %@ · %@": {
   "ru": "тренировка %@ · %@",
   "lt": "treniruotė %@ · %@"
+ },
+ "Use Apple Health": {
+  "ru": "Использовать Apple Health",
+  "lt": "Naudoti „Apple Health“"
+ },
+ "Halfwave does not read from or write to Health. Entries imported earlier stay until you erase them.": {
+  "ru": "Halfwave не читает «Здоровье» и не пишет в него. Импортированные раньше записи остаются, пока вы их не сотрёте.",
+  "lt": "„Halfwave“ neskaito „Sveikatos“ ir į ją nerašo. Anksčiau importuoti įrašai lieka, kol juos ištrinsite."
  }
 }

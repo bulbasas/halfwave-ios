@@ -1,5 +1,5 @@
 # What .github/workflows/ios-testflight.yml runs: `cd ios-app && fastlane beta`. It builds the app with its widgets, signs both with the
-# distribution certificate of the team and sends the build to TestFlight.
+# distribution certificate of the team (type iOS Distribution) and sends the build to TestFlight.
 # Needs, from the GitHub environment "testflight": APPLE_TEAM_ID; ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (an App Store Connect API key, role App
 # Manager is enough); DIST_P12_PATH, DIST_P12_PASSWORD, DIST_CERT_ID (the certificate "Apple Distribution" with its private key, and its id).
 # WHAT_TO_TEST is optional.
@@ -33,7 +33,7 @@ platform :ios do
     TARGETS.each do |target, id|
       update_code_signing_settings(
         path: "Dosewave.xcodeproj", targets: [target], team_id: team, bundle_identifier: id,
-        use_automatic_signing: false, code_sign_identity: "Apple Distribution", profile_name: profiles[id],
+        use_automatic_signing: false, code_sign_identity: "iPhone Distribution", profile_name: profiles[id],
       )
     end
     # Every upload needs a build number of its own: the time in UTC.

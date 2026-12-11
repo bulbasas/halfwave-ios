@@ -1,0 +1,35 @@
+{
+  "id": "selenium",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-selenium",
+      "title": "Selenium – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Selenium is part of proteins involved in antioxidant defense. Chronic excess can damage nails and cause hair loss."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Hair and nail changes",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-selenium"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

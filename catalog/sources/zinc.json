@@ -1,0 +1,378 @@
+{
+  "id": "zinc",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "nih-ods-zinc-hp-2026",
+      "title": "Zinc – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "year": 2026,
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "40 mg/day (US UL, adults)",
+          "quote": "The Tolerable Upper Intake Level for zinc is 40 mg for adults"
+        },
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "19+ y: men 11 mg, women 8 mg (Table 1 row: age, male, female, pregnancy, lactation)",
+          "quote": "19+ years 11 mg 8 mg 11 mg 12 mg"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "nausea, vomiting, gastric distress, headache with high intakes",
+          "quote": "High zinc intakes can cause nausea, dizziness, headaches, gastric distress, vomiting, and loss of appetite"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.copper-deficiency",
+          "value": "≥50 mg/day for weeks inhibits copper absorption",
+          "quote": "Doses of 50 mg of zinc or more over a period of weeks can inhibit copper absorption"
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "phytates (grains, legumes) inhibit absorption (qualitative)",
+          "quote": "bind some minerals such as zinc in the intestine and form an insoluble complex that inhibits zinc absorption"
+        },
+        {
+          "path": "modifiers",
+          "topic": "modifiers",
+          "param": "modifiers",
+          "value": "iron ≥25 mg taken together lowers zinc absorption and plasma zinc",
+          "quote": "a substantial amount of iron (≥25 mg) at the same time as zinc supplements can reduce zinc absorption and plasma concentrations of zinc"
+        }
+      ]
+    },
+    {
+      "key": "scf-2003-zinc-ul",
+      "title": "Opinion of the Scientific Committee on Food on the Tolerable Upper Intake Level of Zinc (in: Tolerable Upper Intake Levels for Vitamins and Minerals, 2006)",
+      "publisher": "EU Scientific Committee on Food / EFSA NDA Panel",
+      "year": 2006,
+      "type": "regulator",
+      "url": "https://www.efsa.europa.eu/sites/default/files/efsa_rep/blobserver_assets/ndatolerableuil.pdf",
+      "doi": null,
+      "pages": "191–202 (zinc chapter, printed pagination of the compendium)",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "EU UL 25 mg/day (adults, incl. pregnancy/lactation)",
+          "quote": "An UL of 25 mg/day is recommended."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.acute-gi",
+          "value": "acute toxicity: nausea, vomiting, epigastric pain, cramps, diarrhoea",
+          "quote": "Symptoms of acute zinc toxicity include nausea, vomiting, epigastric pain, abdominal cramps and diarrhoea."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.acute-gi",
+          "value": "emetic dose 225–450 mg zinc",
+          "quote": "Fosmire (1990) estimated that an emetic dose of zinc corresponds to 225-450 mg."
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "common single-nutrient supplement 30 mg (range 15–50 mg); multis 10–15 mg",
+          "quote": "Zinc content in the most common single nutrient supplements on the market is 30 mg per capsule, range 15-50 mg"
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "phytate complexes prevent absorption",
+          "quote": "Ligands, such as phytate, form insoluble complexes with zinc and prevent absorption."
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "whole-body zinc turnover: fast pool t½ 12.5 days, slow pool ~300 days (not plasma)",
+          "quote": "The initial rapid phase has a half-life in humans of 12.5 days and the slower pool turns over with a half-life of approximately 300 days"
+        }
+      ]
+    },
+    {
+      "key": "emc-solvazinc-45-smpc-2023",
+      "title": "Solvazinc 45mg Effervescent Tablets – Summary of Product Characteristics (UK)",
+      "publisher": "Galen Limited, via electronic medicines compendium (emc)",
+      "year": 2023,
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/4930/smpc",
+      "doi": null,
+      "supports": [
+        {
+          "path": "unitConversions",
+          "topic": "unitConversions",
+          "param": "unitConversions",
+          "value": "125 mg zinc sulfate monohydrate = 45 mg elemental zinc",
+          "quote": "Each tablet contains 45mg of elemental zinc (equivalent to 125mg of zinc sulfate monohydrate)."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "label: taken after meals",
+          "quote": "Adults: One tablet, dissolved in water, once to three times daily after meals."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "abdominal pain, dyspepsia, nausea, vomiting, diarrhoea, gastritis",
+          "quote": "Zinc salts may cause abdominal pain, dyspepsia, nausea, vomiting, diarrhoea, gastric irritation and gastritis."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.copper-deficiency",
+          "value": "copper depletion, greater with long-term use",
+          "quote": "Zinc may interfere with the absorption of copper, leading to reduced copper levels, and potentially copper deficiency."
+        }
+      ]
+    },
+    {
+      "key": "pecoud-1975-zinc-food",
+      "title": "Effect of foodstuffs on the absorption of zinc sulfate",
+      "publisher": "Clinical Pharmacology & Therapeutics (Pécoud A, Donzel P, Schelling JL)",
+      "year": 1975,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1091398/",
+      "doi": "10.1002/cpt1975174469",
+      "supports": [
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "dairy and brown bread lower peak serum zinc (not quantified in abstract)",
+          "quote": "Dairy products (milk and cheese) and brown bread decreased zinc absorption, as indicated by a significant drop in peak serum zinc levels."
+        },
+        {
+          "path": "modifiers",
+          "topic": "modifiers",
+          "param": "modifiers",
+          "value": "coffee may inhibit absorption",
+          "quote": "Coffee also seems to inhibit zinc absorption."
+        }
+      ]
+    },
+    {
+      "key": "tran-2004-zinc-dose-absorption",
+      "title": "Zinc absorption as a function of the dose of zinc sulfate in aqueous solution",
+      "publisher": "American Journal of Clinical Nutrition (Tran CD et al.)",
+      "year": 2004,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15585770/",
+      "doi": "10.1093/ajcn/80.6.1570",
+      "supports": [
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "saturable (Hill) absorption, max ~13 mg absorbed",
+          "quote": "Parameter estimation by nonlinear regression predicted a maximum zinc absorption of 13 mg for larger doses."
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "diminishing returns above 20 mg",
+          "quote": "Increases in aqueous zinc doses >20 mg result in relatively small and progressively diminishing increases in AZ postabsorptively in healthy adults."
+        }
+      ]
+    },
+    {
+      "key": "henderson-1996-zinc-tolerance",
+      "title": "Use of zinc tolerance test and 24-hour urinary zinc content to assess oral zinc absorption",
+      "publisher": "Journal of the American College of Nutrition (Henderson LM et al.)",
+      "year": 1996,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632120/",
+      "doi": "10.1080/07315724.1996.10718568",
+      "supports": [
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "plasma zinc AUC linear 10–50 mg, then plateaus",
+          "quote": "The area under the plasma zinc concentration versus time curve (PZAUC) increased linearly with doses between 10 and 50 mg, then flattened out."
+        }
+      ]
+    },
+    {
+      "key": "oksel-1996-zinc-tolerance-children",
+      "title": "Zinc tolerance test patterns in normal children and in moderate and severe zinc deficiency states",
+      "publisher": "Indian Journal of Pediatrics (Oksel F et al.)",
+      "year": 1996,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10830035/",
+      "doi": "10.1007/BF02730813",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "children, 25 mg Zn: plasma zinc higher at 2 h than at 4 h (only 0/2/4 h sampled)",
+          "quote": "but lower than the mean level found at the 2nd hour"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "still above fasting level at 4 h",
+          "quote": "The mean plasma zinc level at the 4th hour was found higher than the mean fasting plasma zinc level"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "scf-2003-zinc-ul"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "oksel-1996-zinc-tolerance-children"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "oksel-1996-zinc-tolerance-children"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-zinc-hp-2026",
+        "scf-2003-zinc-ul",
+        "pecoud-1975-zinc-food"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "tran-2004-zinc-dose-absorption",
+        "henderson-1996-zinc-tolerance"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "tran-2004-zinc-dose-absorption",
+        "henderson-1996-zinc-tolerance"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-zinc-hp-2026",
+        "scf-2003-zinc-ul"
+      ]
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "rda": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-zinc-hp-2026"
+      ]
+    },
+    "effects.nausea.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "scf-2003-zinc-ul"
+      ]
+    },
+    "effects.nausea.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "scf-2003-zinc-ul"
+      ]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "pecoud-1975-zinc-food"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "pecoud-1975-zinc-food"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "acute GI upset (nausea, vomiting, epigastric pain, cramps, diarrhoea)",
+      "doseFrom": "'high intakes' (ODS); emetic dose estimated at 225–450 mg zinc (SCF citing Fosmire 1990); SmPC lists GI effects at therapeutic doses (45 mg tablets)",
+      "onset": null,
+      "duration": null,
+      "modifiers": "the SmPC directs dosing after meals; no opened source quantifies how much worse it is on an empty stomach",
+      "sourceKey": "scf-2003-zinc-ul"
+    },
+    {
+      "name": "copper depletion / copper deficiency (chronic)",
+      "doseFrom": "≥50 mg/day",
+      "onset": "over a period of weeks",
+      "duration": null,
+      "sourceKey": "nih-ods-zinc-hp-2026"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "limits.upperPerDay",
+      "catalog": 40,
+      "source": "EU UL is 25 mg/day (SCF 2003: NOAEL 50 mg/day with an uncertainty factor of 2), versus the US UL of 40 mg/day (ODS) that the catalog uses. EU vs US difference.",
+      "sourceKey": "scf-2003-zinc-ul",
+      "path": "limits.upperPerDay"
+    },
+    {
+      "param": "limits.maxSingle",
+      "catalog": 40,
+      "source": "No opened source states a single-dose maximum. 40 mg equals the US daily UL and exceeds the EU daily UL of 25 mg.",
+      "sourceKey": "scf-2003-zinc-ul",
+      "path": "limits.maxSingle"
+    }
+  ],
+  "notes": "Plasma PK is the weakest part. No adult source opened here states a plasma-zinc tmax or half-life. The only time-course data is a children's tolerance test (Oksel 1996, 25 mg, samples at 0/2/4 h only): higher at 2 h than at 4 h, still above fasting at 4 h. The catalog's tmaxH 2.5 h, halfLifeH 4 h and the note 'returns to baseline within ~8 h' are therefore unsourced (not contradicted). Absorption saturates: absorbed zinc plateaus above ~20 mg (Tran 2004) and plasma AUC flattens above 50 mg (Henderson 1996). This supports a saturating dose curve. Food effect is qualitative only (Pécoud 1975: dairy and brown bread lower peak serum zinc; phytate per ODS/SCF), so fMultiplier 0.7 has no numeric source. No source gives onset or duration for zinc nausea. RDA 11 mg is the men's value (women 8 mg). Whole-body zinc turnover (12.5 d / 300 d) is a body-store figure and should not be read as plasma half-life. Dropped: Wegmüller 2014 J Nutr (opened; fasting fractional absorption by salt form, which none of the catalog parameters need); Gandia 2007 (abstract has no Tmax value); ODS Zinc via curl/WebFetch (403 Cloudflare), then opened in a real browser instead; EFSA 2014 zinc DRV on PMC (abstract only, no UL statement). Also dropped: Henderson 1995 JPEN (intragastric pH; no timing data in abstract); Rosa 2011 (gastric-bypass population); EFSA UL summary tables v11 2025 (opened; zinc row not quotable from table layout, so the SCF chapter was used instead).",
+  "longQuotes": []
+}

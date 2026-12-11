@@ -1,0 +1,134 @@
+{
+  "id": "collagen",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "iwai-peptides",
+      "title": "Identification of food-derived collagen peptides in human blood after oral ingestion of gelatin hydrolysates",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16076145/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Hydroxyproline-containing peptides peaked at 1–2 h. Concentrations had fallen by about half at 4 h."
+        }
+      ]
+    },
+    {
+      "key": "activity-knee-pain",
+      "title": "The influence of specific bioactive collagen peptides on knee joint discomfort in young physically active adults",
+      "publisher": "PubMed",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33562729/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "A specific preparation was studied for 12 weeks in active young adults with exercise-related knee pain."
+        }
+      ]
+    },
+    {
+      "key": "fish-allergy-guide",
+      "title": "Allergy to Fish: The Facts",
+      "publisher": "Anaphylaxis UK",
+      "type": "factsheet",
+      "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2025/09/Fish-2022-v10-neffy-update-25.pdf",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Fish gelatin can cause serious allergic reactions."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "derived",
+      "sources": [
+        "iwai-peptides"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "iwai-peptides"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "effects.peptide-availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "effects.peptide-availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "iwai-peptides"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Allergy to fish collagen",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "fish-allergy-guide"
+    }
+  ],
+  "contradictions": [],
+  "notes": "Peptide appearance in blood and knee symptoms are different outcomes. A case report also identified fish collagen in a gummy candy as a trigger of anaphylaxis (https://pubmed.ncbi.nlm.nih.gov/31262631/).",
+  "longQuotes": []
+}

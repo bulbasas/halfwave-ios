@@ -1,0 +1,1116 @@
+{
+ "%@ · %@ · Estimated peak: %@": {
+  "ru": "%@ · %@ · Расчётный пик: %@",
+  "lt": "%@ · %@ · Numatoma viršūnė: %@"
+ },
+ "%@ · Days logged: %@ of 7 · Known total: %@": {
+  "ru": "%@ · Дней с записями: %@ из 7 · Известная сумма: %@",
+  "lt": "%@ · Dienos su įrašais: %@ iš 7 · Žinoma suma: %@"
+ },
+ "%@ · Entries: %@": {
+  "ru": "%@ · Записей: %@",
+  "lt": "%@ · Įrašų skaičius: %@"
+ },
+ "%@ · Number of products: %@": {
+  "ru": "%@ · Число продуктов: %@",
+  "lt": "%@ · Produktų skaičius: %@"
+ },
+ "%@ · we couldn’t estimate the buildup": {
+  "ru": "%@ · не удалось оценить накопление",
+  "lt": "%@ · nepavyko įvertinti kaupimosi"
+ },
+ "%lld nights": {
+  "en": {
+   "one": "%lld night",
+   "other": "%lld nights"
+  },
+  "ru": {
+   "one": "%lld ночь",
+   "few": "%lld ночи",
+   "many": "%lld ночей",
+   "other": "%lld ночи"
+  },
+  "lt": {
+   "one": "%lld naktis",
+   "few": "%lld naktys",
+   "many": "%lld nakties",
+   "other": "%lld naktų"
+  }
+ },
+ "1 serving": {
+  "ru": "1 порция",
+  "lt": "1 porcija"
+ },
+ "7 days ending %@": {
+  "ru": "7 дней по %@ включительно",
+  "lt": "7 dienos iki %@ imtinai"
+ },
+ "Acceptable daily intake": {
+  "ru": "Допустимое суточное потребление",
+  "lt": "Leidžiamoji paros dozė"
+ },
+ "Active ingredient amount": {
+  "ru": "Количество действующего вещества",
+  "lt": "Veikliosios medžiagos kiekis"
+ },
+ "Add a reminder": {
+  "ru": "Добавить напоминание",
+  "lt": "Pridėti priminimą"
+ },
+ "Add a substance": {
+  "ru": "Добавить вещество",
+  "lt": "Pridėti medžiagą"
+ },
+ "Add an entry": {
+  "ru": "Добавить запись",
+  "lt": "Pridėti įrašą"
+ },
+ "Add an observation": {
+  "ru": "Добавить наблюдение",
+  "lt": "Pridėti pastebėjimą"
+ },
+ "Alcohol by volume (%)": {
+  "ru": "Крепость (% об.)",
+  "lt": "Alkoholio kiekis (tūrio %)"
+ },
+ "All entries": {
+  "ru": "Все записи",
+  "lt": "Visi įrašai"
+ },
+ "Amount": {
+  "ru": "Количество",
+  "lt": "Kiekis"
+ },
+ "Amount per serving": {
+  "ru": "Количество в порции",
+  "lt": "Kiekis porcijoje"
+ },
+ "Amount unknown": {
+  "ru": "Количество неизвестно",
+  "lt": "Kiekis nežinomas"
+ },
+ "Anthropic will read the ingredients in this photo. Avoid labels showing your name or prescription details. Saving the product keeps it in your private journal.": {
+  "ru": "Anthropic обработает фото, чтобы распознать состав. Оставьте за кадром имя и сведения из рецепта. Сохранённый продукт будет виден только в вашем личном дневнике.",
+  "lt": "„Anthropic“ apdoros nuotrauką, kad atpažintų sudedamąsias dalis. Pasirūpinkite, kad nesimatytų jūsų vardo ar recepto duomenų. Išsaugotas produktas bus matomas tik jūsų asmeniniame dienoraštyje."
+ },
+ "Based on these entries": {
+  "ru": "Какие записи учтены",
+  "lt": "Įrašai, kuriais remtasi"
+ },
+ "Bedtime": {
+  "ru": "Отбой",
+  "lt": "Miego laikas"
+ },
+ "Blend of %@ — the share of each part isn't stated": {
+  "ru": "Смесь %@ — доли компонентов не указаны",
+  "lt": "Mišinys %@ – komponentų dalys nenurodytos"
+ },
+ "Brand": {
+  "ru": "Бренд",
+  "lt": "Prekės ženklas"
+ },
+ "Browse": {
+  "ru": "Каталог",
+  "lt": "Katalogas"
+ },
+ "Caffeine from other apps": {
+  "ru": "Кофеин из других приложений",
+  "lt": "Kofeinas iš kitų programėlių"
+ },
+ "Calendar": {
+  "ru": "Календарь",
+  "lt": "Kalendorius"
+ },
+ "Camera": {
+  "ru": "Камера",
+  "lt": "Kamera"
+ },
+ "Cancel": {
+  "ru": "Отмена",
+  "lt": "Atšaukti"
+ },
+ "Cancel photo": {
+  "ru": "Убрать фото",
+  "lt": "Pašalinti nuotrauką"
+ },
+ "Capsule": {
+  "ru": "Капсула",
+  "lt": "Kapsulė"
+ },
+ "Check the composition against the label.": {
+  "ru": "Сверьте состав с этикеткой.",
+  "lt": "Patikrinkite sudėtį pagal etiketę."
+ },
+ "Check the strength against the pack.": {
+  "ru": "Проверьте дозировку по упаковке.",
+  "lt": "Patikrinkite stiprumą pagal pakuotę."
+ },
+ "Check this ingredient against the label.": {
+  "ru": "Сверьте этот компонент с этикеткой.",
+  "lt": "Patikrinkite šią sudedamąją dalį pagal etiketę."
+ },
+ "Check your medicine label or prescription.": {
+  "ru": "Обратитесь к инструкции по применению лекарства или к назначению врача.",
+  "lt": "Žr. vaisto pakuotės lapelį arba gydytojo paskyrimą."
+ },
+ "Check your medicine label or prescription. You can still record what you took.": {
+  "ru": "Сверьтесь с инструкцией к лекарству или назначением врача. Вы можете записать фактический приём.",
+  "lt": "Patikrinkite vaisto pakuotės lapelį arba gydytojo paskyrimą. Galite įrašyti, ką vartojote."
+ },
+ "Choose a substance": {
+  "ru": "Выберите вещество",
+  "lt": "Pasirinkite medžiagą"
+ },
+ "Choose medications in Health": {
+  "ru": "Выбрать лекарства в «Здоровье»",
+  "lt": "Pasirinkti vaistus „Sveikatoje“"
+ },
+ "Close": {
+  "ru": "Закрыть",
+  "lt": "Uždaryti"
+ },
+ "Combination notes": {
+  "ru": "Сведения о сочетаниях",
+  "lt": "Informacija apie derinius"
+ },
+ "Compare with": {
+  "ru": "Сравнить с",
+  "lt": "Palyginti su"
+ },
+ "Compound mass": {
+  "ru": "Масса соединения",
+  "lt": "Junginio masė"
+ },
+ "Confirm": {
+  "ru": "Подтвердить",
+  "lt": "Patvirtinti"
+ },
+ "Connect Health": {
+  "ru": "Подключить «Здоровье»",
+  "lt": "Prijungti „Sveikatą“"
+ },
+ "Could not clear the previous widget snapshot.": {
+  "ru": "Не удалось очистить прежние данные виджета.",
+  "lt": "Nepavyko pašalinti ankstesnių valdiklio duomenų."
+ },
+ "Could not erase all Health data. Try again.": {
+  "ru": "Не удалось стереть все данные «Здоровья». Попробуйте ещё раз.",
+  "lt": "Nepavyko ištrinti visų „Sveikatos“ duomenų. Bandykite dar kartą."
+ },
+ "Could not restore the journal.": {
+  "ru": "Не удалось восстановить дневник.",
+  "lt": "Nepavyko atkurti dienoraščio."
+ },
+ "Could not save your changes.": {
+  "ru": "Не удалось сохранить изменения.",
+  "lt": "Nepavyko išsaugoti pakeitimų."
+ },
+ "Could not schedule the notification.": {
+  "ru": "Не удалось запланировать уведомление.",
+  "lt": "Nepavyko suplanuoti pranešimo."
+ },
+ "Couldn't connect Health: %@": {
+  "ru": "Не удалось подключить «Здоровье»: %@",
+  "lt": "Nepavyko prijungti „Sveikatos“: %@"
+ },
+ "Couldn't import: %@": {
+  "ru": "Не удалось импортировать: %@",
+  "lt": "Nepavyko importuoti: %@"
+ },
+ "Couldn't prepare the photo.": {
+  "ru": "Не удалось подготовить фото.",
+  "lt": "Nepavyko paruošti nuotraukos."
+ },
+ "Create a product": {
+  "ru": "Создать продукт",
+  "lt": "Sukurti produktą"
+ },
+ "Cup": {
+  "ru": "Чашка",
+  "lt": "Puodelis"
+ },
+ "Data": {
+  "ru": "Данные",
+  "lt": "Duomenys"
+ },
+ "Date": {
+  "ru": "Дата",
+  "lt": "Data"
+ },
+ "Days with entries: %@ of 7": {
+  "ru": "Дней с записями: %@ из 7",
+  "lt": "Dienos su įrašais: %@ iš 7"
+ },
+ "Delete": {
+  "ru": "Удалить",
+  "lt": "Ištrinti"
+ },
+ "Delete entry?": {
+  "ru": "Удалить запись?",
+  "lt": "Ištrinti įrašą?"
+ },
+ "Delete web account": {
+  "ru": "Удалить учётную запись веб-приложения",
+  "lt": "Ištrinti žiniatinklio programos paskyrą"
+ },
+ "Don't count": {
+  "ru": "Не учитывать",
+  "lt": "Neįskaičiuoti"
+ },
+ "Done": {
+  "ru": "Готово",
+  "lt": "Atlikta"
+ },
+ "Doses per day · %@": {
+  "ru": "Число доз в сутки · %@",
+  "lt": "Dozių per parą · %@"
+ },
+ "Drop": {
+  "ru": "Капля",
+  "lt": "Lašas"
+ },
+ "Duration (minutes)": {
+  "ru": "Длительность (минуты)",
+  "lt": "Trukmė (minutėmis)"
+ },
+ "Edit entry": {
+  "ru": "Изменить запись",
+  "lt": "Redaguoti įrašą"
+ },
+ "Edit this entry in Apple Health.": {
+  "ru": "Эту запись можно исправить в приложении «Здоровье».",
+  "lt": "Šį įrašą galite pataisyti programoje „Sveikata“."
+ },
+ "Energy & focus": {
+  "ru": "Энергия и внимание",
+  "lt": "Energija ir dėmesys"
+ },
+ "Enter the strength shown on the pack.": {
+  "ru": "Введите дозировку, указанную на упаковке.",
+  "lt": "Įrašykite ant pakuotės nurodytą stiprumą."
+ },
+ "Entries partly or fully excluded from the chart": {
+  "ru": "Записи, учтённые в графике лишь частично или пропущенные",
+  "lt": "Įrašai, kurių duomenys į grafiką įtraukti tik iš dalies arba neįtraukti"
+ },
+ "Entries per day": {
+  "ru": "Записей за день",
+  "lt": "Įrašai per dieną"
+ },
+ "Entries with unknown amounts: %@": {
+  "ru": "Записей с неизвестным количеством: %@",
+  "lt": "Įrašai, kuriuose kiekis nežinomas: %@"
+ },
+ "Entries: %@": {
+  "ru": "Записей: %@",
+  "lt": "Įrašų skaičius: %@"
+ },
+ "Entry saved. Amount unknown.": {
+  "ru": "Запись сохранена. Количество неизвестно.",
+  "lt": "Įrašas išsaugotas. Kiekis nežinomas."
+ },
+ "Erase Health data from Halfwave": {
+  "ru": "Стереть данные «Здоровья» из Halfwave",
+  "lt": "Ištrinti „Sveikatos“ duomenis iš „Halfwave“"
+ },
+ "Estimated effects": {
+  "ru": "Ожидаемые эффекты",
+  "lt": "Numatomas poveikis"
+ },
+ "Estimated effects from your journal.": {
+  "ru": "Ожидаемые эффекты по записям дневника.",
+  "lt": "Pagal dienoraščio įrašus numatomas poveikis."
+ },
+ "Estimates use population averages. Your experience may differ.": {
+  "ru": "Оценки основаны на средних данных. Ваша реакция может отличаться.",
+  "lt": "Įverčiai pagrįsti populiacijos vidurkiais. Jūsų savijauta gali skirtis."
+ },
+ "Evidence & sources": {
+  "ru": "Данные исследований и источники",
+  "lt": "Tyrimų duomenys ir šaltiniai"
+ },
+ "Evidence is limited": {
+  "ru": "Данных исследований мало",
+  "lt": "Tyrimų duomenų nedaug"
+ },
+ "Exact match": {
+  "ru": "Совпадение точное",
+  "lt": "Tikslus atitikmuo"
+ },
+ "Example curves": {
+  "ru": "Примеры кривых",
+  "lt": "Kreivių pavyzdžiai"
+ },
+ "Example day": {
+  "ru": "Пример дня",
+  "lt": "Dienos pavyzdys"
+ },
+ "Example entries are separate from your journal.": {
+  "ru": "Эти записи не попадут в ваш дневник.",
+  "lt": "Pavyzdžio įrašai rodomi atskirai nuo jūsų dienoraščio."
+ },
+ "Find in library": {
+  "ru": "Найти в библиотеке",
+  "lt": "Rasti bibliotekoje"
+ },
+ "Find something else": {
+  "ru": "Найти другой продукт",
+  "lt": "Rasti kitą produktą"
+ },
+ "Find your usual bedtime on the chart.": {
+  "ru": "Найдите на графике время, когда обычно ложитесь спать.",
+  "lt": "Grafike raskite laiką, kada paprastai einate miegoti."
+ },
+ "Flame": {
+  "ru": "Пламя",
+  "lt": "Liepsna"
+ },
+ "Food & drink": {
+  "ru": "Еда и напитки",
+  "lt": "Maistas ir gėrimai"
+ },
+ "Found in the library": {
+  "ru": "Нашлось в библиотеке",
+  "lt": "Rasta bibliotekoje"
+ },
+ "From photos": {
+  "ru": "Из галереи",
+  "lt": "Iš galerijos"
+ },
+ "Halfwave data": {
+  "ru": "Данные Halfwave",
+  "lt": "„Halfwave“ duomenys"
+ },
+ "Halfwave draws approximate curves from population averages. It is not a medical device and does not replace a doctor. Take medicines strictly as the label or your prescription says.": {
+  "ru": "Halfwave строит ориентировочные кривые по усреднённым данным. Приложение не является медицинским изделием и не заменяет консультацию врача. Принимайте лекарства согласно инструкции или назначению врача.",
+  "lt": "„Halfwave“ braižo apytiksles kreives pagal populiacijos vidurkius. Programėlė nėra medicinos priemonė ir nepakeičia gydytojo konsultacijos. Vaistus vartokite pagal pakuotės lapelį arba gydytojo nurodymus."
+ },
+ "Halfwave follows the iPhone's language. To use another one just for Halfwave, tap above and choose Language.": {
+  "ru": "Halfwave использует язык iPhone. Чтобы сменить язык только для Halfwave, нажмите строку выше и выберите «Язык».",
+  "lt": "„Halfwave“ naudoja „iPhone“ kalbą. Norėdami pakeisti tik programėlės kalbą, palieskite eilutę viršuje ir pasirinkite „Kalba“."
+ },
+ "Health": {
+  "ru": "Здоровье",
+  "lt": "Sveikata"
+ },
+ "Health changes are pending. Check Health access and try again.": {
+  "ru": "Изменения ожидают записи в «Здоровье». Проверьте разрешения и повторите попытку.",
+  "lt": "Pakeitimai laukia įrašymo į programą „Sveikata“. Patikrinkite leidimus ir bandykite dar kartą."
+ },
+ "Here": {
+  "ru": "Здесь",
+  "lt": "Čia"
+ },
+ "History": {
+  "ru": "История",
+  "lt": "Istorija"
+ },
+ "Hours after the entry · %@": {
+  "ru": "Часы после приёма · %@",
+  "lt": "Valandos po vartojimo · %@"
+ },
+ "Hours after the entry · 0–%@": {
+  "ru": "Часы после приёма · 0–%@",
+  "lt": "Valandos po vartojimo · 0–%@"
+ },
+ "How timing is estimated": {
+  "ru": "Как рассчитано время действия",
+  "lt": "Kaip apskaičiuotas poveikio laikas"
+ },
+ "I log medicines": {
+  "ru": "Отмечаю лекарства",
+  "lt": "Vaistus žymiu"
+ },
+ "Import from a file": {
+  "ru": "Импорт из файла",
+  "lt": "Importuoti iš failo"
+ },
+ "Imported from Apple Health": {
+  "ru": "Импортировано из приложения «Здоровье»",
+  "lt": "Importuota iš programos „Sveikata“"
+ },
+ "In Health": {
+  "ru": "В «Здоровье»",
+  "lt": "„Sveikatoje“"
+ },
+ "In this example, the model estimates some caffeine would remain at your selected bedtime.": {
+  "ru": "В этом примере, по оценке модели, к выбранному времени сна часть кофеина ещё останется в организме.",
+  "lt": "Šiame pavyzdyje modelis numato, kad pasirinktu miego laiku organizme dar gali būti likę kofeino."
+ },
+ "Includes a recorded starting level.": {
+  "ru": "Учтён записанный исходный уровень.",
+  "lt": "Atsižvelgta į užregistruotą pradinį lygį."
+ },
+ "Intake guidance": {
+  "ru": "Ориентир потребления",
+  "lt": "Suvartojimo gairės"
+ },
+ "Intensity": {
+  "ru": "Выраженность",
+  "lt": "Intensyvumas"
+ },
+ "Journal entry": {
+  "ru": "Запись в дневнике",
+  "lt": "Dienoraščio įrašas"
+ },
+ "Journal only · %@": {
+  "ru": "Только в дневнике · %@",
+  "lt": "Tik dienoraštyje · %@"
+ },
+ "Journal recovery": {
+  "ru": "Восстановление дневника",
+  "lt": "Dienoraščio atkūrimas"
+ },
+ "Just logged": {
+  "ru": "Только что записано",
+  "lt": "Ką tik įrašyta"
+ },
+ "Known total · %@ · %@": {
+  "ru": "Известная сумма · %@ · %@",
+  "lt": "Žinoma suma · %@ · %@"
+ },
+ "Label interval · %@ h": {
+  "ru": "Интервал по инструкции · %@ ч",
+  "lt": "Pakuotės lapelyje nurodytas intervalas · %@ val."
+ },
+ "Label scan": {
+  "ru": "Скан этикетки",
+  "lt": "Etiketės skenavimas"
+ },
+ "Language": {
+  "ru": "Язык",
+  "lt": "Kalba"
+ },
+ "Last entry · %@": {
+  "ru": "Последняя запись · %@",
+  "lt": "Paskutinis įrašas · %@"
+ },
+ "Leaf": {
+  "ru": "Лист",
+  "lt": "Lapas"
+ },
+ "Library": {
+  "ru": "Библиотека",
+  "lt": "Biblioteka"
+ },
+ "Lightning": {
+  "ru": "Молния",
+  "lt": "Žaibas"
+ },
+ "Likely match": {
+  "ru": "Совпадение вероятное",
+  "lt": "Tikėtinas atitikmuo"
+ },
+ "Local day": {
+  "ru": "Сутки по местному времени",
+  "lt": "Para vietos laiku"
+ },
+ "Log doses in the Health app — they come here on their own. Names with a strength are matched with the library on the phone. “Find in library” sends, only when you tap it, the medication's reference name — no nickname, dose times or other Health data.": {
+  "ru": "Отмечайте приём в приложении «Здоровье» — сюда он придёт сам. Названия с дозировкой сопоставляются с библиотекой на телефоне. «Найти в библиотеке» по вашему нажатию отправляет только название лекарства из справочника — без никнейма, времени приёма и других данных «Здоровья».",
+  "lt": "Vartojimą žymėkite programėlėje „Sveikata“ – čia jis atkeliaus pats. Pavadinimai su stiprumu susiejami su biblioteka telefone. „Rasti bibliotekoje“ jums paspaudus siunčia tik vaisto pavadinimą iš žinyno – be slapyvardžio, vartojimo laiko ir kitų „Sveikatos“ duomenų."
+ },
+ "Log several": {
+  "ru": "Записать набор",
+  "lt": "Įrašyti rinkinį"
+ },
+ "May begin around %@": {
+  "ru": "Эффект может проявиться примерно в %@",
+  "lt": "Poveikis gali prasidėti apie %@"
+ },
+ "Medication names are matched on this iPhone. You can also choose a saved product.": {
+  "ru": "Названия лекарств сопоставляются на этом iPhone. Можно также выбрать сохранённый продукт вручную.",
+  "lt": "Vaistų pavadinimai susiejami šiame „iPhone“. Taip pat galite pasirinkti išsaugotą produktą."
+ },
+ "Medicine": {
+  "ru": "Лекарство",
+  "lt": "Vaistas"
+ },
+ "Medicine case": {
+  "ru": "Аптечка",
+  "lt": "Vaistinėlė"
+ },
+ "Medicine entries are recorded without an effect estimate.": {
+  "ru": "В журнале сохраняется факт приёма лекарства. Его действие не рассчитывается.",
+  "lt": "Dienoraštyje pažymima, kad vaistas vartotas. Jo poveikis nevertinamas."
+ },
+ "Medicine recorded without a curve · View reference": {
+  "ru": "Приём лекарства записан без графика · Открыть справку",
+  "lt": "Vaisto vartojimas įrašytas be kreivės · Informacija apie vaistą"
+ },
+ "Medicine reference": {
+  "ru": "Справка о лекарстве",
+  "lt": "Informacija apie vaistą"
+ },
+ "Medicines": {
+  "ru": "Лекарства",
+  "lt": "Vaistai"
+ },
+ "Mild": {
+  "ru": "Слабое",
+  "lt": "Silpnas"
+ },
+ "Moderate": {
+  "ru": "Умеренное",
+  "lt": "Vidutinis"
+ },
+ "Month": {
+  "ru": "Месяц",
+  "lt": "Mėnuo"
+ },
+ "Moon": {
+  "ru": "Луна",
+  "lt": "Mėnulis"
+ },
+ "Name": {
+  "ru": "Название",
+  "lt": "Pavadinimas"
+ },
+ "Never a measure of fitness to drive": {
+  "ru": "По этой оценке нельзя судить, можно ли садиться за руль",
+  "lt": "Pagal šį įvertį negalima spręsti, ar galite vairuoti"
+ },
+ "New product": {
+  "ru": "Новый продукт",
+  "lt": "Naujas produktas"
+ },
+ "Next period": {
+  "ru": "Следующий период",
+  "lt": "Kitas laikotarpis"
+ },
+ "No connection to the library. Check the internet and try again.": {
+  "ru": "Нет связи с библиотекой. Проверьте интернет и попробуйте ещё раз.",
+  "lt": "Nėra ryšio su biblioteka. Patikrinkite internetą ir bandykite dar kartą."
+ },
+ "No entries logged": {
+  "ru": "Записей нет",
+  "lt": "Įrašų nėra"
+ },
+ "No estimated effects": {
+  "ru": "Нет ожидаемых эффектов",
+  "lt": "Numatomo poveikio nėra"
+ },
+ "No further estimated windows today": {
+  "ru": "До конца дня модель не ожидает выраженного эффекта",
+  "lt": "Iki dienos pabaigos ryškesnio poveikio nenumatoma"
+ },
+ "No ingredients found in the photo. Try another photo or add the product by hand.": {
+  "ru": "На фото не нашлось состава. Попробуйте другое фото или заведите продукт вручную.",
+  "lt": "Nuotraukoje sudėties nerasta. Pabandykite kitą nuotrauką arba sukurkite produktą patys."
+ },
+ "No matching substances": {
+  "ru": "Подходящих веществ нет",
+  "lt": "Atitinkančių medžiagų nėra"
+ },
+ "No supplement or medicine label is visible in the photo.": {
+  "ru": "На фото не видно этикетки добавки или лекарства.",
+  "lt": "Nuotraukoje nesimato papildo ar vaisto etiketės."
+ },
+ "None": {
+  "ru": "Не ощущалось",
+  "lt": "Nepajutau"
+ },
+ "Not available in this build: the app key is missing or wrong.": {
+  "ru": "Недоступно в этой сборке: ключ приложения отсутствует или неверен.",
+  "lt": "Šiame leidime nepasiekiama: programėlės rakto nėra arba jis neteisingas."
+ },
+ "Not matched — choose by hand": {
+  "ru": "Не сопоставлено — выбрать вручную",
+  "lt": "Nesusieta – pasirinkite patys"
+ },
+ "Not sure — please check": {
+  "ru": "Не уверены — проверьте",
+  "lt": "Nesame tikri – patikrinkite"
+ },
+ "Not this": {
+  "ru": "Не то",
+  "lt": "Ne tas"
+ },
+ "Notifications are off": {
+  "ru": "Уведомления выключены",
+  "lt": "Pranešimai išjungti"
+ },
+ "Now · %@": {
+  "ru": "Сейчас · %@",
+  "lt": "Dabar · %@"
+ },
+ "Number of servings": {
+  "ru": "Количество порций",
+  "lt": "Porcijų skaičius"
+ },
+ "OK": {
+  "ru": "ОК",
+  "lt": "Gerai"
+ },
+ "Observations: %@": {
+  "ru": "Наблюдений: %@",
+  "lt": "Pastebėjimų skaičius: %@"
+ },
+ "On the label": {
+  "ru": "На этикетке",
+  "lt": "Etiketėje"
+ },
+ "Only the text “%@” is sent — no nickname, dose times or other Health data. Claude (Anthropic) reads it on the Halfwave library server; the result is kept anonymously for up to 180 days so the next request is instant. It can't be deleted on request: it isn't linked to you in any way.": {
+  "ru": "Уйдёт только строка «%@» — без никнейма, времени приёма и других данных «Здоровья». Её распознаёт Claude (Anthropic) на сервере библиотеки Halfwave; результат хранится обезличенно до 180 дней, чтобы следующий запрос был мгновенным. Удалить его по запросу нельзя: он никак не связан с вами.",
+  "lt": "Bus išsiųsta tik eilutė „%@“ – be slapyvardžio, vartojimo laiko ir kitų „Sveikatos“ duomenų. Ją atpažįsta Claude (Anthropic) Halfwave bibliotekos serveryje; rezultatas anonimiškai saugomas iki 180 dienų, kad kita užklausa būtų atsakyta akimirksniu. Ištrinti jo pagal prašymą negalima: jis niekaip nesusijęs su jumis."
+ },
+ "Open Settings": {
+  "ru": "Открыть настройки",
+  "lt": "Atidaryti nuostatas"
+ },
+ "Other entries today": {
+  "ru": "Другие записи за сегодня",
+  "lt": "Kiti šios dienos įrašai"
+ },
+ "Per day · %@": {
+  "ru": "В сутки · %@",
+  "lt": "Per parą · %@"
+ },
+ "Per kg per day · %@": {
+  "ru": "На кг массы тела в сутки · %@",
+  "lt": "Per parą vienam kūno masės kilogramui · %@"
+ },
+ "Per serving": {
+  "ru": "Состав на 1 порцию",
+  "lt": "Sudėtis vienai porcijai"
+ },
+ "Possible side effects": {
+  "ru": "Возможные побочные эффекты",
+  "lt": "Galimas šalutinis poveikis"
+ },
+ "Potential benefits": {
+  "ru": "Возможная польза",
+  "lt": "Galima nauda"
+ },
+ "Preview timing": {
+  "ru": "Что изменит ещё одна порция?",
+  "lt": "Kas pasikeistų pridėjus porciją?"
+ },
+ "Previous period": {
+  "ru": "Предыдущий период",
+  "lt": "Ankstesnis laikotarpis"
+ },
+ "Privacy": {
+  "ru": "Политика конфиденциальности",
+  "lt": "Privatumo politika"
+ },
+ "Product": {
+  "ru": "Продукт",
+  "lt": "Produktas"
+ },
+ "Product icon": {
+  "ru": "Значок продукта",
+  "lt": "Produkto piktograma"
+ },
+ "Product label limit": {
+  "ru": "Ограничение по инструкции",
+  "lt": "Produkto informacijoje nurodyta riba"
+ },
+ "Products": {
+  "ru": "Продукты",
+  "lt": "Produktai"
+ },
+ "Publication preview": {
+  "ru": "Предпросмотр для общей библиотеки",
+  "lt": "Viešosios bibliotekos įrašo peržiūra"
+ },
+ "Quantity basis uncertain": {
+  "ru": "Неясно, к чему относится количество",
+  "lt": "Neaišku, kurios medžiagos kiekis nurodytas"
+ },
+ "Quick log": {
+  "ru": "Быстрая запись",
+  "lt": "Greitas įrašymas"
+ },
+ "Reading medications from Health needs iOS 26.": {
+  "ru": "Чтение лекарств из «Здоровья» доступно с iOS 26.",
+  "lt": "Vaistų skaitymas iš „Sveikatos“ veikia nuo iOS 26."
+ },
+ "Reading the label…": {
+  "ru": "Читаем этикетку…",
+  "lt": "Skaitome etiketę…"
+ },
+ "Recognition isn't working right now. Try again in a minute.": {
+  "ru": "Распознавание сейчас не работает. Попробуйте через минуту.",
+  "lt": "Atpažinimas šiuo metu neveikia. Bandykite po minutės."
+ },
+ "Record entry": {
+  "ru": "Сохранить запись",
+  "lt": "Išsaugoti įrašą"
+ },
+ "Record medicines and the time you took them in your journal.": {
+  "ru": "Записывайте в дневник лекарства и время их приёма.",
+  "lt": "Dienoraštyje įrašykite vaistus ir jų vartojimo laiką."
+ },
+ "Record what you took and when. Explore approximate caffeine and supplement curves.": {
+  "ru": "Запишите, что и когда вы приняли. Посмотрите ориентировочные кривые для кофеина и добавок.",
+  "lt": "Įrašykite, ką ir kada vartojote. Peržiūrėkite apytiksles kofeino ir papildų kreives."
+ },
+ "Recorded today: %@ at %@": {
+  "ru": "Сегодня записано: %@ в %@",
+  "lt": "Šiandien įrašyta: %@ (%@)"
+ },
+ "Recover journal without unreadable feedback": {
+  "ru": "Восстановить дневник без повреждённых оценок",
+  "lt": "Atkurti dienoraštį praleidžiant neperskaitomus vertinimus"
+ },
+ "Recovery": {
+  "ru": "Восстановление",
+  "lt": "Atsigavimas"
+ },
+ "Reference dose (model) · %@": {
+  "ru": "Расчётная доза · %@",
+  "lt": "Atskaitos dozė · %@"
+ },
+ "Refresh library": {
+  "ru": "Обновить каталог",
+  "lt": "Atnaujinti katalogą"
+ },
+ "Remove": {
+  "ru": "Убрать",
+  "lt": "Pašalinti"
+ },
+ "Remove imported entries, Health matches and derived data?": {
+  "ru": "Удалить импортированные записи, привязки к «Здоровью» и рассчитанные по ним данные?",
+  "lt": "Ištrinti importuotus įrašus, sąsajas su „Sveikata“ ir išvestinius duomenis?"
+ },
+ "Replace saved product": {
+  "ru": "Заменить сохранённый продукт",
+  "lt": "Pakeisti išsaugotą produktą"
+ },
+ "Restore previous saved version": {
+  "ru": "Восстановить предыдущую сохранённую версию",
+  "lt": "Atkurti ankstesnę įrašytą versiją"
+ },
+ "Review entry": {
+  "ru": "Проверить запись",
+  "lt": "Patikrinti įrašą"
+ },
+ "Review your journal": {
+  "ru": "Просмотрите записи в журнале",
+  "lt": "Peržiūrėkite savo žurnalą"
+ },
+ "Review your scheduled entry": {
+  "ru": "Проверьте запланированную запись",
+  "lt": "Peržiūrėkite suplanuotą įrašą"
+ },
+ "Rough timing": {
+  "ru": "Время приблизительное",
+  "lt": "Laikas apytikslis"
+ },
+ "Save": {
+  "ru": "Сохранить",
+  "lt": "Išsaugoti"
+ },
+ "Save & log now": {
+  "ru": "Сохранить и записать приём",
+  "lt": "Išsaugoti ir įrašyti vartojimą"
+ },
+ "Save a copy": {
+  "ru": "Сохранить копию",
+  "lt": "Išsaugoti kopiją"
+ },
+ "Save entry": {
+  "ru": "Сохранить запись",
+  "lt": "Išsaugoti įrašą"
+ },
+ "Save in journal only": {
+  "ru": "Сохранить только в дневнике",
+  "lt": "Išsaugoti tik dienoraštyje"
+ },
+ "Saved": {
+  "ru": "Сохранённые",
+  "lt": "Išsaugota"
+ },
+ "Search by name or effect": {
+  "ru": "Поиск по названию или эффекту",
+  "lt": "Ieškoti pagal pavadinimą ar poveikį"
+ },
+ "Search products": {
+  "ru": "Поиск продуктов",
+  "lt": "Ieškoti produktų"
+ },
+ "See an example": {
+  "ru": "Посмотреть пример",
+  "lt": "Peržiūrėti pavyzdį"
+ },
+ "Send photo to Anthropic": {
+  "ru": "Отправить фото в Anthropic",
+  "lt": "Siųsti nuotrauką „Anthropic“"
+ },
+ "Send the name to the library?": {
+  "ru": "Отправить название в библиотеку?",
+  "lt": "Siųsti pavadinimą į biblioteką?"
+ },
+ "Serving": {
+  "ru": "Порция",
+  "lt": "Porcija"
+ },
+ "Serving (e.g. 1 scoop = 10 g)": {
+  "ru": "Порция (например, 1 мерная ложка = 10 г)",
+  "lt": "Porcija (pvz., 1 samtelis = 10 g)"
+ },
+ "Settings": {
+  "ru": "Настройки",
+  "lt": "Nustatymai"
+ },
+ "Single dose · %@": {
+  "ru": "Разовая доза · %@",
+  "lt": "Vienkartinė dozė · %@"
+ },
+ "Skip for now": {
+  "ru": "Пока пропустить",
+  "lt": "Kol kas praleisti"
+ },
+ "Sleep": {
+  "ru": "Сон",
+  "lt": "Miegas"
+ },
+ "Sleep from Health": {
+  "ru": "Сон из «Здоровья»",
+  "lt": "Miegas iš „Sveikatos“"
+ },
+ "Some amounts are unknown. The estimate uses known amounts.": {
+  "ru": "Для части записей количество неизвестно. В расчёте учтены известные количества.",
+  "lt": "Kai kuriuose įrašuose kiekis nežinomas. Įvertis pagrįstas žinomais kiekiais."
+ },
+ "Some ingredient amounts are unknown.": {
+  "ru": "Количество некоторых компонентов неизвестно.",
+  "lt": "Kai kurių sudedamųjų medžiagų kiekiai nežinomi."
+ },
+ "Start a new journal": {
+  "ru": "Начать новый дневник",
+  "lt": "Pradėti naują dienoraštį"
+ },
+ "Start with an empty journal? A copy of the unreadable file will be kept.": {
+  "ru": "Начать с пустого дневника? Копия нечитаемого файла сохранится.",
+  "lt": "Pradėti nuo tuščio dienoraščio? Neperskaitomo failo kopija bus išsaugota."
+ },
+ "Strength per dose": {
+  "ru": "На одну дозу",
+  "lt": "Vienai dozei"
+ },
+ "Strong": {
+  "ru": "Сильно",
+  "lt": "Stipriai"
+ },
+ "Studied doses": {
+  "ru": "Исследованные дозы",
+  "lt": "Tyrimuose vartotos dozės"
+ },
+ "Substance": {
+  "ru": "Вещество",
+  "lt": "Medžiaga"
+ },
+ "Substances": {
+  "ru": "Вещества",
+  "lt": "Medžiagos"
+ },
+ "Sun": {
+  "ru": "Солнце",
+  "lt": "Saulė"
+ },
+ "Supplement": {
+  "ru": "Добавка",
+  "lt": "Papildas"
+ },
+ "Support": {
+  "ru": "Поддержка",
+  "lt": "Pagalba"
+ },
+ "Tablets": {
+  "ru": "Таблетки",
+  "lt": "Tabletės"
+ },
+ "Take a photo of the ingredients on the pack — straight on, without glare.": {
+  "ru": "Сфотографируйте состав на упаковке — ровно и без бликов.",
+  "lt": "Nufotografuokite sudėtį ant pakuotės – tiesiai ir be atspindžių."
+ },
+ "Terms": {
+  "ru": "Условия использования",
+  "lt": "Naudojimo sąlygos"
+ },
+ "That doesn't look like the name of a medicine or supplement.": {
+  "ru": "Это не похоже на название лекарства или добавки.",
+  "lt": "Tai nepanašu į vaisto ar papildo pavadinimą."
+ },
+ "That's today's limit of requests. Try again tomorrow.": {
+  "ru": "На сегодня запросы закончились. Попробуйте завтра.",
+  "lt": "Šiandienos užklausų limitas išnaudotas. Bandykite rytoj."
+ },
+ "The curve is still rising at midnight": {
+  "ru": "К полуночи кривая ещё растёт",
+  "lt": "Vidurnaktį kreivė vis dar kyla"
+ },
+ "The label limit cannot be checked with the available information.": {
+  "ru": "Недостаточно данных для проверки ограничений из инструкции к препарату.",
+  "lt": "Nepakanka duomenų patikrinti vaisto pakuotės lapelyje nurodytas ribas."
+ },
+ "The library has too many requests today. Try tomorrow or choose by hand.": {
+  "ru": "Библиотека сегодня перегружена запросами. Попробуйте завтра или выберите вручную.",
+  "lt": "Biblioteka šiandien gauna per daug užklausų. Bandykite rytoj arba pasirinkite patys."
+ },
+ "The library is unavailable right now. Try again later.": {
+  "ru": "Библиотека временно недоступна. Попробуйте позже.",
+  "lt": "Biblioteka šiuo metu nepasiekiama. Bandykite vėliau."
+ },
+ "The photo is too large.": {
+  "ru": "Фото слишком большое.",
+  "lt": "Nuotrauka per didelė."
+ },
+ "The recorded amount exceeds a maximum on the product label.": {
+  "ru": "Введённое количество превышает предел, указанный в инструкции к препарату.",
+  "lt": "Įvestas kiekis viršija vaisto pakuotės lapelyje nurodytą ribą."
+ },
+ "The timing or daily total falls outside the product label limits.": {
+  "ru": "По введённым данным интервал между приёмами или сумма за сутки выходит за пределы инструкции.",
+  "lt": "Pagal įrašus nesilaikoma pakuotės lapelyje nurodyto intervalo arba paros ribos."
+ },
+ "This effect may be present now": {
+  "ru": "Эффект может проявляться сейчас",
+  "lt": "Poveikis jau gali būti juntamas"
+ },
+ "This entry changed. Reopen it from History.": {
+  "ru": "Запись изменилась. Откройте её заново в истории.",
+  "lt": "Įrašas pasikeitė. Iš naujo jį atverkite istorijoje."
+ },
+ "This scan differs from your saved product.": {
+  "ru": "Результат сканирования отличается от сохранённой карточки продукта.",
+  "lt": "Nuskaityti duomenys skiriasi nuo išsaugoto produkto duomenų."
+ },
+ "Time": {
+  "ru": "Время",
+  "lt": "Laikas"
+ },
+ "Today": {
+  "ru": "Сегодня",
+  "lt": "Šiandien"
+ },
+ "Total blend amount": {
+  "ru": "Общее количество смеси",
+  "lt": "Bendras mišinio kiekis"
+ },
+ "Training": {
+  "ru": "Тренировки",
+  "lt": "Treniruotės"
+ },
+ "Try again": {
+  "ru": "Попробовать ещё раз",
+  "lt": "Bandyti dar kartą"
+ },
+ "Type": {
+  "ru": "Тип",
+  "lt": "Tipas"
+ },
+ "Undo": {
+  "ru": "Отменить",
+  "lt": "Atšaukti"
+ },
+ "Unit": {
+  "ru": "Единица",
+  "lt": "Vienetas"
+ },
+ "Unknown type": {
+  "ru": "Тип неизвестен",
+  "lt": "Tipas nežinomas"
+ },
+ "Upper level": {
+  "ru": "Верхний допустимый уровень потребления",
+  "lt": "Didžiausias leidžiamas suvartojimo kiekis"
+ },
+ "View an example": {
+  "ru": "Посмотреть пример",
+  "lt": "Peržiūrėti pavyzdį"
+ },
+ "Volume (ml)": {
+  "ru": "Объём (мл)",
+  "lt": "Tūris (ml)"
+ },
+ "What did you notice?": {
+  "ru": "Что вы заметили?",
+  "lt": "Ką pastebėjote?"
+ },
+ "What did you take?": {
+  "ru": "Что приняли?",
+  "lt": "Ką pavartojote?"
+ },
+ "Why this appears": {
+  "ru": "На чём основана оценка",
+  "lt": "Kuo pagrįstas šis įvertis"
+ },
+ "With food": {
+  "ru": "С едой",
+  "lt": "Su maistu"
+ },
+ "Workout": {
+  "ru": "Тренировка",
+  "lt": "Treniruotė"
+ },
+ "Workouts from Health": {
+  "ru": "Тренировки из «Здоровья»",
+  "lt": "Treniruotės iš „Sveikatos“"
+ },
+ "Write nutrients to Health": {
+  "ru": "Записывать нутриенты в «Здоровье»",
+  "lt": "Įrašyti maistines medžiagas į „Sveikatą“"
+ },
+ "Year": {
+  "ru": "Год",
+  "lt": "Metai"
+ },
+ "Yesterday": {
+  "ru": "Вчера",
+  "lt": "Vakar"
+ },
+ "You noticed": {
+  "ru": "Ваше наблюдение",
+  "lt": "Jūsų pastebėjimas"
+ },
+ "Your journal could not be opened. Changes are paused. You can close Halfwave and try again later.": {
+  "ru": "Не удалось открыть дневник. Сохранение изменений приостановлено. Можно закрыть Halfwave и попробовать позже.",
+  "lt": "Dienoraščio atverti nepavyko. Pakeitimų įrašymas sustabdytas. Galite užverti „Halfwave“ ir bandyti vėliau."
+ },
+ "Your reminder": {
+  "ru": "Ваше напоминание",
+  "lt": "Jūsų priminimas"
+ },
+ "Your reminder for %@": {
+  "ru": "Ваше напоминание на %@",
+  "lt": "Jūsų priminimas · %@"
+ },
+ "Your reminders": {
+  "ru": "Ваши напоминания",
+  "lt": "Jūsų priminimai"
+ },
+ "_verbatim": [
+  "Apple Health",
+  "Halfwave"
+ ],
+ "dose": {
+  "ru": "доза",
+  "lt": "dozė"
+ },
+ "now": {
+  "ru": "сейчас",
+  "lt": "dabar"
+ },
+ "parameters under review": {
+  "ru": "параметры проверяются",
+  "lt": "parametrai tikrinami"
+ },
+ "peak in %lld min": {
+  "ru": "пик через %lld мин",
+  "lt": "pikas po %lld min"
+ },
+ "peak now": {
+  "ru": "пик сейчас",
+  "lt": "pikas dabar"
+ },
+ "peak was %lld min ago": {
+  "ru": "пик был %lld мин назад",
+  "lt": "pikas buvo prieš %lld min"
+ },
+ "workout %@ · %@": {
+  "ru": "тренировка %@ · %@",
+  "lt": "treniruotė %@ · %@"
+ }
+}

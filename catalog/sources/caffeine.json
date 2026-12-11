@@ -1,0 +1,372 @@
+{
+  "id": "caffeine",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "efsa-2015-caffeine",
+      "title": "Caffeine (EFSA topic page summarising the 2015 Scientific Opinion on the safety of caffeine)",
+      "publisher": "EFSA NDA Panel",
+      "year": 2015,
+      "type": "regulator",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+      "doi": "10.2903/j.efsa.2015.4102",
+      "supports": [
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "200 mg single dose (about 3 mg/kg bw)",
+          "quote": "Single doses of caffeine up to 200mg – about 3mg per kilogram of body weight (mg/kg bw) from all sources"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "400 mg/day (about 5.7 mg/kg bw/day)",
+          "quote": "Intakes up to 400mg per day (about 5.7mg/kg bw per day) consumed throughout the day do not raise safety concerns"
+        },
+        {
+          "path": "sleepThreshold",
+          "topic": "sleepThreshold",
+          "param": "sleepThreshold",
+          "value": "100 mg single dose may affect sleep, especially close to bedtime",
+          "quote": "Single doses of 100mg (about 1.4mg/kg bw) of caffeine may affect sleep duration and patterns in some adults,"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "200 mg also safe < 2 h before intense exercise",
+          "quote": "The same amount of caffeine does not raise safety concerns when consumed less than two hours prior"
+        }
+      ]
+    },
+    {
+      "key": "issn-2021-caffeine",
+      "title": "International society of sports nutrition position stand: caffeine and exercise performance",
+      "publisher": "Journal of the International Society of Sports Nutrition (Guest et al.)",
+      "year": 2021,
+      "type": "position-stand",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/",
+      "doi": "10.1186/s12970-020-00383-4",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "0.5–2 h (30–120 min)",
+          "quote": "peak caffeine plasma concentrations after oral administration reported to occur at times (Tmax) ranging from 30 to 120 min"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "average 4–6 h",
+          "quote": "the average half-life (t1/2) of caffeine is generally reported to be between 4 and 6 h"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "individual range 1.5–10 h",
+          "quote": "it varies between individuals and even may range from 1.5 to 10 h in adults"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "slower metabolism with pregnancy / hormonal contraceptives",
+          "quote": "The rate of caffeine metabolism may be inhibited or decreased with pregnancy or use of hormonal contraceptives"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "3–6 mg/kg body mass (ergogenic)",
+          "quote": "Caffeine has consistently been shown to improve exercise performance when consumed in doses of 3–6 mg/kg body mass."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "minimal effective dose possibly ~2 mg/kg",
+          "quote": "Minimal effective doses of caffeine currently remain unclear but they may be as low as 2 mg/kg body mass."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "timing: typical timing 60 min pre-exercise",
+          "quote": "The most commonly used timing of caffeine supplementation is 60 min pre-exercise."
+        },
+        {
+          "path": "effect.tolerance",
+          "topic": "effect",
+          "param": "effect.tolerance",
+          "value": "tolerance after 4 weeks of daily intake",
+          "quote": "Four weeks of caffeine ingestion resulted in increased tolerance to acute caffeine supplementation"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.jitteriness",
+          "value": "high incidence at very high doses (~9 mg/kg)",
+          "quote": "Very high doses of caffeine (e.g. 9 mg/kg) are associated with a high incidence of side-effects"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.sleepDisruption",
+          "value": "longer sleep latency, less deep NREM sleep",
+          "quote": "Caffeine prolongs time to fall asleep, decreases the deep stages of non-rapid-eye movement (nonREM) sleep"
+        }
+      ]
+    },
+    {
+      "key": "fda-2024-caffeine",
+      "title": "Spilling the Beans: How Much Caffeine is Too Much?",
+      "publisher": "U.S. Food and Drug Administration (Consumer Update)",
+      "year": 2024,
+      "type": "regulator",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "400 mg/day for most adults",
+          "quote": "For most adults, the FDA has cited 400 milligrams a day — that's about two to three 12-fluid-ounce cups of coffee"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.toxicity",
+          "value": "seizures with rapid intake of ~1,200 mg",
+          "quote": "The FDA estimates toxic effects, like seizures, can be observed with rapid consumption of around 1,200 milligrams"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.jitteriness",
+          "value": "symptom list: increased heart rate, palpitations, insomnia, anxiety, jitters, upset stomach, nausea, headache",
+          "quote": "Too much caffeine can cause a variety of symptoms:"
+        }
+      ]
+    },
+    {
+      "key": "drake-2013-caffeine-sleep",
+      "title": "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed",
+      "publisher": "Journal of Clinical Sleep Medicine (Drake et al.)",
+      "year": 2013,
+      "type": "rct",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/",
+      "doi": "10.5664/jcsm.3170",
+      "supports": [
+        {
+          "path": "sleepThreshold",
+          "topic": "sleepThreshold",
+          "param": "sleepThreshold",
+          "value": "400 mg taken 6 h before bedtime still disrupts sleep",
+          "quote": "caffeine taken 6 hours before bedtime has important disruptive effects on sleep"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.sleepDisruption",
+          "value": "objective total sleep time reduced > 1 h even at 6 h",
+          "quote": "Even at 6 hours, caffeine reduced sleep by more than 1 hour."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.sleepDisruption",
+          "value": "dose and design: 400 mg at 0, 3, 6 h before bedtime",
+          "quote": "a fixed dose of caffeine (400 mg) administered at 0, 3, and 6 hours prior to habitual bedtime"
+        }
+      ]
+    },
+    {
+      "key": "juliano-griffiths-2004-withdrawal",
+      "title": "A critical review of caffeine withdrawal: empirical validation of symptoms and signs, incidence, severity, and associated features",
+      "publisher": "Psychopharmacology (Juliano & Griffiths)",
+      "year": 2004,
+      "type": "review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15448977/",
+      "doi": "10.1007/s00213-004-2000-x",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.withdrawal",
+          "value": "onset 12–24 h after abstinence",
+          "quote": "Typically, onset of symptoms occurred 12-24 h after abstinence"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.withdrawal",
+          "value": "peak 20–51 h, duration 2–9 days",
+          "quote": "with peak intensity at 20-51 h, and for a duration of 2-9 days"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.withdrawal",
+          "value": "occurs after habitual intake as low as 100 mg/day",
+          "quote": "abstinence from doses as low as 100 mg/day produced symptoms"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "effects.jitters.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2021-caffeine",
+        "fda-2024-caffeine",
+        "drake-2013-caffeine-sleep",
+        "juliano-griffiths-2004-withdrawal",
+        "efsa-2015-caffeine"
+      ]
+    },
+    "effects.jitters.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2021-caffeine",
+        "fda-2024-caffeine",
+        "drake-2013-caffeine-sleep",
+        "juliano-griffiths-2004-withdrawal",
+        "efsa-2015-caffeine"
+      ]
+    },
+    "sleepThreshold": {
+      "class": "fitted",
+      "sources": [
+        "efsa-2015-caffeine",
+        "drake-2013-caffeine-sleep"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "efsa-2015-caffeine",
+        "fda-2024-caffeine"
+      ]
+    },
+    "limits.maxSingle": {
+      "class": "measured",
+      "sources": [
+        "efsa-2015-caffeine"
+      ]
+    },
+    "effects.sleep-disruption.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "drake-2013-caffeine-sleep",
+        "efsa-2015-caffeine"
+      ]
+    },
+    "effects.sleep-disruption.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "drake-2013-caffeine-sleep",
+        "efsa-2015-caffeine"
+      ]
+    },
+    "effects.alertness.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "effects.alertness.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2021-caffeine"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "jitteriness / anxiety / tachycardia",
+      "doseFrom": "dose-dependent; 'high incidence' at very high doses (~9 mg/kg, ~600 mg for 70 kg); FDA lists jitters/anxiety as signs of 'too much' above the 400 mg/day reference",
+      "onset": "not stated by the sources; plausibly tracks plasma level (tmax 30–120 min)",
+      "duration": "not stated by the sources; plausibly follows plasma t½ (4–6 h average)",
+      "sourceKey": "issn-2021-caffeine"
+    },
+    {
+      "name": "sleep disruption (longer sleep latency, less deep NREM, shorter total sleep)",
+      "doseFrom": "100 mg single dose close to bedtime in some adults (EFSA); 400 mg 6 h before bedtime cut objective sleep > 1 h (Drake 2013)",
+      "onset": "at bedtime if residual caffeine is present",
+      "duration": "the night in question; 400 mg still effective 6 h after intake",
+      "sourceKey": "efsa-2015-caffeine"
+    },
+    {
+      "name": "withdrawal (headache, fatigue, low mood)",
+      "doseFrom": "habitual intake as low as 100 mg/day, severity rises with daily dose",
+      "onset": "12–24 h after the last dose",
+      "duration": "peak at 20–51 h, lasting 2–9 days",
+      "sourceKey": "juliano-griffiths-2004-withdrawal"
+    },
+    {
+      "name": "seizures / toxicity",
+      "doseFrom": "~1,200 mg consumed rapidly",
+      "onset": "acute",
+      "duration": "not stated",
+      "sourceKey": "fda-2024-caffeine"
+    }
+  ],
+  "contradictions": [],
+  "notes": "Catalog values agree with sources: tmaxH 0.75 lies inside 30–120 min (ISSN); halfLifeH 5 inside the 4–6 h average (ISSN); 200 mg single / 400 mg day match EFSA and FDA. Minor: catalog note says t½ 3–7 h, ISSN gives an individual range of 1.5–10 h. sleepThreshold 0.6 (i.e. ~60 mg-equivalent at refDose 100) is more conservative than EFSA's 100 mg 'may affect sleep' statement; not a contradiction, but no source gives a numeric plasma sleep threshold. No source found for the food tmaxMultiplier (1.5) or for the tolerance model parameters (tauH, maxShift) beyond ISSN's qualitative '4 weeks → tolerance'. Gaps: no fetched source gives onset/duration of jitteriness in minutes. Dropped: EFSA Journal full text on Wiley (HTTP 403; topic page used instead); NCBI Bookshelf IOM 'Pharmacology of caffeine' NBK223808 (reCAPTCHA block); EFSA press release 150527 (did not state the numbers). Type 'rct' is used for Drake 2013 (not in the brief's enum: it is a randomized placebo-controlled trial, not a PK study). refDose 100 mg has NO direct support in the sources fetched: ISSN gives 3–6 mg/kg (210–420 mg at 70 kg) for ergogenic effects and a minimal effective dose 'as low as 2 mg/kg' (~140 mg). A cognitive effect at 50 mg (alertness at 60 min) is reported in Owen 2008. That source was fetched for l-theanine.json (key owen-2008-theanine-caffeine).",
+  "longQuotes": []
+}

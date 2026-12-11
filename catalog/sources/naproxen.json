@@ -1,0 +1,125 @@
+{
+  "id": "naproxen",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "smpc-naproxen",
+      "title": "Naproxen 250 mg tablets – Summary of Product Characteristics",
+      "publisher": "electronic Medicines Compendium",
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/101273/smpc",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Standard tablets peak in 2–4 h and the half-life is 12–15 h. The label describes analgesia, dyspepsia and bleeding."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "derived",
+      "sources": [
+        "smpc-naproxen"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "derived",
+      "sources": [
+        "smpc-naproxen"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "effects.pain-relief.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "effects.pain-relief.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "effects.dyspepsia.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "effects.dyspepsia.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-naproxen"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Indigestion",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "smpc-naproxen"
+    },
+    {
+      "name": "Gastrointestinal bleeding",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "smpc-naproxen"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

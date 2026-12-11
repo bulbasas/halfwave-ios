@@ -1,0 +1,164 @@
+{
+  "id": "riboflavin",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-riboflavin",
+      "title": "Riboflavin – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Vitamin B2 supplies coenzymes for cellular energy metabolism. Riboflavin is yellow, fluorescent and excreted in urine."
+        }
+      ]
+    },
+    {
+      "key": "b2-kinetics",
+      "title": "Pharmacokinetics of orally and intravenously administered riboflavin in healthy humans",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8604671/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Oral absorption and renal excretion were studied across three supplemental doses."
+        }
+      ]
+    },
+    {
+      "key": "b2-urine",
+      "title": "Riboflavin as an oral tracer for monitoring compliance in clinical research",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21949554/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Urinary riboflavin excretion was greatest within eight hours of a 32 mg dose."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics"
+      ]
+    },
+    "effects.availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics",
+        "ods-riboflavin"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics",
+        "ods-riboflavin"
+      ]
+    },
+    "effects.availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics",
+        "ods-riboflavin"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics",
+        "ods-riboflavin"
+      ]
+    },
+    "effects.yellow-urine.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-urine",
+        "ods-riboflavin"
+      ]
+    },
+    "effects.yellow-urine.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-urine",
+        "ods-riboflavin"
+      ]
+    },
+    "effects.yellow-urine.driver.equilibrationHalfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-urine",
+        "ods-riboflavin"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "b2-kinetics"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Bright yellow urine",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "b2-urine"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

@@ -1,0 +1,62 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "extractionState": "extracted_with_value",
+      "shouldTranslate": false
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "extractionState": "extracted_with_value",
+      "shouldTranslate": false
+    },
+    "NSHealthShareUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halfwave can read workouts, active energy and heart rate to account for training. You can also import caffeine and selected medication entries into your journal."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Halfwave“ gali atsižvelgti į treniruotes, aktyviosios energijos sąnaudas ir širdies ritmą. Į dienoraštį taip pat galite importuoti kofeino ir pasirinktų vaistų vartojimo įrašus."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halfwave может учитывать тренировки, активную энергию и пульс. Вы также можете импортировать в дневник записи о кофеине и приёме выбранных лекарств."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halfwave can write recorded caffeine, vitamins D and C, magnesium, zinc and iron to Health."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Halfwave“ gali įrašyti užregistruotus kofeino, vitaminų D ir C, magnio, cinko ir geležies kiekius į programą „Sveikata“."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halfwave может записывать в «Здоровье» введённые количества кофеина, витаминов D и C, магния, цинка и железа."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

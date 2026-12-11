@@ -1,0 +1,35 @@
+{
+  "id": "sodium",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "who-sodium",
+      "title": "Sodium reduction",
+      "publisher": "World Health Organization",
+      "type": "factsheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Sodium contributes to plasma volume and nerve function. Habitually high sodium intake raises blood pressure."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Higher blood pressure",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "who-sodium"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

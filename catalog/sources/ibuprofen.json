@@ -1,0 +1,339 @@
+{
+  "id": "ibuprofen",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "emc-nurofen-200-smpc-2026",
+      "title": "Nurofen 200 mg Tablets – Summary of Product Characteristics (UK, GSL)",
+      "publisher": "Reckitt Benckiser Healthcare (UK) Ltd, via electronic medicines compendium (emc)",
+      "year": 2026,
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/5936/smpc",
+      "doi": null,
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "0.75 h (45 min) fasting",
+          "quote": "Maximum plasma concentrations are reached 45 minutes after ingestion if taken on an empty stomach."
+        },
+        {
+          "path": "plasma.food.tmaxMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.tmaxMultiplier",
+          "value": "with food tmax 1–2 h (vs 45 min fasting)",
+          "quote": "When taken with food, peak levels are observed after 1 to 2 hours."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "~2 h",
+          "quote": "Elimination half-life is approximately 2 hours."
+        },
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "4 h",
+          "quote": "Leave at least four hours between doses."
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "400 mg (2 × 200 mg tablets)",
+          "quote": "Adults: Take 1 or 2 tablets with water, up to three times a day as required."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "1200 mg (6 × 200 mg) OTC",
+          "quote": "Do not take more than 6 tablets in any 24 hour period."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "GI events are the most frequent adverse events",
+          "quote": "The adverse events observed most often are gastrointestinal in nature."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "dose- and duration-dependent (GI bleeding risk)",
+          "quote": "Adverse events are mostly dose-dependent, in particular the risk of occurrence of gastrointestinal bleeding is dependent on the dosage range and duration of treatment."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "abdominal pain, nausea, dyspepsia listed as 'Uncommon' in the 4.8 table (frequency column aligned by row order)",
+          "quote": "Abdominal pain, nausea, dyspepsia"
+        }
+      ]
+    },
+    {
+      "key": "dailymed-advil-otc-2026",
+      "title": "ADVIL (ibuprofen) tablet, coated – OTC Drug Facts label (US)",
+      "publisher": "Haleon US Holdings LLC, via DailyMed (US National Library of Medicine)",
+      "year": 2026,
+      "type": "smpc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "4–6 h",
+          "quote": "take 1 tablet every 4 to 6 hours while symptoms persist"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "400 mg (2 × 200 mg)",
+          "quote": "if pain or fever does not respond to 1 tablet, 2 tablets may be used"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "1200 mg (6 × 200 mg) without a doctor",
+          "quote": "do not exceed 6 tablets in 24 hours, unless directed by a doctor"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gi-bleeding",
+          "value": "label warning: severe stomach bleeding possible",
+          "quote": "This product contains an NSAID, which may cause severe stomach bleeding."
+        }
+      ]
+    },
+    {
+      "key": "dailymed-ibuprofen-rx-aurobindo-2025",
+      "title": "IBUPROFEN tablet (prescription, 400/600/800 mg) – Prescribing Information (US)",
+      "publisher": "Aurobindo Pharma Limited, via DailyMed (US National Library of Medicine)",
+      "year": 2025,
+      "type": "smpc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00872852-680a-41b3-901b-b991b12a176d",
+      "doi": null,
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "1–2 h",
+          "quote": "Peak serum ibuprofen levels are generally attained one to two hours after administration."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "1.8–2.0 h",
+          "quote": "The serum half-life is 1.8 to 2.0 hours."
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "≈1.0 (food slows rate, not extent)",
+          "quote": "administered immediately after a meal, there is a reduction in the rate of absorption but no appreciable decrease in the extent of absorption"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "400 mg (analgesic ceiling in label trials)",
+          "quote": "In controlled analgesic clinical trials, doses of ibuprofen tablets greater than 400 mg were no more effective than the 400 mg dose."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "400 mg every 4–6 h for mild to moderate pain (Rx label)",
+          "quote": "Mild to moderate pain: 400 mg every 4 to 6 hours as necessary for relief of pain."
+        },
+        {
+          "path": null,
+          "topic": "limits",
+          "param": "limits.upperPerDay.rx",
+          "value": "3200 mg/day — US prescription maximum, context only (does not support the OTC catalog value)",
+          "quote": "Do not exceed 3200 mg total daily dose."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "4–16 % of patients report GI complaints in controlled trials",
+          "quote": "In controlled clinical trials the percentage of patients reporting one or more gastrointestinal complaints ranged from 4% to 16%."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "label: take with meals or milk if GI complaints occur",
+          "quote": "If gastrointestinal complaints occur, administer ibuprofen tablets with meals or milk."
+        }
+      ]
+    },
+    {
+      "key": "cochrane-derry-2009-ibuprofen",
+      "title": "Single dose oral ibuprofen for acute postoperative pain in adults (Cochrane review)",
+      "publisher": "Cochrane Database of Systematic Reviews (Derry C, Derry S, Moore RA, McQuay HJ)",
+      "year": 2009,
+      "type": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19588326/",
+      "doi": "10.1002/14651858.CD001548.pub2",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "≥50 % pain relief: 46 % at 200 mg, 54 % at 400 mg",
+          "quote": "The proportion with at least 50% pain relief was 46% with 200 mg and 54% with 400 mg."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect duration",
+          "value": "median time to remedication 4.7 h (200 mg), 5.4 h (400 mg)",
+          "quote": "The median time to remedication was 4.7 hours with 200 mg and 5.4 hours with 400 mg."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.single-dose",
+          "value": "single-dose adverse events uncommon, same as placebo",
+          "quote": "Adverse events were uncommon, and not different from placebo."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "dailymed-ibuprofen-rx-aurobindo-2025"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": ["emc-nurofen-200-smpc-2026"]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "emc-nurofen-200-smpc-2026",
+        "dailymed-ibuprofen-rx-aurobindo-2025"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "measured",
+      "sources": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "measured",
+      "sources": [
+        "dailymed-ibuprofen-rx-aurobindo-2025"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "dailymed-ibuprofen-rx-aurobindo-2025",
+        "cochrane-derry-2009-ibuprofen"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "dailymed-ibuprofen-rx-aurobindo-2025",
+        "cochrane-derry-2009-ibuprofen"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": ["emc-nurofen-200-smpc-2026"]
+    },
+    "limits.maxSingle": {
+      "class": "measured",
+      "sources": ["emc-nurofen-200-smpc-2026"]
+    },
+    "limits.minIntervalH": {
+      "class": "measured",
+      "sources": ["emc-nurofen-200-smpc-2026"]
+    },
+    "effects.dyspepsia.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "effects.dyspepsia.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "gastrointestinal upset (abdominal pain, nausea, dyspepsia)",
+      "doseFrom": "occurs at OTC doses; labels state adverse events are mostly dose-dependent",
+      "frequency": "uncommon (UK SmPC table); 4–16 % reported GI complaints in US Rx-label controlled trials",
+      "onset": null,
+      "duration": null,
+      "sourceKey": "emc-nurofen-200-smpc-2026"
+    },
+    {
+      "name": "GI bleeding / peptic ulcer",
+      "doseFrom": "risk depends on dosage range and duration of treatment",
+      "frequency": "very rare (UK SmPC table)",
+      "onset": null,
+      "duration": null,
+      "sourceKey": "emc-nurofen-200-smpc-2026"
+    },
+    {
+      "name": "single-dose adverse events (any)",
+      "doseFrom": "200–400 mg single dose",
+      "frequency": "uncommon, not different from placebo",
+      "onset": null,
+      "duration": null,
+      "sourceKey": "cochrane-derry-2009-ibuprofen"
+    }
+  ],
+  "contradictions": [],
+  "notes": "The UK Nurofen 200 mg tablet SmPC reports a 45-minute fasting peak and a fed peak at 1–2 hours. The fed model uses the midpoint. The label allows up to three administrations per day.",
+  "longQuotes": []
+}

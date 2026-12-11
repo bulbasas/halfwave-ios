@@ -1,0 +1,1053 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "id": "demo-preworkout",
+      "name": "Преворкаут",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 скуп (12 г)",
+      "names": { "en": "Pre-workout", "ru": "Преворкаут", "lt": "Prieštreniruotinis papildas" },
+      "servings": { "en": "1 scoop (12 g)", "ru": "1 скуп (12 г)", "lt": "1 kaušelis (12 g)" },
+      "symbol": "bolt.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 200,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "citrulline",
+          "amount": 6,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "beta-alanine",
+          "amount": 3.2,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "l-theanine",
+          "amount": 100,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "l-tyrosine",
+          "amount": 1000,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-pump",
+      "name": "Stimulant-free pre-workout",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 scoop (15 g)",
+      "names": { "en": "Stimulant-free pre-workout", "ru": "Добавка перед тренировкой без стимуляторов", "lt": "Papildas prieš treniruotę be stimuliantų" },
+      "servings": { "en": "1 scoop (15 g)", "ru": "1 мерная ложка (15 г)", "lt": "1 samtelis (15 g)" },
+      "symbol": "flame.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "citrulline",
+          "amount": 8,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "beta-alanine",
+          "amount": 3.2,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "l-tyrosine",
+          "amount": 1500,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-creatine",
+      "name": "Creatine",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 measuring spoon (5 g)",
+      "names": { "en": "Creatine", "ru": "Креатин", "lt": "Kreatinas" },
+      "servings": { "en": "1 measuring spoon (5 g)", "ru": "1 мерная ложка (5 г)", "lt": "1 matavimo šaukštelis (5 g)" },
+      "symbol": "drop.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "creatine",
+          "amount": 5,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-espresso",
+      "name": "Double espresso",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 cup",
+      "names": { "en": "Double espresso", "ru": "Двойной эспрессо", "lt": "Dvigubas espresas" },
+      "servings": { "en": "1 cup", "ru": "1 чашка", "lt": "1 puodelis" },
+      "symbol": "cup.and.saucer.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 120,
+          "unit": "mg",
+          "doseUnknown": false,
+          "beverage": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "demo-multivitamin",
+      "name": "Multivitamin",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": { "en": "Multivitamin", "ru": "Мультивитамин", "lt": "Multivitaminai" },
+      "servings": { "en": "1 tablet", "ru": "1 таблетка", "lt": "1 tabletė" },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "vitamin-d3",
+          "amount": 25,
+          "unit": "µg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "vitamin-c",
+          "amount": 250,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "magnesium",
+          "amount": 100,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "zinc",
+          "amount": 10,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-d3",
+      "name": "Vitamin D3 2000 IU",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 capsule",
+      "names": { "en": "Vitamin D3 2000 IU", "ru": "Витамин D3 2000 МЕ", "lt": "Vitaminas D3 2000 TV" },
+      "servings": { "en": "1 capsule", "ru": "1 капсула", "lt": "1 kapsulė" },
+      "symbol": "sun.max.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "vitamin-d3",
+          "amount": 2000,
+          "unit": "IU",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-ibuprofen",
+      "name": "Ibuprofen 400",
+      "brand": null,
+      "kind": "medicine",
+      "serving": "1 tablet",
+      "names": { "en": "Ibuprofen 400", "ru": "Ибупрофен 400", "lt": "Ibuprofenas 400" },
+      "servings": { "en": "1 tablet", "ru": "1 таблетка", "lt": "1 tabletė" },
+      "symbol": "cross.case.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ibuprofen",
+          "amount": 400,
+          "unit": "mg",
+          "doseUnknown": false,
+          "labelProfile": "emc-nurofen-200-smpc-2026"
+        }
+      ]
+    },
+    {
+      "id": "demo-melatonin",
+      "name": "Melatonin 1 mg",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": { "en": "Melatonin 1 mg", "ru": "Мелатонин 1 мг", "lt": "Melatoninas 1 mg" },
+      "servings": { "en": "1 tablet", "ru": "1 таблетка", "lt": "1 tabletė" },
+      "symbol": "moon.zzz.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "melatonin",
+          "amount": 1,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-beet-shot",
+      "name": "Beetroot juice shot",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 shot (70 ml)",
+      "names": { "en": "Beetroot juice shot", "ru": "Порция свекольного сока", "lt": "Burokėlių sulčių porcija" },
+      "servings": { "en": "1 shot (70 ml)", "ru": "1 порция (70 мл)", "lt": "1 porcija (70 ml)" },
+      "symbol": "drop.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "nitrate",
+          "amount": 400,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-omega-3",
+      "name": "Fish oil (300 mg EPA + DHA)",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 softgel",
+      "names": {
+        "en": "Fish oil (300 mg EPA + DHA)",
+        "ru": "Рыбий жир (300 мг ЭПК + ДГК)",
+        "lt": "Žuvų taukai (300 mg EPR + DHR)"
+      },
+      "servings": {
+        "en": "1 softgel",
+        "ru": "1 мягкая капсула",
+        "lt": "1 minkštoji kapsulė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "omega-3",
+          "amount": 300,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-magnesium-citrate",
+      "name": "Magnesium citrate (150 mg magnesium)",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 capsule",
+      "names": {
+        "en": "Magnesium citrate (150 mg magnesium)",
+        "ru": "Цитрат магния (150 мг магния)",
+        "lt": "Magnio citratas (150 mg magnio)"
+      },
+      "servings": {
+        "en": "1 capsule",
+        "ru": "1 капсула",
+        "lt": "1 kapsulė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "magnesium",
+          "amount": 150,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-cetirizine",
+      "name": "Cetirizine 10 mg",
+      "brand": null,
+      "kind": "medicine",
+      "serving": "1 tablet",
+      "names": {
+        "en": "Cetirizine 10 mg",
+        "ru": "Цетиризин 10 мг",
+        "lt": "Cetirizinas 10 mg"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "cross.case.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "cetirizine",
+          "amount": 10,
+          "unit": "mg",
+          "doseUnknown": false,
+          "labelProfile": "smpc-cetirizine"
+        }
+      ]
+    },
+    {
+      "id": "demo-aspirin",
+      "name": "Aspirin 500 mg",
+      "brand": null,
+      "kind": "medicine",
+      "serving": "1 tablet",
+      "names": {
+        "en": "Aspirin 500 mg",
+        "ru": "Аспирин 500 мг",
+        "lt": "Aspirinas 500 mg"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "cross.case.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "aspirin",
+          "amount": 500,
+          "unit": "mg",
+          "doseUnknown": false,
+          "labelProfile": "bayer-500-label"
+        }
+      ]
+    },
+    {
+      "id": "demo-b-complex",
+      "name": "B complex with folic acid",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": {
+        "en": "B complex with folic acid",
+        "ru": "Комплекс витаминов B с фолиевой кислотой",
+        "lt": "B grupės vitaminai su folio rūgštimi"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "riboflavin",
+          "amount": 1.4,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "vitamin-b6",
+          "amount": 1.4,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "folate",
+          "amount": 200,
+          "unit": "µg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "vitamin-b12",
+          "amount": 2.5,
+          "unit": "µg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-electrolyte-drink",
+      "name": "Electrolyte drink",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 bottle (500 ml)",
+      "names": {
+        "en": "Electrolyte drink",
+        "ru": "Электролитный напиток",
+        "lt": "Elektrolitų gėrimas"
+      },
+      "servings": {
+        "en": "1 bottle (500 ml)",
+        "ru": "1 бутылка (500 мл)",
+        "lt": "1 buteliukas (500 ml)"
+      },
+      "symbol": "drop.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "sodium",
+          "amount": 250,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "potassium",
+          "amount": 100,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "magnesium",
+          "amount": 30,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-energy-drink",
+      "name": "Energy drink with taurine and B vitamins",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 can (250 ml)",
+      "names": {
+        "en": "Energy drink with taurine and B vitamins",
+        "ru": "Энергетик с таурином и витаминами B",
+        "lt": "Energinis gėrimas su taurinu ir B grupės vitaminais"
+      },
+      "servings": {
+        "en": "1 can (250 ml)",
+        "ru": "1 банка (250 мл)",
+        "lt": "1 skardinė (250 ml)"
+      },
+      "symbol": "bolt.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 80,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "taurine",
+          "amount": 1000,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "vitamin-b6",
+          "amount": 2,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "vitamin-b12",
+          "amount": 2,
+          "unit": "µg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-green-tea",
+      "name": "Brewed green tea",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 cup (240 ml)",
+      "names": {
+        "en": "Brewed green tea",
+        "ru": "Заваренный зелёный чай",
+        "lt": "Plikyta žalioji arbata"
+      },
+      "servings": {
+        "en": "1 cup (240 ml)",
+        "ru": "1 чашка (240 мл)",
+        "lt": "1 puodelis (240 ml)"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 30,
+          "unit": "mg",
+          "doseUnknown": false,
+          "beverage": "tea"
+        },
+        {
+          "ingredientId": "l-theanine",
+          "amount": 10,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-black-tea",
+      "name": "Brewed black tea",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 cup (240 ml)",
+      "names": {
+        "en": "Brewed black tea",
+        "ru": "Заваренный чёрный чай",
+        "lt": "Plikyta juodoji arbata"
+      },
+      "servings": {
+        "en": "1 cup (240 ml)",
+        "ru": "1 чашка (240 мл)",
+        "lt": "1 puodelis (240 ml)"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 45,
+          "unit": "mg",
+          "doseUnknown": false,
+          "beverage": "tea"
+        },
+        {
+          "ingredientId": "l-theanine",
+          "amount": 15,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-cola",
+      "name": "Caffeinated cola",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 can (330 ml)",
+      "names": {
+        "en": "Caffeinated cola",
+        "ru": "Кола с кофеином",
+        "lt": "Kola su kofeinu"
+      },
+      "servings": {
+        "en": "1 can (330 ml)",
+        "ru": "1 банка (330 мл)",
+        "lt": "1 skardinė (330 ml)"
+      },
+      "symbol": "drop.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 32,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-ashwagandha",
+      "name": "Ashwagandha root extract 600 mg",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "2 capsules",
+      "names": {
+        "en": "Ashwagandha root extract 600 mg",
+        "ru": "Экстракт корня ашваганды 600 мг",
+        "lt": "Ašvagandos šaknų ekstraktas 600 mg"
+      },
+      "servings": {
+        "en": "2 capsules",
+        "ru": "2 капсулы",
+        "lt": "2 kapsulės"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ashwagandha",
+          "amount": 600,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-calcium",
+      "name": "Calcium carbonate (500 mg calcium)",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": {
+        "en": "Calcium carbonate (500 mg calcium)",
+        "ru": "Карбонат кальция (500 мг кальция)",
+        "lt": "Kalcio karbonatas (500 mg kalcio)"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "calcium",
+          "amount": 500,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-folic-acid",
+      "name": "Folic acid 400 µg",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": {
+        "en": "Folic acid 400 µg",
+        "ru": "Фолиевая кислота 400 мкг",
+        "lt": "Folio rūgštis 400 µg"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "folate",
+          "amount": 400,
+          "unit": "µg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-vitamin-b12",
+      "name": "Vitamin B12 (cyanocobalamin) 100 µg",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": {
+        "en": "Vitamin B12 (cyanocobalamin) 100 µg",
+        "ru": "Витамин B12 (цианокобаламин) 100 мкг",
+        "lt": "Vitaminas B12 (cianokobalaminas) 100 µg"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "vitamin-b12",
+          "amount": 100,
+          "unit": "µg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-glycine",
+      "name": "Glycine powder",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 scoop (3 g)",
+      "names": {
+        "en": "Glycine powder",
+        "ru": "Порошок глицина",
+        "lt": "Glicino milteliai"
+      },
+      "servings": {
+        "en": "1 scoop (3 g)",
+        "ru": "1 мерная ложка (3 г)",
+        "lt": "1 samtelis (3 g)"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "glycine",
+          "amount": 3,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-taurine",
+      "name": "Taurine 1 g",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 capsule",
+      "names": {
+        "en": "Taurine 1 g",
+        "ru": "Таурин 1 г",
+        "lt": "Taurinas 1 g"
+      },
+      "servings": {
+        "en": "1 capsule",
+        "ru": "1 капсула",
+        "lt": "1 kapsulė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "taurine",
+          "amount": 1000,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-collagen",
+      "name": "Hydrolysed collagen powder",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 scoop (5 g)",
+      "names": {
+        "en": "Hydrolysed collagen powder",
+        "ru": "Порошок гидролизованного коллагена",
+        "lt": "Hidrolizuoto kolageno milteliai"
+      },
+      "servings": {
+        "en": "1 scoop (5 g)",
+        "ru": "1 мерная ложка (5 г)",
+        "lt": "1 samtelis (5 g)"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "collagen",
+          "amount": 5,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-omeprazole",
+      "name": "Omeprazole 20 mg",
+      "brand": null,
+      "kind": "medicine",
+      "serving": "1 gastro-resistant capsule",
+      "names": {
+        "en": "Omeprazole 20 mg",
+        "ru": "Омепразол 20 мг",
+        "lt": "Omeprazolas 20 mg"
+      },
+      "servings": {
+        "en": "1 gastro-resistant capsule",
+        "ru": "1 кишечнорастворимая капсула",
+        "lt": "1 skrandyje neiri kapsulė"
+      },
+      "symbol": "cross.case.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "omeprazole",
+          "amount": 20,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-psyllium",
+      "name": "Plain psyllium husk",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 sachet (3.5 g)",
+      "names": {
+        "en": "Plain psyllium husk",
+        "ru": "Оболочка семян подорожника без добавок",
+        "lt": "Grynos balkšvųjų gysločių luobelės"
+      },
+      "servings": {
+        "en": "1 sachet (3.5 g)",
+        "ru": "1 пакетик (3,5 г)",
+        "lt": "1 paketėlis (3,5 g)"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "psyllium",
+          "amount": 3.5,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-niacin-ir",
+      "name": "Immediate-release nicotinic acid 25 mg",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 tablet",
+      "names": {
+        "en": "Immediate-release nicotinic acid 25 mg",
+        "ru": "Никотиновая кислота быстрого высвобождения 25 мг",
+        "lt": "Greito atpalaidavimo nikotino rūgštis 25 mg"
+      },
+      "servings": {
+        "en": "1 tablet",
+        "ru": "1 таблетка",
+        "lt": "1 tabletė"
+      },
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "niacin-ir",
+          "amount": 25,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-beer-500",
+      "name": "Beer (500 mL)",
+      "brand": null,
+      "kind": "food",
+      "serving": "500 mL · 5% ABV",
+      "names": {
+        "en": "Beer (500 mL)",
+        "ru": "Пиво (500 мл)",
+        "lt": "Alus (500 ml)"
+      },
+      "servings": {
+        "en": "500 mL · 5% ABV",
+        "ru": "500 мл · 5 % об.",
+        "lt": "500 ml · 5 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 500,
+        "abvPercent": 5
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 19.725,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-beer-330",
+      "name": "Beer (330 mL)",
+      "brand": null,
+      "kind": "food",
+      "serving": "330 mL · 5% ABV",
+      "names": {
+        "en": "Beer (330 mL)",
+        "ru": "Пиво (330 мл)",
+        "lt": "Alus (330 ml)"
+      },
+      "servings": {
+        "en": "330 mL · 5% ABV",
+        "ru": "330 мл · 5 % об.",
+        "lt": "330 ml · 5 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 330,
+        "abvPercent": 5
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 13.0185,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-wine",
+      "name": "Glass of wine",
+      "brand": null,
+      "kind": "food",
+      "serving": "150 mL · 12.5% ABV",
+      "names": {
+        "en": "Glass of wine",
+        "ru": "Бокал вина",
+        "lt": "Taurė vyno"
+      },
+      "servings": {
+        "en": "150 mL · 12.5% ABV",
+        "ru": "150 мл · 12,5 % об.",
+        "lt": "150 ml · 12,5 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 150,
+        "abvPercent": 12.5
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 14.79375,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-sparkling",
+      "name": "Champagne or prosecco",
+      "brand": null,
+      "kind": "food",
+      "serving": "125 mL · 12% ABV",
+      "names": {
+        "en": "Champagne or prosecco",
+        "ru": "Шампанское или просекко",
+        "lt": "Šampanas arba prosecco"
+      },
+      "servings": {
+        "en": "125 mL · 12% ABV",
+        "ru": "125 мл · 12 % об.",
+        "lt": "125 ml · 12 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 125,
+        "abvPercent": 12
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 11.835,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-spirits",
+      "name": "Shot of spirits",
+      "brand": null,
+      "kind": "food",
+      "serving": "40 mL · 40% ABV",
+      "names": {
+        "en": "Shot of spirits",
+        "ru": "Порция крепкого алкоголя",
+        "lt": "Stipriojo alkoholinio gėrimo taurelė"
+      },
+      "servings": {
+        "en": "40 mL · 40% ABV",
+        "ru": "40 мл · 40 % об.",
+        "lt": "40 ml · 40 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 40,
+        "abvPercent": 40
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 12.624,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-cocktail",
+      "name": "Cocktail (example)",
+      "brand": null,
+      "kind": "food",
+      "serving": "200 mL · 10% ABV",
+      "names": {
+        "en": "Cocktail (example)",
+        "ru": "Коктейль (пример)",
+        "lt": "Kokteilis (pavyzdys)"
+      },
+      "servings": {
+        "en": "200 mL · 10% ABV",
+        "ru": "200 мл · 10 % об.",
+        "lt": "200 ml · 10 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 200,
+        "abvPercent": 10
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 15.78,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-cider",
+      "name": "Cider",
+      "brand": null,
+      "kind": "food",
+      "serving": "330 mL · 4.5% ABV",
+      "names": {
+        "en": "Cider",
+        "ru": "Сидр",
+        "lt": "Sidras"
+      },
+      "servings": {
+        "en": "330 mL · 4.5% ABV",
+        "ru": "330 мл · 4,5 % об.",
+        "lt": "330 ml · 4,5 tūrio %"
+      },
+      "drink": {
+        "volumeMl": 330,
+        "abvPercent": 4.5
+      },
+      "symbol": "wineglass",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ethanol",
+          "amount": 11.71665,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    }
+  ]
+}

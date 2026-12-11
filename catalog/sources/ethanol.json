@@ -1,0 +1,335 @@
+{
+  "id": "ethanol",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ethanol-pk",
+      "title": "Population Pharmacokinetics as a Tool to Reevaluate the Complex Disposition of Ethanol in the Fed and Fasted States",
+      "publisher": "Journal of Clinical Pharmacology",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36688276/",
+      "supports": [
+        {
+          "path": "plasma.vmaxGPerH",
+          "topic": "pharmacokinetics",
+          "param": "vmaxGPerH",
+          "value": "Nonlinear elimination and slower absorption with food. The fitted fasted maximum in the study was 6.31 g/h."
+        }
+      ]
+    },
+    {
+      "key": "biphasic",
+      "title": "Biphasic effects of alcohol as a function of circadian phase",
+      "publisher": "Sleep",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23288980/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Subjective stimulation varied with the ascending and descending limbs."
+        }
+      ]
+    },
+    {
+      "key": "sleep-architecture",
+      "title": "Effects of alcohol on polysomnographically recorded sleep in healthy subjects",
+      "publisher": "Alcoholism: Clinical and Experimental Research",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16930215/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Presleep alcohol altered REM sleep."
+        }
+      ]
+    },
+    {
+      "key": "niaaa-hangover",
+      "title": "Hangovers",
+      "publisher": "NIAAA",
+      "type": "factsheet",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Symptoms often peak near the end of clearance and may persist into the next day."
+        }
+      ]
+    },
+    {
+      "key": "cdc-caffeine",
+      "title": "Effects of Mixing Alcohol and Caffeine",
+      "publisher": "CDC",
+      "type": "factsheet",
+      "url": "https://www.cdc.gov/alcohol/about-alcohol-use/alcohol-caffeine.html",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Caffeine can increase perceived alertness while alcohol impairment persists."
+        }
+      ]
+    },
+    {
+      "key": "who-alcohol",
+      "title": "Alcohol",
+      "publisher": "WHO",
+      "type": "factsheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Alcohol carries health risks, including dependence and harm during pregnancy."
+        }
+      ]
+    },
+    {
+      "key": "uk-low-risk",
+      "title": "UK Chief Medical Officers’ Low Risk Drinking Guidelines",
+      "publisher": "Department of Health",
+      "type": "regulator",
+      "url": "https://www.gov.uk/government/publications/alcohol-consumption-advice-on-low-risk-drinking",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "The UK weekly guideline is a population risk benchmark, not a recommended amount."
+        }
+      ]
+    },
+    {
+      "key": "niaaa-medicines",
+      "title": "Alcohol-Medication Interactions: Potentially Dangerous Mixes",
+      "publisher": "NIAAA",
+      "type": "factsheet",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/alcohol-medication-interactions-potentially-dangerous-mixes",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "NSAIDs, acetaminophen and sedative medicines have distinct interactions with alcohol."
+        }
+      ]
+    },
+    {
+      "key": "nhs-cetirizine",
+      "title": "Common questions about cetirizine",
+      "publisher": "NHS",
+      "type": "factsheet",
+      "url": "https://www.nhs.uk/medicines/cetirizine/common-questions-about-cetirizine/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Alcohol can increase sleepiness with cetirizine."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.kaPerH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.fedKaPerH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.vmaxGPerH": {
+      "class": "fitted",
+      "sources": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.kmGPerL": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.referenceGPerL": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.populationWeightKg": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.populationLPerKg": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.maleLPerKg": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "plasma.femaleLPerKg": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ethanol-pk"
+      ]
+    },
+    "effects.relaxation.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "biphasic"
+      ]
+    },
+    "effects.relaxation.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "biphasic"
+      ]
+    },
+    "effects.relaxation.driver.fallingFraction": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "biphasic"
+      ]
+    },
+    "effects.impairment.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "cdc-caffeine",
+        "niaaa-hangover"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "cdc-caffeine",
+        "niaaa-hangover"
+      ]
+    },
+    "effects.impairment.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "cdc-caffeine",
+        "niaaa-hangover"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "cdc-caffeine",
+        "niaaa-hangover"
+      ]
+    },
+    "effects.sleep-disruption.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "sleep-architecture"
+      ]
+    },
+    "effects.sleep-disruption.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "sleep-architecture"
+      ]
+    },
+    "effects.next-day.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "niaaa-hangover"
+      ]
+    },
+    "effects.next-day.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "niaaa-hangover"
+      ]
+    },
+    "effects.next-day.driver.thresholdLevel": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "niaaa-hangover"
+      ]
+    },
+    "effects.next-day.driver.releaseHalfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "niaaa-hangover"
+      ]
+    },
+    "effects.next-day.driver.decayHalfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "niaaa-hangover"
+      ]
+    },
+    "plasma.fedAvailability": {"class": "fitted", "sources": [], "basis": ["ethanol-pk"]}
+  },
+  "sideEffects": [
+    {
+      "name": "Impaired coordination and judgment",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "cdc-caffeine"
+    },
+    {
+      "name": "Next-day symptoms",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "niaaa-hangover"
+    }
+  ],
+  "contradictions": [],
+  "notes": "Single-compartment approximation. The fitted study used two compartments and a food effect on elimination as well as absorption. Distribution fractions, the relative scale, all effect thresholds and recovery parameters are editorial. Delayed burden is not a measured metabolite.",
+  "longQuotes": []
+}

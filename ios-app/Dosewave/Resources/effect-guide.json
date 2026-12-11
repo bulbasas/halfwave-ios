@@ -1,0 +1,2741 @@
+{
+  "schema": 1,
+  "journalOnly": [
+    {
+      "id": "vitamin-b12",
+      "name": {
+        "en": "Vitamin B12 (oral)",
+        "ru": "Витамин B12 (внутрь)",
+        "lt": "Vitaminas B12 (geriamasis)"
+      },
+      "aliases": [
+        "cobalamin",
+        "кобаламин",
+        "kobalaminas"
+      ],
+      "kind": "supplement",
+      "unit": "µg",
+      "color": "#c8899c",
+      "journalOnly": true,
+      "note": "Record the oral amount on the label. Absorption depends on the cause of deficiency and body stores can last years.",
+      "noteRu": "Укажите количество витамина B12 с этикетки. Всасывание зависит от причины дефицита. Запасов в организме может хватать на годы.",
+      "noteLt": "Įrašykite etiketėje nurodytą geriamojo B12 kiekį. Pasisavinimas priklauso nuo stokos priežasties, o atsargų gali užtekti keleriems metams."
+    },
+    {
+      "id": "calcium",
+      "name": {
+        "en": "Calcium (elemental)",
+        "ru": "Кальций (элементарный)",
+        "lt": "Kalcis (elementinis)"
+      },
+      "aliases": [
+        "elemental calcium",
+        "элементарный кальций",
+        "elementinis kalcis"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "color": "#979fac",
+      "journalOnly": true,
+      "note": "Use the elemental calcium amount on the label. Bone and blood calcium depend on diet, hormones and kidney function.",
+      "noteRu": "Указывайте массу элементарного кальция по этикетке. Содержание кальция в костях и крови зависит от питания, гормонов и работы почек.",
+      "noteLt": "Įrašykite etiketėje nurodytą elementinio kalcio kiekį. Kalcio kiekis kauluose ir kraujyje priklauso nuo mitybos, hormonų ir inkstų veiklos."
+    },
+    {
+      "id": "sodium",
+      "name": {
+        "en": "Sodium",
+        "ru": "Натрий",
+        "lt": "Natris"
+      },
+      "aliases": [
+        "elemental sodium",
+        "натрий в напитках",
+        "natrio kiekis"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "color": "#70a6c1",
+      "journalOnly": true,
+      "note": "Enter sodium in milligrams, including sodium in electrolyte drinks. Table salt has a different mass.",
+      "noteRu": "Указывайте натрий в миллиграммах, в том числе в электролитных напитках. Масса поваренной соли отличается.",
+      "noteLt": "Įrašykite natrio kiekį miligramais, įskaitant esantį elektrolitų gėrimuose. Valgomosios druskos masė skiriasi."
+    },
+    {
+      "id": "potassium",
+      "name": {
+        "en": "Potassium",
+        "ru": "Калий",
+        "lt": "Kalis"
+      },
+      "aliases": [
+        "elemental potassium",
+        "элементарный калий",
+        "elementinis kalis"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "color": "#92aa63",
+      "journalOnly": true,
+      "note": "Enter elemental potassium in milligrams. Kidney function and some medicines strongly influence blood potassium.",
+      "noteRu": "Указывайте элементарный калий в миллиграммах. На уровень калия в крови существенно влияют функция почек и некоторые лекарства.",
+      "noteLt": "Įrašykite elementinio kalio kiekį miligramais. Kalio koncentracija kraujyje labai priklauso nuo inkstų veiklos ir kai kurių vaistų."
+    },
+    {
+      "id": "ashwagandha",
+      "name": {
+        "en": "Ashwagandha",
+        "ru": "Ашваганда",
+        "lt": "Ašvaganda"
+      },
+      "aliases": [
+        "Withania somnifera",
+        "витания снотворная",
+        "migdomoji vitanija"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "color": "#b99565",
+      "journalOnly": true,
+      "note": "Record the extract and plant part from the label. Root powder, root extracts and leaf extracts differ in composition.",
+      "noteRu": "Записывайте вид экстракта и часть растения по этикетке. Порошок корня, экстракты корня и листьев различаются по составу.",
+      "noteLt": "Įrašykite etiketėje nurodytą ekstraktą ir augalo dalį. Šaknų miltelių, šaknų bei lapų ekstraktų sudėtis skiriasi."
+    },
+    {
+      "id": "rhodiola",
+      "name": {
+        "en": "Rhodiola rosea",
+        "ru": "Родиола розовая",
+        "lt": "Rausvoji rodiolė"
+      },
+      "aliases": [
+        "golden root",
+        "золотой корень",
+        "auksinė šaknis"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "color": "#c48686",
+      "journalOnly": true,
+      "note": "Record the extract name and amount. Products vary in their active constituents and studies use different preparations.",
+      "noteRu": "Записывайте название и количество экстракта. Содержание действующих веществ различается, в исследованиях применялись разные препараты.",
+      "noteLt": "Įrašykite ekstrakto pavadinimą ir kiekį. Veikliųjų medžiagų kiekis skiriasi, o tyrimuose vartoti skirtingi preparatai."
+    },
+    {
+      "id": "nicotine",
+      "name": {
+        "en": "Nicotine",
+        "ru": "Никотин",
+        "lt": "Nikotinas"
+      },
+      "aliases": [
+        "nicotine replacement",
+        "никотинзаместительная терапия",
+        "pakaitinė nikotino terapija"
+      ],
+      "kind": "medicine",
+      "unit": "mg",
+      "color": "#a19aa6",
+      "journalOnly": true,
+      "note": "Record the route and product. A patch, gum and inhaled nicotine deliver nicotine at very different rates.",
+      "noteRu": "Записывайте средство и способ применения. Пластырь, жевательная резинка и ингаляция доставляют никотин с разной скоростью.",
+      "noteLt": "Įrašykite preparatą ir vartojimo būdą. Pleistro, kramtomosios gumos ir įkvepiamo nikotino pasisavinimo greitis labai skiriasi."
+    },
+    {
+      "id": "iodine",
+      "name": {
+        "en": "Iodine",
+        "ru": "Йод",
+        "lt": "Jodas"
+      },
+      "aliases": [
+        "dietary iodine",
+        "пищевой йод",
+        "maistinis jodas"
+      ],
+      "kind": "supplement",
+      "unit": "µg",
+      "color": "#9181b0",
+      "journalOnly": true,
+      "note": "Use the iodine amount in micrograms. Kelp weight alone gives no reliable iodine amount.",
+      "noteRu": "Указывайте йод в микрограммах. По массе ламинарии нельзя надёжно определить количество йода.",
+      "noteLt": "Įrašykite jodo kiekį mikrogramais. Vien pagal jūrų dumblių masę patikimai nustatyti jodo kiekio negalima."
+    },
+    {
+      "id": "selenium",
+      "name": {
+        "en": "Selenium",
+        "ru": "Селен",
+        "lt": "Selenas"
+      },
+      "aliases": [
+        "dietary selenium",
+        "пищевой селен",
+        "maistinis selenas"
+      ],
+      "kind": "supplement",
+      "unit": "µg",
+      "color": "#8ba390",
+      "journalOnly": true,
+      "note": "Record selenium in micrograms and include combination supplements. Food sources also contribute.",
+      "noteRu": "Записывайте селен в микрограммах, учитывая комбинированные добавки. Селен также поступает с пищей.",
+      "noteLt": "Įrašykite seleno kiekį mikrogramais, įskaitant sudėtinius papildus. Seleno gaunama ir su maistu."
+    },
+    {
+      "id": "biotin",
+      "name": {
+        "en": "Biotin (B7)",
+        "ru": "Биотин (B7)",
+        "lt": "Biotinas (B7)"
+      },
+      "aliases": [
+        "vitamin B7",
+        "витамин B7",
+        "vitaminas B7"
+      ],
+      "kind": "supplement",
+      "unit": "µg",
+      "color": "#a08aa9",
+      "journalOnly": true,
+      "note": "Check whether the label uses milligrams or micrograms. The amount and time of the last dose can matter before a blood test.",
+      "noteRu": "Проверьте, указаны ли на этикетке миллиграммы или микрограммы. Перед анализом крови могут быть важны доза и время последнего приёма.",
+      "noteLt": "Patikrinkite, ar etiketėje nurodyti miligramai, ar mikrogramai. Prieš kraujo tyrimą gali būti svarbi paskutinė dozė ir jos vartojimo laikas."
+    },
+    {
+      "id": "vitamin-a",
+      "name": {
+        "en": "Preformed vitamin A",
+        "ru": "Витамин A (ретинол)",
+        "lt": "Vitaminas A (retinolis)"
+      },
+      "aliases": [
+        "retinol",
+        "ретинол",
+        "retinolis"
+      ],
+      "kind": "supplement",
+      "unit": "µg",
+      "color": "#cd9260",
+      "journalOnly": true,
+      "note": "Enter preformed vitamin A as micrograms of retinol activity equivalents (RAE). Beta-carotene is a separate source with different risks.",
+      "noteRu": "Для ретинола и его эфиров укажите количество в микрограммах эквивалента активности ретинола (RAE). У бета-каротина другой профиль риска.",
+      "noteLt": "Retinolio ir jo esterių kiekį įrašykite mikrogramais retinolio aktyvumo ekvivalentų (RAE). Beta karoteno keliama rizika skiriasi."
+    },
+    {
+      "id": "psyllium",
+      "name": {
+        "en": "Psyllium husk",
+        "ru": "Псиллиум (оболочка семян подорожника)",
+        "lt": "Balkšvųjų gysločių sėklų luobelės"
+      },
+      "aliases": [
+        "ispaghula husk",
+        "шелуха подорожника",
+        "gysločių luobelės"
+      ],
+      "kind": "supplement",
+      "unit": "g",
+      "color": "#b49d7f",
+      "journalOnly": true,
+      "note": "The husk absorbs water in the bowel. Fluid intake and bowel transit determine its local action.",
+      "noteRu": "Оболочка семян связывает воду в кишечнике. Действие зависит от питья и скорости кишечного транзита.",
+      "noteLt": "Luobelės žarnyne sugeria vandenį. Vietinis poveikis priklauso nuo suvartotų skysčių ir žarnyno turinio slinkimo greičio."
+    }
+  ],
+  "effects": {
+    "beta-alanine/carnosine": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "modelled",
+      "timing": "long-term",
+      "label": {
+        "en": "Muscle carnosine buildup",
+        "ru": "Накопление карнозина в мышцах",
+        "lt": "Karnozino kaupimasis raumenyse"
+      },
+      "summary": {
+        "en": "The model estimates how muscle carnosine builds up over weeks of regular intake.",
+        "ru": "Модель оценивает, как карнозин накапливается в мышцах за недели регулярного приёма.",
+        "lt": "Modelis apytikriai rodo, kaip reguliariai vartojant beta alaniną per kelias savaites raumenyse kaupiasi karnozinas."
+      },
+      "sourceKeys": [
+        "hill-2007-carnosine"
+      ]
+    },
+    "beta-alanine/paresthesia": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "harmless",
+      "signal": "felt",
+      "confidence": "modelled",
+      "timing": "acute",
+      "label": {
+        "en": "Skin tingling",
+        "ru": "Покалывание кожи",
+        "lt": "Odos dilgčiojimas"
+      },
+      "summary": {
+        "en": "Immediate-release beta-alanine can cause tingling soon after a serving, especially a large one. Slower-release products can feel different.",
+        "ru": "Вскоре после приёма бета-аланина быстрого высвобождения возможно покалывание, особенно после большой порции. У форм замедленного высвобождения ощущения могут отличаться.",
+        "lt": "Netrukus po greito atpalaidavimo beta alanino dozės, ypač didelės, gali pradėti dilgčioti odą. Lėčiau atpalaiduojami preparatai gali veikti kitaip."
+      },
+      "sourceKeys": [
+        "decombaz-2012-paresthesia"
+      ]
+    },
+    "caffeine/alertness": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "modelled",
+      "timing": "acute",
+      "label": {
+        "en": "Alertness",
+        "ru": "Бодрость",
+        "lt": "Budrumas"
+      },
+      "summary": {
+        "en": "Alertness may increase within the first hour after caffeine and ease over the next several hours. Regular use can lessen the response.",
+        "ru": "В первый час после приёма кофеина вы можете почувствовать себя бодрее. В следующие несколько часов эффект обычно ослабевает. При регулярном употреблении он может быть слабее.",
+        "lt": "Per pirmąją valandą po kofeino vartojimo budrumas gali padidėti ir per tolesnes kelias valandas palaipsniui mažėti. Reguliariai vartojant poveikis gali susilpnėti."
+      },
+      "sourceKeys": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "caffeine/jitters": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Jitters and restlessness",
+        "ru": "Дрожь и беспокойство",
+        "lt": "Drebulys ir nerimas"
+      },
+      "summary": {
+        "en": "Higher caffeine exposure may bring on shakiness or restlessness. Sensitivity varies.",
+        "ru": "При более высоком уровне кофеина могут появиться дрожь или беспокойство. Чувствительность индивидуальна.",
+        "lt": "Esant didesnei kofeino koncentracijai gali sustiprėti drebulys ar nerimas. Jautrumas kofeinui skiriasi."
+      },
+      "sourceKeys": [
+        "issn-2021-caffeine"
+      ]
+    },
+    "citrulline/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "modelled",
+      "timing": "acute",
+      "label": {
+        "en": "Citrulline in blood",
+        "ru": "Цитруллин в крови",
+        "lt": "Citrulino koncentracija kraujyje"
+      },
+      "summary": {
+        "en": "Citrulline supplies arginine for nitric oxide production. The curve follows absorption near the first hour, while perceived muscle pump depends on exercise and formulation.",
+        "ru": "Цитруллин служит источником аргинина для образования оксида азота. Кривая отражает всасывание примерно в первый час, а ощущение наполнения мышц зависит от нагрузки и формы продукта.",
+        "lt": "Citrulinas yra arginino, reikalingo azoto monoksido gamybai, šaltinis. Kreivė rodo pasisavinimą maždaug per pirmą valandą, o raumenų pilnumo pojūtis priklauso nuo krūvio ir preparato formos."
+      },
+      "sourceKeys": [
+        "moinard-2008-citrudose",
+        "schwedhelm-2008-citrulline-pkpd"
+      ]
+    },
+    "creatine/saturation": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "modelled",
+      "timing": "long-term",
+      "label": {
+        "en": "Muscle creatine stores",
+        "ru": "Запасы креатина в мышцах",
+        "lt": "Kreatino atsargos raumenyse"
+      },
+      "summary": {
+        "en": "Regular intake can gradually increase muscle creatine stores. The curve tracks this buildup.",
+        "ru": "При регулярном приёме запасы креатина в мышцах могут постепенно расти. Кривая отражает это накопление.",
+        "lt": "Reguliariai vartojant kreatiną jo atsargos raumenyse gali pamažu didėti. Kreivė rodo šį kaupimąsi."
+      },
+      "sourceKeys": [
+        "hultman-1996-loading"
+      ]
+    },
+    "ibuprofen/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Pain relief",
+        "ru": "Облегчение боли",
+        "lt": "Skausmo malšinimas"
+      },
+      "summary": {
+        "en": "Pain may ease in the first hours after an oral dose. The timing varies with the formulation, food and cause of pain.",
+        "ru": "Боль может ослабеть в первые часы после приёма внутрь. Время зависит от формы препарата, еды и причины боли.",
+        "lt": "Išgėrus ibuprofeno skausmas gali palengvėti per pirmąsias valandas. Laikas priklauso nuo preparato formos, maisto ir skausmo priežasties."
+      },
+      "sourceKeys": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "iron/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Iron in serum",
+        "ru": "Железо в сыворотке крови",
+        "lt": "Geležis kraujo serume"
+      },
+      "summary": {
+        "en": "The curve approximates the short-term change in serum iron after oral intake.",
+        "ru": "Кривая приблизительно показывает, как меняется уровень железа в сыворотке крови вскоре после приёма внутрь.",
+        "lt": "Kreivė apytikriai rodo, kaip išgėrus geležies preparato trumpam pakinta geležies koncentracija kraujo serume."
+      },
+      "sourceKeys": [
+        "leary-2016-ferrous-sulfate-pk"
+      ]
+    },
+    "l-theanine/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "modelled",
+      "timing": "acute",
+      "label": {
+        "en": "Theanine in blood",
+        "ru": "Теанин в крови",
+        "lt": "Teanino koncentracija kraujyje"
+      },
+      "summary": {
+        "en": "The curve follows blood theanine in the first hours after a serving. Changes in attention or relaxation vary by task and by whether caffeine was taken too.",
+        "ru": "Кривая отражает уровень теанина в крови в первые часы после порции. Внимание и ощущение спокойствия могут меняться по-разному в зависимости от задачи и совместного приёма кофеина.",
+        "lt": "Kreivė rodo teanino kiekį kraujyje per pirmąsias valandas po porcijos. Dėmesio ar atsipalaidavimo pokyčiai priklauso nuo užduoties ir kartu suvartoto kofeino."
+      },
+      "sourceKeys": [
+        "vanderpijl-2010-theanine-pk",
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "l-tyrosine/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "modelled",
+      "timing": "acute",
+      "label": {
+        "en": "Tyrosine in blood",
+        "ru": "Тирозин в крови",
+        "lt": "Tirozinas kraujyje"
+      },
+      "summary": {
+        "en": "Blood tyrosine rises in the first hours after a serving. Any change in attention depends on the task and the demands placed on the person.",
+        "ru": "Уровень тирозина в крови растёт в первые часы после порции. Возможные изменения внимания зависят от задачи и нагрузки.",
+        "lt": "Išgėrus porciją tirozino kiekis kraujyje didėja per pirmąsias valandas. Galimi dėmesio pokyčiai priklauso nuo užduoties ir patiriamo krūvio."
+      },
+      "sourceKeys": [
+        "vanderest-2017-tyrosine-dose",
+        "jongkees-2015-tyrosine-review"
+      ]
+    },
+    "magnesium/saturation": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Magnesium intake trend",
+        "ru": "Динамика потребления магния",
+        "lt": "Magnio vartojimo tendencija"
+      },
+      "summary": {
+        "en": "The curve reflects magnesium intake over time. Blood magnesium would require a laboratory measurement.",
+        "ru": "Кривая отражает потребление магния за длительный период. Уровень магния в крови определяют лабораторным анализом.",
+        "lt": "Kreivė atspindi ilgalaikį magnio vartojimą. Magnio koncentracija kraujyje nustatoma laboratoriniu tyrimu."
+      },
+      "sourceKeys": [
+        "zhang-2016-mg-dose-time"
+      ]
+    },
+    "melatonin/sleep-onset": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Falling asleep",
+        "ru": "Засыпание",
+        "lt": "Užmigimas"
+      },
+      "summary": {
+        "en": "Immediate-release melatonin may help some people fall asleep. The timing varies.",
+        "ru": "Мелатонин с немедленным высвобождением может облегчать засыпание у некоторых людей. Время действия индивидуально.",
+        "lt": "Greito atpalaidavimo melatoninas kai kuriems žmonėms gali padėti užmigti. Poveikio laikas skiriasi."
+      },
+      "sourceKeys": [
+        "harpsoe-2015-pk-review",
+        "zhdanova-2001-dose"
+      ]
+    },
+    "melatonin/grogginess": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Lingering drowsiness",
+        "ru": "Остаточная сонливость",
+        "lt": "Užsitęsęs mieguistumas"
+      },
+      "summary": {
+        "en": "Drowsiness may linger as melatonin levels fall. Its duration is uncertain.",
+        "ru": "Сонливость может сохраняться, когда уровень мелатонина уже снижается. Её продолжительность трудно предсказать.",
+        "lt": "Mieguistumas gali išlikti ir mažėjant melatonino koncentracijai. Jo trukmę sunku numatyti."
+      },
+      "sourceKeys": [
+        "nave-2002-residual"
+      ]
+    },
+    "nitrate/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "modelled",
+      "timing": "acute",
+      "label": {
+        "en": "Nitrite in blood",
+        "ru": "Нитрит в крови",
+        "lt": "Nitritai kraujyje"
+      },
+      "summary": {
+        "en": "Bacteria in the mouth help convert dietary nitrate into nitrite, which rises in blood over the next few hours. Antibacterial mouthwash can weaken this response.",
+        "ru": "Бактерии полости рта помогают превращать пищевой нитрат в нитрит, уровень которого в крови растёт в последующие часы. Антибактериальный ополаскиватель может ослабить этот отклик.",
+        "lt": "Burnos bakterijos padeda su maistu gautus nitratus paversti nitritais, kurių kiekis kraujyje auga per kelias valandas. Antibakterinis burnos skalavimo skystis gali susilpninti šį atsaką."
+      },
+      "sourceKeys": [
+        "wylie-2013-beetroot-dose-response",
+        "govoni-2008-mouthwash"
+      ]
+    },
+    "nitrate/adaptation": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Response to regular nitrate intake",
+        "ru": "Отклик на регулярный приём нитратов",
+        "lt": "Atsakas į reguliarų nitratų vartojimą"
+      },
+      "summary": {
+        "en": "This index follows the slower response to repeated nitrate intake over several days.",
+        "ru": "Индекс отражает более медленный отклик на повторный приём нитратов в течение нескольких дней.",
+        "lt": "Šis rodiklis atspindi lėtesnį atsaką į kelias dienas iš eilės vartojamus nitratus."
+      },
+      "sourceKeys": [
+        "vanhatalo-2010-nitrate-chronic"
+      ]
+    },
+    "paracetamol/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Pain relief",
+        "ru": "Облегчение боли",
+        "lt": "Skausmo malšinimas"
+      },
+      "summary": {
+        "en": "Pain may ease during the first hours after a standard oral tablet. Absorption and the cause of pain affect how closely relief follows the curve.",
+        "ru": "После обычной таблетки боль может уменьшиться в первые часы. Насколько облегчение совпадёт с кривой, зависит от всасывания и причины боли.",
+        "lt": "Išgėrus įprastą tabletę skausmas gali sumažėti per pirmąsias valandas. Kiek palengvėjimas atitiks kreivę, priklauso nuo pasisavinimo ir skausmo priežasties."
+      },
+      "sourceKeys": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    },
+    "vitamin-c/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Vitamin C intake index",
+        "ru": "Индекс принятой дозы витамина C",
+        "lt": "Suvartotos vitamino C dozės indeksas"
+      },
+      "summary": {
+        "en": "The index scales with the swallowed dose. The fraction absorbed falls at larger doses, so doubling the index does not imply double the blood concentration.",
+        "ru": "Индекс пропорционален принятой дозе. При больших дозах доля всосавшегося витамина снижается, поэтому удвоение индекса не означает удвоения концентрации в крови.",
+        "lt": "Indeksas proporcingas suvartotai dozei. Didėjant dozei pasisavinama mažesnė jos dalis, todėl dvigubas indeksas nereiškia dvigubos koncentracijos kraujyje."
+      },
+      "sourceKeys": [
+        "levine-1996-vitamin-c-pk",
+        "nih-ods-vitamin-c-hp-2025"
+      ]
+    },
+    "vitamin-d3/saturation": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Vitamin D trend",
+        "ru": "Динамика витамина D",
+        "lt": "Vitamino D kiekio kitimas"
+      },
+      "summary": {
+        "en": "This index tracks a trend over weeks. A blood test is needed to determine vitamin D status.",
+        "ru": "Индекс отражает динамику за несколько недель. Для оценки обеспеченности витамином D нужен анализ крови.",
+        "lt": "Rodiklis atspindi kelių savaičių tendenciją. Vitamino D kiekiui organizme įvertinti reikia kraujo tyrimo."
+      },
+      "sourceKeys": [
+        "jones-2014-25ohd-halflife",
+        "heaney-2003-dose-response"
+      ]
+    },
+    "zinc/response": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Zinc in blood",
+        "ru": "Цинк в крови",
+        "lt": "Cinkas kraujyje"
+      },
+      "summary": {
+        "en": "The curve approximates the short-term change in circulating zinc after oral intake.",
+        "ru": "Кривая приблизительно показывает, как меняется уровень цинка в крови вскоре после приёма внутрь.",
+        "lt": "Kreivė apytikriai rodo, kaip išgėrus cinko preparato trumpam pakinta cinko koncentracija kraujyje."
+      },
+      "sourceKeys": [
+        "pecoud-1975-zinc-food"
+      ]
+    },
+    "caffeine/sleep-disruption": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Caffeine remaining at bedtime",
+        "ru": "Остаточное действие кофеина ко сну",
+        "lt": "Kofeino poveikis prieš miegą"
+      },
+      "summary": {
+        "en": "Read this curve at your bedtime. Caffeine still present then may delay sleep or shorten it, depending on the dose, timing and your sensitivity.",
+        "ru": "Смотрите на кривую в то время, когда ложитесь спать. Оставшийся кофеин может затруднять засыпание или сокращать сон в зависимости от дозы, времени приёма и чувствительности.",
+        "lt": "Žiūrėkite kreivės reikšmę tuo metu, kai einate miegoti. Likęs kofeinas gali apsunkinti užmigimą ar sutrumpinti miegą, priklausomai nuo dozės, vartojimo laiko ir jautrumo."
+      },
+      "sourceKeys": [
+        "drake-2013-caffeine-sleep",
+        "efsa-2015-caffeine"
+      ]
+    },
+    "caffeine/withdrawal-headache": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Withdrawal headache",
+        "ru": "Головная боль при отмене",
+        "lt": "Galvos skausmas nutraukus vartojimą"
+      },
+      "summary": {
+        "en": "After regular caffeine use, a missed or reduced dose can bring on a headache the next day.",
+        "ru": "После регулярного употребления кофеина пропуск или уменьшение порции может вызвать головную боль на следующий день.",
+        "lt": "Reguliariai vartojant kofeiną, praleidus ar sumažinus dozę kitą dieną gali skaudėti galvą."
+      },
+      "sourceKeys": [
+        "juliano-griffiths-2004-withdrawal"
+      ]
+    },
+    "citrulline/stomach-discomfort": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Stomach discomfort",
+        "ru": "Дискомфорт в животе",
+        "lt": "Pilvo diskomfortas"
+      },
+      "summary": {
+        "en": "Some people report stomach discomfort after citrulline malate. The curve approximates the first hours after a serving, especially a large one.",
+        "ru": "После приёма цитруллина малата у некоторых людей возникает дискомфорт в животе. Кривая приблизительно показывает первые часы после порции, особенно большой.",
+        "lt": "Pavartojus citrulino malato kai kuriems žmonėms atsiranda pilvo diskomfortas. Kreivė apytikriai rodo pirmąsias valandas po porcijos, ypač didelės."
+      },
+      "sourceKeys": [
+        "ods-exercise"
+      ]
+    },
+    "creatine/water-weight": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "harmless",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Water-related weight gain",
+        "ru": "Прибавка веса за счёт воды",
+        "lt": "Svorio prieaugis dėl vandens"
+      },
+      "summary": {
+        "en": "Muscles can retain more water as creatine stores increase over days to weeks. The curve tracks buildup and cannot estimate kilograms gained.",
+        "ru": "По мере накопления креатина за дни и недели в мышцах может задерживаться больше воды. Кривая отражает накопление, а прибавку в килограммах по ней определить нельзя.",
+        "lt": "Per kelias dienas ar savaites didėjant kreatino atsargoms raumenyse gali kauptis daugiau vandens. Kreivė rodo kaupimąsi, o svorio prieaugio kilogramais neįvertina."
+      },
+      "sourceKeys": [
+        "issn-2017-creatine",
+        "hultman-1996-loading"
+      ]
+    },
+    "creatine/gi-upset": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Abdominal discomfort or loose stools",
+        "ru": "Дискомфорт в животе или жидкий стул",
+        "lt": "Pilvo diskomfortas ar skystos išmatos"
+      },
+      "summary": {
+        "en": "A large single serving can cause loose stools or cramping. The curve marks the hours following intake, with a smaller response to split portions.",
+        "ru": "Большая разовая порция может вызвать жидкий стул или спазмы. Кривая отмечает часы после приёма и даёт меньший отклик при дробном приёме.",
+        "lt": "Didelė vienkartinė porcija gali sukelti viduriavimą ar pilvo spazmus. Kreivė apima kelias valandas po vartojimo, o vartojant mažesnėmis dalimis atsakas silpnesnis."
+      },
+      "sourceKeys": [
+        "ostojic-2008-gi"
+      ]
+    },
+    "ibuprofen/dyspepsia": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Indigestion",
+        "ru": "Дискомфорт в желудке",
+        "lt": "Nevirškinimas"
+      },
+      "summary": {
+        "en": "Indigestion or upper abdominal pain may occur after a tablet. The curve gives a rough exposure window and cannot assess bleeding.",
+        "ru": "После таблетки возможны тяжесть или боль в верхней части живота. Кривая ориентировочно показывает время действия, по ней нельзя оценить кровотечение.",
+        "lt": "Išgėrus tabletę gali būti juntamas sunkumas ar skausmas viršutinėje pilvo dalyje. Kreivė apytikriai rodo veikimo laiką, pagal ją kraujavimo įvertinti negalima."
+      },
+      "sourceKeys": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "ibuprofen/gi-bleeding": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Gastrointestinal bleeding",
+        "ru": "Желудочно-кишечное кровотечение",
+        "lt": "Kraujavimas iš virškinimo trakto"
+      },
+      "summary": {
+        "en": "Bleeding may occur at any time during use, sometimes without prior stomach pain. Risk rises with a history of ulcers or concurrent anticoagulants.",
+        "ru": "Кровотечение возможно в любой момент приёма, иногда без предшествующей боли в желудке. Риск выше при язве в анамнезе или приёме антикоагулянтов.",
+        "lt": "Kraujavimas gali prasidėti bet kuriuo vartojimo metu, kartais be ankstesnio skrandžio skausmo. Rizika didesnė anksčiau sirgus opalige ar kartu vartojant antikoaguliantus."
+      },
+      "sourceKeys": [
+        "emc-nurofen-200-smpc-2026"
+      ]
+    },
+    "iron/gi-upset": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Nausea or abdominal discomfort",
+        "ru": "Тошнота или дискомфорт в животе",
+        "lt": "Pykinimas ar pilvo diskomfortas"
+      },
+      "summary": {
+        "en": "Oral iron may cause nausea or stomach pain after a dose. The short window is approximate and depends on elemental iron, salt and food.",
+        "ru": "После приёма железа возможны тошнота и боль в животе. Окно приблизительное и зависит от количества элементарного железа, вида соли и еды.",
+        "lt": "Išgėrus geležies gali pykinti ar skaudėti pilvą. Nurodytas laikas apytikris ir priklauso nuo elementinės geležies kiekio, druskos formos ir maisto."
+      },
+      "sourceKeys": [
+        "tolkien-2015-ferrous-sulfate-gi",
+        "nih-ods-iron-hp-2025"
+      ]
+    },
+    "iron/dark-stools": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "harmless",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Dark stools",
+        "ru": "Потемнение стула",
+        "lt": "Patamsėjusios išmatos"
+      },
+      "summary": {
+        "en": "Unabsorbed oral iron can darken stools during use. Black, tarry stools can also indicate bleeding and need urgent assessment.",
+        "ru": "Невсосавшееся железо может окрашивать стул в тёмный цвет. Чёрный дегтеобразный стул бывает и признаком кровотечения. В этом случае срочно обратитесь за медицинской помощью.",
+        "lt": "Nepasisavinta geležis gali patamsinti išmatas. Juodos, degutą primenančios išmatos taip pat gali būti kraujavimo požymis. Tokiu atveju skubiai kreipkitės į medikus."
+      },
+      "sourceKeys": [
+        "efsa-2024-iron-ul",
+        "medlineplus-iron"
+      ]
+    },
+    "l-theanine/headache": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Headache",
+        "ru": "Головная боль",
+        "lt": "Galvos skausmas"
+      },
+      "summary": {
+        "en": "Headache ratings rose after theanine alone in one trial. The curve uses the hours after intake as a rough window for this possible symptom.",
+        "ru": "В одном исследовании после приёма одного теанина участники выше оценили интенсивность головной боли. Кривая лишь приблизительно отмечает часы, когда симптом возможен.",
+        "lt": "Viename tyrime po atskirai vartoto teanino dalyviai nurodė stipresnį galvos skausmą. Kreivė tik apytikriai rodo laiką po vartojimo, kai šis simptomas galimas."
+      },
+      "sourceKeys": [
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "l-tyrosine/task-inflexibility": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Difficulty switching tasks under pressure",
+        "ru": "Трудности с переключением между задачами при нагрузке",
+        "lt": "Sunkiau pereiti prie kitos užduoties patiriant įtampą"
+      },
+      "summary": {
+        "en": "After tyrosine, participants in one experiment had more difficulty changing strategy under high mental load. Everyday effects and their timing are uncertain.",
+        "ru": "В одном опыте после приёма тирозина участникам было труднее менять стратегию при высокой умственной нагрузке. Неясно, проявляется ли это в быту и когда.",
+        "lt": "Viename tyrime pavartojusiems tirozino buvo sunkiau pakeisti strategiją esant didelei protinei apkrovai. Neaišku, ar ir kada taip nutinka kasdienybėje."
+      },
+      "sourceKeys": [
+        "tyrosine-flexibility"
+      ]
+    },
+    "l-tyrosine/acute-symptoms": {
+      "mode": "insufficient",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Short-term symptoms",
+        "ru": "Кратковременные симптомы",
+        "lt": "Trumpalaikiai simptomai"
+      },
+      "summary": {
+        "en": "There is too little evidence to predict a typical symptom after a serving.",
+        "ru": "Данных недостаточно, чтобы предсказать характерный симптом после порции.",
+        "lt": "Duomenų per mažai, kad būtų galima numatyti būdingą simptomą po porcijos."
+      },
+      "sourceKeys": [
+        "vkm-2016-tyrosine",
+        "tyrosine-tolerance"
+      ],
+      "reason": {
+        "en": "Available studies do not establish a reproducible time course.",
+        "ru": "По имеющимся исследованиям нельзя определить, когда обычно появляются и проходят симптомы.",
+        "lt": "Tyrimuose nenustatyta pasikartojanti simptomų eiga."
+      }
+    },
+    "magnesium/loose-stools": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Loose stools",
+        "ru": "Послабление стула",
+        "lt": "Skystos išmatos"
+      },
+      "summary": {
+        "en": "Unabsorbed magnesium salts can draw water into the gut. The curve marks a rough post-dose window that depends on the salt and elemental amount.",
+        "ru": "Невсосавшиеся соли магния могут притягивать воду в просвет кишечника. Кривая приблизительно отмечает период после приёма с учётом количества элементарного магния, переносимость зависит и от соли.",
+        "lt": "Nepasisavintos magnio druskos gali pritraukti vandens į žarnyną. Kreivė apytikriai rodo laiką po dozės, o poveikis priklauso nuo druskos ir elementinio magnio kiekio."
+      },
+      "sourceKeys": [
+        "nih-ods-magnesium",
+        "costello-2023-mg-ul"
+      ]
+    },
+    "nitrate/gi-upset": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Upset stomach",
+        "ru": "Дискомфорт в желудке",
+        "lt": "Skrandžio diskomfortas"
+      },
+      "summary": {
+        "en": "Some people experience stomach upset after nitrate-rich products. The serving and other ingredients vary, so symptom timing is uncertain.",
+        "ru": "У некоторых людей продукты с нитратами вызывают дискомфорт в желудке. Время появления зависит от порции и других компонентов и точно не установлено.",
+        "lt": "Kai kuriems žmonėms nitratų gausūs produktai sukelia skrandžio diskomfortą. Porcijos ir kitos sudedamosios dalys skiriasi, todėl simptomų laikas neaiškus."
+      },
+      "sourceKeys": [
+        "ioc-2018-supplements"
+      ]
+    },
+    "paracetamol/liver-injury": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Liver injury in overdose",
+        "ru": "Повреждение печени при передозировке",
+        "lt": "Kepenų pažeidimas perdozavus"
+      },
+      "summary": {
+        "en": "Taking too much, including across several products, can injure the liver before symptoms appear. Seek urgent medical advice if overdose is possible, even if you feel well.",
+        "ru": "При передозировке, в том числе из-за сочетания нескольких средств, печень может пострадать до появления симптомов. Если возможна передозировка, срочно обратитесь за медицинской помощью, даже при хорошем самочувствии.",
+        "lt": "Per didelis kiekis, taip pat vartojant kelis preparatus, gali pažeisti kepenis dar nepasireiškus simptomams. Įtardami perdozavimą skubiai kreipkitės medicininės pagalbos, net jei jaučiatės gerai."
+      },
+      "sourceKeys": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    },
+    "paracetamol/serious-skin-reaction": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Severe skin reaction",
+        "ru": "Тяжёлая кожная реакция",
+        "lt": "Sunki odos reakcija"
+      },
+      "summary": {
+        "en": "Rarely, blistering or peeling skin can occur during use. Stop taking the medicine and seek urgent medical advice if this happens.",
+        "ru": "В редких случаях при приёме появляются волдыри или отслаивается кожа. При таких симптомах прекратите приём и срочно обратитесь за медицинской помощью.",
+        "lt": "Retais atvejais vartojant gali atsirasti pūslių ar pradėti luptis oda. Taip nutikus nutraukite vartojimą ir skubiai kreipkitės medicininės pagalbos."
+      },
+      "sourceKeys": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    },
+    "vitamin-c/osmotic-gi-upset": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Cramping or loose stools",
+        "ru": "Спазмы или жидкий стул",
+        "lt": "Pilvo spazmai ar viduriavimas"
+      },
+      "summary": {
+        "en": "A large oral serving can leave vitamin C in the gut and cause cramps or loose stools. The curve marks the hours after a dose, with considerable individual variation.",
+        "ru": "После большой порции часть витамина C может остаться в кишечнике и вызвать спазмы или жидкий стул. Кривая приблизительно отмечает первые часы, переносимость индивидуальна.",
+        "lt": "Po didelės porcijos žarnyne likęs vitaminas C gali sukelti spazmus ar viduriavimą. Kreivė apytikriai rodo pirmąsias valandas, o toleravimas individualus."
+      },
+      "sourceKeys": [
+        "efsa-2004-vitamin-c-ul"
+      ]
+    },
+    "vitamin-d3/hypercalcaemia": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "High blood calcium",
+        "ru": "Повышение кальция в крови",
+        "lt": "Padidėjusi kalcio koncentracija kraujyje"
+      },
+      "summary": {
+        "en": "Excessive vitamin D intake over time can raise blood calcium. Intake records cannot establish whether this has happened or resolved.",
+        "ru": "При длительном избыточном приёме витамина D может повыситься уровень кальция в крови. По записям о приёме нельзя определить, повысился ли он или вернулся к норме.",
+        "lt": "Ilgai vartojant per daug vitamino D gali padidėti kalcio koncentracija kraujyje. Iš vartojimo įrašų negalima nustatyti, ar ji padidėjo ir ar vėl tapo normali."
+      },
+      "sourceKeys": [
+        "efsa-2023-vitd-ul"
+      ]
+    },
+    "zinc/nausea": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Nausea",
+        "ru": "Тошнота",
+        "lt": "Pykinimas"
+      },
+      "summary": {
+        "en": "Nausea can follow a large serving of elemental zinc, particularly on an empty stomach. The curve gives an approximate post-dose window.",
+        "ru": "После большой порции элементарного цинка возможна тошнота, особенно натощак. Кривая приблизительно показывает период после приёма.",
+        "lt": "Išgėrus didelę elementinio cinko dozę gali pykinti, ypač nevalgius. Kreivė apytikriai rodo laikotarpį po dozės."
+      },
+      "sourceKeys": [
+        "scf-2003-zinc-ul"
+      ]
+    },
+    "zinc/copper-depletion": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Copper deficiency",
+        "ru": "Дефицит меди",
+        "lt": "Vario stoka"
+      },
+      "summary": {
+        "en": "High zinc intake over weeks can reduce copper absorption. Risk depends on total intake from all products and the underlying diet.",
+        "ru": "Высокое потребление цинка на протяжении недель может снижать всасывание меди. Риск зависит от рациона и суммарного количества цинка во всех средствах.",
+        "lt": "Kelias savaites vartojant daug cinko gali blogėti vario pasisavinimas. Rizika priklauso nuo mitybos ir bendro cinko kiekio visuose preparatuose."
+      },
+      "sourceKeys": [
+        "nih-ods-zinc-hp-2026"
+      ]
+    },
+    "niacin-ir/b3-availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Vitamin B3 availability",
+        "ru": "Поступление витамина B3",
+        "lt": "Vitamino B3 pasisavinimas"
+      },
+      "summary": {
+        "en": "Nicotinic acid supplies B3 for energy metabolism. The short curve represents availability after the tablet, while correcting a deficiency takes repeated intake.",
+        "ru": "Никотиновая кислота даёт организму витамин B3 для энергетического обмена. Кривая показывает поступление после таблетки, восполнение дефицита требует регулярного приёма.",
+        "lt": "Nikotino rūgštis aprūpina organizmą energijos apykaitai reikalingu vitaminu B3. Kreivė rodo pasisavinimą išgėrus tabletę, o stokai pašalinti reikia laiko."
+      },
+      "sourceKeys": [
+        "ods-niacin-ir"
+      ]
+    },
+    "niacin-ir/flush": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Skin warmth and flushing",
+        "ru": "Прилив жара и покраснение кожи",
+        "lt": "Karščio pojūtis ir odos paraudimas"
+      },
+      "summary": {
+        "en": "The face or chest may feel hot, itchy or flushed soon after immediate-release nicotinic acid. Larger servings and taking it on an empty stomach can make this more noticeable.",
+        "ru": "Вскоре после приёма никотиновой кислоты быстрого высвобождения возможны жар, зуд и покраснение лица или груди. При большой порции или приёме натощак они могут быть заметнее.",
+        "lt": "Išgėrus greito atpalaidavimo nikotino rūgšties netrukus gali kaisti, niežėti ar parausti veidas arba krūtinė. Didesnė dozė ar vartojimas nevalgius gali sustiprinti šiuos pojūčius."
+      },
+      "sourceKeys": [
+        "ir-flush-trial",
+        "ods-niacin-ir"
+      ]
+    },
+    "omega-3/membrane-incorporation": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Omega-3 incorporation into cells",
+        "ru": "Включение омега-3 в состав клеток",
+        "lt": "Omega-3 kaupimasis ląstelėse"
+      },
+      "summary": {
+        "en": "With regular intake, the fatty acids in cell membranes change over weeks to months. The index depends on recorded EPA and DHA and cannot give a blood test result.",
+        "ru": "При регулярном приёме состав жирных кислот клеточных мембран меняется за недели и месяцы. Индекс зависит от поступления ЭПК и ДГК, по нему нельзя узнать результат анализа крови.",
+        "lt": "Reguliariai vartojant, ląstelių membranų riebalų rūgščių sudėtis kinta per savaites ar mėnesius. Rodiklis priklauso nuo suvartoto EPR ir DHR kiekio ir neatstoja kraujo tyrimo."
+      },
+      "sourceKeys": [
+        "katan-membranes"
+      ]
+    },
+    "omega-3/aftertaste": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Unpleasant aftertaste",
+        "ru": "Неприятное послевкусие",
+        "lt": "Nemalonus poskonis"
+      },
+      "summary": {
+        "en": "Some oil capsules leave a fishy aftertaste or cause belching after a serving. The short curve is approximate because the oil source, coating and meal matter.",
+        "ru": "После приёма некоторых масляных капсул во рту может остаться привкус рыбы или появиться отрыжка. Время указано приблизительно: оно зависит от вида масла, оболочки капсулы и еды.",
+        "lt": "Išgėrus kai kurių aliejaus kapsulių burnoje gali likti žuvies poskonis ar imti raugėti. Laikas apytikslis, nes jis priklauso nuo aliejaus rūšies, kapsulės apvalkalo ir maisto."
+      },
+      "sourceKeys": [
+        "ods-omega-3"
+      ]
+    },
+    "cetirizine/allergy-relief": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Allergy symptom relief",
+        "ru": "Облегчение симптомов аллергии",
+        "lt": "Alergijos simptomų palengvėjimas"
+      },
+      "summary": {
+        "en": "Sneezing, itching or hives may ease in the hours after a tablet. The effect depends on exposure to allergens and individual response.",
+        "ru": "В первые часы после таблетки могут уменьшиться чихание, зуд или крапивница. Действие зависит от контакта с аллергеном и индивидуальной реакции.",
+        "lt": "Per kelias valandas išgėrus tabletę gali sumažėti čiaudulys, niežulys ar dilgėlinė. Poveikis priklauso nuo sąlyčio su alergenais ir individualaus atsako."
+      },
+      "sourceKeys": [
+        "smpc-cetirizine"
+      ]
+    },
+    "cetirizine/drowsiness": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Drowsiness",
+        "ru": "Сонливость",
+        "lt": "Mieguistumas"
+      },
+      "summary": {
+        "en": "Some people feel sleepy in the hours after taking cetirizine. Kidney function affects how long the medicine remains in the body.",
+        "ru": "После приёма цетиризина у некоторых людей появляется сонливость. От функции почек зависит, как долго препарат остаётся в организме.",
+        "lt": "Pavartojus cetirizino per kelias valandas gali atsirasti mieguistumas. Nuo inkstų veiklos priklauso, kiek laiko vaistas išlieka organizme."
+      },
+      "sourceKeys": [
+        "smpc-cetirizine"
+      ]
+    },
+    "glycine/availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Glycine in blood",
+        "ru": "Глицин в крови",
+        "lt": "Glicino koncentracija kraujyje"
+      },
+      "summary": {
+        "en": "Blood glycine can rise within an hour. Its estimated peak cannot predict whether or when you may feel sleepy.",
+        "ru": "Уровень глицина в крови может повыситься в течение часа. По его расчётному пику нельзя судить, наступит ли сонливость и когда.",
+        "lt": "Glicino koncentracija kraujyje gali padidėti per valandą. Pagal jos apskaičiuotą piką negalima spręsti, ar ir kada pajusite mieguistumą."
+      },
+      "sourceKeys": [
+        "oral-glycine"
+      ]
+    },
+    "glycine/gi-upset": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Digestive discomfort",
+        "ru": "Дискомфорт в животе",
+        "lt": "Virškinimo diskomfortas"
+      },
+      "summary": {
+        "en": "Digestive symptoms have been reported after a large oral dose. Timing after a smaller serving is only approximate.",
+        "ru": "После большой дозы внутрь описан дискомфорт в животе. Время реакции после меньшей порции известно лишь приблизительно.",
+        "lt": "Išgėrus didelę dozę aprašyta virškinimo sutrikimų. Po mažesnės porcijos jų laiką galima numatyti tik apytikriai."
+      },
+      "sourceKeys": [
+        "glycine-tolerance"
+      ]
+    },
+    "glycine/daytime-fatigue": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Next-day fatigue after short sleep",
+        "ru": "Усталость после короткого сна",
+        "lt": "Nuovargis po trumpo miego"
+      },
+      "summary": {
+        "en": "In a small study of restricted sleep, participants reported less fatigue the next day after bedtime glycine. Evidence for other sleep patterns is limited.",
+        "ru": "В небольшом исследовании при ограниченном сне участники отмечали меньше усталости на следующий день после вечернего приёма глицина. Для других режимов сна данных мало.",
+        "lt": "Nedideliame sutrumpinto miego tyrime dalyviai, prieš miegą vartoję gliciną, kitą dieną jautė mažesnį nuovargį. Duomenų apie kitokį miego režimą mažai."
+      },
+      "sourceKeys": [
+        "glycine-sleep"
+      ]
+    },
+    "taurine/availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Taurine absorption",
+        "ru": "Всасывание таурина",
+        "lt": "Taurino pasisavinimas"
+      },
+      "summary": {
+        "en": "Blood taurine rises in the first couple of hours after a serving. This estimate is based on fasting volunteers and cannot predict athletic performance.",
+        "ru": "Уровень таурина в крови растёт в первые пару часов после порции. Оценка получена по данным приёма натощак и не предсказывает спортивный результат.",
+        "lt": "Taurino kiekis kraujyje didėja per pirmąsias porą valandų po dozės. Įvertis pagrįstas nevalgiusių savanorių duomenimis ir neparodo sportinio pajėgumo."
+      },
+      "sourceKeys": [
+        "oral-taurine"
+      ]
+    },
+    "taurine/acute-symptoms": {
+      "mode": "insufficient",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Symptoms after taurine alone",
+        "ru": "Симптомы после одного таурина",
+        "lt": "Simptomai pavartojus vien taurino"
+      },
+      "summary": {
+        "en": "There is no reliable time course for a typical acute symptom from taurine alone. Caffeine in a mixed drink can have its own effects.",
+        "ru": "Надёжных данных о времени типичной острой реакции на один таурин нет. Кофеин в составе напитка может вызывать собственные эффекты.",
+        "lt": "Patikimų duomenų apie būdingo ūmaus simptomo laiką pavartojus vien taurino nėra. Gėrime esantis kofeinas gali turėti atskirą poveikį."
+      },
+      "sourceKeys": [
+        "oral-taurine"
+      ],
+      "reason": {
+        "en": "The small pharmacokinetic study measured blood concentrations.",
+        "ru": "В небольшом исследовании измеряли концентрацию в крови.",
+        "lt": "Nedideliame tyrime buvo matuojama koncentracija kraujyje."
+      }
+    },
+    "l-carnitine/availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Circulating carnitine",
+        "ru": "Карнитин в крови",
+        "lt": "Karnitinas kraujyje"
+      },
+      "summary": {
+        "en": "Free carnitine in blood can peak several hours after an oral dose and then decline gradually. The curve estimates absorption and gives no measure of fat burning.",
+        "ru": "Свободный карнитин в крови может достичь пика через несколько часов после приёма, а затем постепенно снижаться. Кривая отражает поступление и не оценивает сжигание жира.",
+        "lt": "Išgėrus dozę laisvojo karnitino kiekis kraujyje gali pasiekti piką po kelių valandų ir palaipsniui mažėti. Kreivė apibūdina pasisavinimą ir neparodo riebalų deginimo."
+      },
+      "sourceKeys": [
+        "oral-carnitine",
+        "bach-oral-carnitine"
+      ]
+    },
+    "l-carnitine/cramping": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Nausea and abdominal cramps",
+        "ru": "Тошнота и спазмы в животе",
+        "lt": "Pykinimas ir pilvo spazmai"
+      },
+      "summary": {
+        "en": "Larger oral servings can cause nausea, cramps or loose stools. The curve uses the hours after a serving as a rough window, since gut symptoms were not timed in the absorption studies.",
+        "ru": "После больших порций возможны тошнота, спазмы или жидкий стул. Окно после приёма приблизительное, поскольку в исследованиях всасывания время кишечных симптомов не измеряли.",
+        "lt": "Didesnės geriamosios dozės gali sukelti pykinimą, spazmus ar viduriavimą. Laikas po dozės apytikris, nes pasisavinimo tyrimuose žarnyno simptomų laikas nebuvo matuotas."
+      },
+      "sourceKeys": [
+        "ods-l-carnitine"
+      ]
+    },
+    "l-carnitine/deficiency": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Carnitine replacement",
+        "ru": "Восполнение дефицита карнитина",
+        "lt": "Karnitino stokos korekcija"
+      },
+      "summary": {
+        "en": "Replacement can help in diagnosed carnitine deficiency. Response depends on the cause and cannot be inferred from a short-term blood curve.",
+        "ru": "При подтверждённом дефиците приём карнитина может помочь восполнить его нехватку. Результат зависит от причины дефицита. По кратковременным изменениям уровня карнитина в крови его оценить нельзя.",
+        "lt": "Nustačius karnitino stoką, papildomai vartojamas karnitinas gali padėti ją pašalinti. Rezultatas priklauso nuo stokos priežasties. Trumpalaikiai kiekio kraujyje pokyčiai jo neparodo."
+      },
+      "sourceKeys": [
+        "ods-l-carnitine"
+      ]
+    },
+    "aspirin/pain-relief": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Pain relief",
+        "ru": "Облегчение боли",
+        "lt": "Skausmo malšinimas"
+      },
+      "summary": {
+        "en": "Pain may ease in the first hours after a standard tablet. Absorption and relief vary with formulation and food.",
+        "ru": "Боль может ослабеть в первые часы после обычной таблетки. Всасывание и облегчение боли зависят от формы препарата и еды.",
+        "lt": "Išgėrus įprastą tabletę skausmas gali susilpnėti per pirmąsias valandas. Pasisavinimas ir poveikis priklauso nuo preparato formos ir maisto."
+      },
+      "sourceKeys": [
+        "aspirin-label",
+        "aspirin-tablets"
+      ]
+    },
+    "aspirin/dyspepsia": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Stomach irritation",
+        "ru": "Раздражение желудка",
+        "lt": "Skrandžio dirginimas"
+      },
+      "summary": {
+        "en": "Stomach discomfort may follow a tablet. The curve marks the approximate hours after intake and does not measure injury to the stomach lining.",
+        "ru": "После таблетки возможен дискомфорт в желудке. Кривая приблизительно показывает часы после приёма и не оценивает повреждение слизистой.",
+        "lt": "Išgėrus tabletę gali atsirasti skrandžio diskomfortas. Kreivė apytikriai rodo valandas po dozės ir neįvertina gleivinės pažeidimo."
+      },
+      "sourceKeys": [
+        "aspirin-label"
+      ]
+    },
+    "aspirin/gi-bleeding": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Gastrointestinal bleeding",
+        "ru": "Желудочно-кишечное кровотечение",
+        "lt": "Kraujavimas iš virškinimo trakto"
+      },
+      "summary": {
+        "en": "Bleeding may occur at any time during use, sometimes without prior stomach pain. Risk rises with a history of ulcers or concurrent anticoagulants.",
+        "ru": "Кровотечение возможно в любой момент приёма, иногда без предшествующей боли в желудке. Риск выше при язве в анамнезе или приёме антикоагулянтов.",
+        "lt": "Kraujavimas gali prasidėti bet kuriuo vartojimo metu, kartais be ankstesnio skrandžio skausmo. Rizika didesnė anksčiau sirgus opalige ar kartu vartojant antikoaguliantus."
+      },
+      "sourceKeys": [
+        "aspirin-label"
+      ]
+    },
+    "naproxen/pain-relief": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Pain relief",
+        "ru": "Облегчение боли",
+        "lt": "Skausmo malšinimas"
+      },
+      "summary": {
+        "en": "Pain and inflammation may ease over several hours after a standard tablet. Absorption and individual response influence the timing.",
+        "ru": "Боль и воспаление могут уменьшаться в течение нескольких часов после обычной таблетки. Время зависит от всасывания и индивидуальной реакции.",
+        "lt": "Išgėrus įprastą tabletę skausmas ir uždegimas gali mažėti kelias valandas. Laikas priklauso nuo pasisavinimo ir individualaus atsako."
+      },
+      "sourceKeys": [
+        "smpc-naproxen"
+      ]
+    },
+    "naproxen/dyspepsia": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Indigestion",
+        "ru": "Дискомфорт в желудке",
+        "lt": "Nevirškinimas"
+      },
+      "summary": {
+        "en": "Indigestion can occur during naproxen use. Its timing may differ from the prolonged exposure shown after a dose.",
+        "ru": "При приёме напроксена возможен дискомфорт в желудке. Время его появления может отличаться от длительного окна действия на кривой.",
+        "lt": "Vartojant naprokseną gali varginti nevirškinimas. Simptomo laikas gali skirtis nuo kreivėje matomo ilgo veikimo laikotarpio."
+      },
+      "sourceKeys": [
+        "smpc-naproxen"
+      ]
+    },
+    "naproxen/gi-bleeding": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Gastrointestinal bleeding",
+        "ru": "Желудочно-кишечное кровотечение",
+        "lt": "Kraujavimas iš virškinimo trakto"
+      },
+      "summary": {
+        "en": "Bleeding may occur at any time during use, sometimes without prior stomach pain. Risk rises with a history of ulcers or concurrent anticoagulants.",
+        "ru": "Кровотечение возможно в любой момент приёма, иногда без предшествующей боли в желудке. Риск выше при язве в анамнезе или приёме антикоагулянтов.",
+        "lt": "Kraujavimas gali prasidėti bet kuriuo vartojimo metu, kartais be ankstesnio skrandžio skausmo. Rizika didesnė anksčiau sirgus opalige ar kartu vartojant antikoaguliantus."
+      },
+      "sourceKeys": [
+        "smpc-naproxen"
+      ]
+    },
+    "omeprazole/acid-suppression": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Reduced stomach acid secretion",
+        "ru": "Снижение секреции кислоты в желудке",
+        "lt": "Sumažėjusi skrandžio rūgšties sekrecija"
+      },
+      "summary": {
+        "en": "Acid secretion can fall after the first dose and suppression builds over several days of regular use. The curve represents this gradual change, which can outlast the drug in blood.",
+        "ru": "Секреция кислоты может снизиться после первой дозы, а за несколько дней регулярного приёма действие усиливается. Этот эффект может сохраняться после снижения уровня препарата в крови.",
+        "lt": "Rūgšties sekrecija gali sumažėti po pirmos dozės, o reguliariai vartojant poveikis stiprėja kelias dienas. Jis gali išlikti ir sumažėjus vaisto kiekiui kraujyje."
+      },
+      "sourceKeys": [
+        "smpc-omeprazole"
+      ]
+    },
+    "omeprazole/headache": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Headache",
+        "ru": "Головная боль",
+        "lt": "Galvos skausmas"
+      },
+      "summary": {
+        "en": "Headache is reported during treatment. The extent of acid suppression gives no reliable estimate of when it may occur.",
+        "ru": "Во время лечения возможна головная боль. По степени подавления секреции кислоты нельзя предсказать время её появления.",
+        "lt": "Gydymo metu gali skaudėti galvą. Pagal rūgšties sekrecijos slopinimą negalima patikimai numatyti, kada tai nutiks."
+      },
+      "sourceKeys": [
+        "smpc-omeprazole"
+      ]
+    },
+    "collagen/peptide-availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Absorption of collagen peptides",
+        "ru": "Всасывание пептидов коллагена",
+        "lt": "Kolageno peptidų pasisavinimas"
+      },
+      "summary": {
+        "en": "Some peptides appear in blood within the first two hours after a hydrolysate. Their peak reflects digestion and varies with the preparation.",
+        "ru": "Некоторые пептиды появляются в крови в первые два часа после гидролизата. Пик отражает переваривание и зависит от состава продукта.",
+        "lt": "Kai kurie peptidai kraujyje aptinkami per pirmąsias dvi valandas išgėrus hidrolizato. Jų pikas atspindi virškinimą ir priklauso nuo preparato."
+      },
+      "sourceKeys": [
+        "iwai-peptides"
+      ]
+    },
+    "collagen/joint-discomfort": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Knee comfort during activity",
+        "ru": "Боль в колене при нагрузке",
+        "lt": "Kelio skausmas fizinio krūvio metu"
+      },
+      "summary": {
+        "en": "Over 12 weeks, a specific peptide preparation reduced exercise-related knee pain in a study of young active adults. Other preparations may differ.",
+        "ru": "В исследовании молодых физически активных взрослых конкретная смесь пептидов за 12 недель уменьшила боль в колене при нагрузке. Для других смесей результат может отличаться.",
+        "lt": "Jaunų fiziškai aktyvių suaugusiųjų tyrime konkretus peptidų preparatas per 12 savaičių sumažino su krūviu susijusį kelio skausmą. Kitų preparatų poveikis gali skirtis."
+      },
+      "sourceKeys": [
+        "activity-knee-pain"
+      ]
+    },
+    "collagen/fish-allergy": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Allergy to fish collagen",
+        "ru": "Аллергия на рыбный коллаген",
+        "lt": "Alergija žuvų kolagenui"
+      },
+      "summary": {
+        "en": "Fish-derived collagen can trigger a severe allergic reaction in susceptible people. Check the source species on the product label.",
+        "ru": "Рыбный коллаген у чувствительных людей может вызвать тяжёлую аллергическую реакцию. Уточняйте источник сырья на этикетке.",
+        "lt": "Žuvų kolagenas jautriems žmonėms gali sukelti sunkią alerginę reakciją. Patikrinkite etiketėje nurodytą žaliavos kilmę."
+      },
+      "sourceKeys": [
+        "fish-allergy-guide"
+      ]
+    },
+    "vitamin-b6/availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Vitamin B6 availability",
+        "ru": "Поступление витамина B6",
+        "lt": "Vitamino B6 pasisavinimas"
+      },
+      "summary": {
+        "en": "Pyridoxine supplies B6 for amino acid metabolism. After a small oral dose, circulating B6 can rise in the first hour, while tissue status changes more slowly.",
+        "ru": "Пиридоксин обеспечивает организм витамином B6 для обмена аминокислот. После небольшой дозы уровень B6 в крови может повыситься в первый час, а обеспеченность тканей меняется медленнее.",
+        "lt": "Piridoksinas suteikia aminorūgščių apykaitai reikalingo vitamino B6. Po mažos dozės jo kiekis kraujyje gali padidėti per pirmąją valandą, o atsargos audiniuose kinta lėčiau."
+      },
+      "sourceKeys": [
+        "small-dose-b6",
+        "ods-vitamin-b6"
+      ]
+    },
+    "vitamin-b6/sensory-neuropathy": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Sensory nerve damage",
+        "ru": "Повреждение чувствительных нервов",
+        "lt": "Juntamųjų nervų pažeidimas"
+      },
+      "summary": {
+        "en": "High total intake over time can cause numbness, tingling or balance problems. B6 can add up across several supplements.",
+        "ru": "Длительный избыток B6 может вызвать онемение, покалывание или нарушение равновесия. Учитывайте B6 в составе разных добавок.",
+        "lt": "Ilgai vartojant per daug B6 galimas tirpimas, dilgčiojimas ar pusiausvyros sutrikimai. Bendras kiekis gali susidaryti iš kelių papildų."
+      },
+      "sourceKeys": [
+        "ods-vitamin-b6"
+      ]
+    },
+    "folate/availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Folate availability",
+        "ru": "Поступление фолата",
+        "lt": "Folatų pasisavinimas"
+      },
+      "summary": {
+        "en": "Folic acid supplies folate for cell division. Serum folate can rise over the hours after a tablet, while correcting a deficiency takes longer. The 1.7-hour serum peak was measured with breakfast. Fasting timing is uncertain.",
+        "ru": "Фолиевая кислота служит источником фолата для деления клеток. Уровень в сыворотке может вырасти за несколько часов после таблетки, восполнение дефицита занимает больше времени. Пик в сыворотке через 1,7 часа измерен при приёме с завтраком. Время пика натощак точно не известно.",
+        "lt": "Folio rūgštis suteikia ląstelių dalijimuisi reikalingų folatų. Jų kiekis serume gali padidėti per kelias valandas po tabletės, o stokai pašalinti reikia daugiau laiko. 1,7 val. koncentracijos serume pikas išmatuotas išgėrus tabletę per pusryčius. Tikslus laikas nevalgius nežinomas."
+      },
+      "sourceKeys": [
+        "folate-tablets",
+        "ods-folate"
+      ]
+    },
+    "folate/masked-b12-deficiency": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Hidden signs of B12 deficiency",
+        "ru": "Маскировка дефицита B12",
+        "lt": "Užmaskuoti B12 stokos požymiai"
+      },
+      "summary": {
+        "en": "High folic acid intake can improve the anemia of B12 deficiency while nerve damage continues. This depends on B12 status, which the journal cannot establish.",
+        "ru": "При высоком поступлении фолиевой кислоты анемия вследствие дефицита B12 может уменьшиться, а повреждение нервов продолжиться. По дневнику нельзя определить обеспеченность B12.",
+        "lt": "Didelis folio rūgšties kiekis gali sumažinti dėl B12 stokos atsiradusią mažakraujystę, nors nervų pažeidimas progresuoja. Iš dienoraščio B12 stokos nustatyti negalima."
+      },
+      "sourceKeys": [
+        "ods-folate"
+      ]
+    },
+    "riboflavin/availability": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "exposure",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Vitamin B2 availability",
+        "ru": "Поступление витамина B2",
+        "lt": "Vitamino B2 pasisavinimas"
+      },
+      "summary": {
+        "en": "Riboflavin supplies coenzymes for energy metabolism. The curve follows absorption in the hours after a tablet, which is limited at larger doses.",
+        "ru": "Рибофлавин нужен для образования коферментов энергетического обмена. Кривая отражает всасывание в первые часы после таблетки, при больших дозах оно ограничено.",
+        "lt": "Riboflavinas reikalingas energijos apykaitos kofermentams susidaryti. Kreivė rodo pasisavinimą per kelias valandas po tabletės, o iš didelių dozių pasisavinama ribotai."
+      },
+      "sourceKeys": [
+        "b2-kinetics",
+        "ods-riboflavin"
+      ]
+    },
+    "riboflavin/yellow-urine": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "harmless",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Bright yellow urine",
+        "ru": "Ярко-жёлтая моча",
+        "lt": "Ryškiai geltonas šlapimas"
+      },
+      "summary": {
+        "en": "Excreted riboflavin may give urine a brighter yellow colour in the hours after a supplement. The shade depends on dose and urine dilution.",
+        "ru": "В первые часы после приёма рибофлавина моча может стать ярко-жёлтой. Оттенок зависит от дозы и концентрации мочи.",
+        "lt": "Per pirmąsias valandas po riboflavino vartojimo šlapimas gali tapti ryškiai geltonas. Atspalvis priklauso nuo dozės ir šlapimo koncentracijos."
+      },
+      "sourceKeys": [
+        "b2-urine",
+        "ods-riboflavin"
+      ]
+    },
+    "vitamin-b12/deficiency": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Correction of B12 deficiency",
+        "ru": "Восполнение дефицита B12",
+        "lt": "Vitamino B12 stokos korekcija"
+      },
+      "summary": {
+        "en": "Replacing B12 in deficiency supports blood formation and nerve function. Recovery depends on the cause, absorption and how long the deficiency persisted.",
+        "ru": "Восполнение дефицита B12 поддерживает кроветворение и работу нервов. Восстановление зависит от причины, всасывания и длительности дефицита.",
+        "lt": "Papildžius B12 esant jo stokai palaikoma kraujodara ir nervų veikla. Atsigavimas priklauso nuo priežasties, pasisavinimo ir stokos trukmės."
+      },
+      "sourceKeys": [
+        "ods-vitamin-b12"
+      ]
+    },
+    "vitamin-b12/cobalt-sensitivity": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Cobalt allergy reaction",
+        "ru": "Реакция при аллергии на кобальт",
+        "lt": "Reakcija esant alergijai kobaltui"
+      },
+      "summary": {
+        "en": "In people allergic to cobalt, B12 preparations can trigger a rash soon after intake or several days later.",
+        "ru": "При аллергии на кобальт препараты B12 могут вызвать сыпь вскоре после приёма или спустя несколько дней.",
+        "lt": "Kobaltui alergiškiems žmonėms B12 preparatai gali sukelti bėrimą netrukus po vartojimo arba po kelių dienų."
+      },
+      "sourceKeys": [
+        "mhra-cobalt"
+      ]
+    },
+    "calcium/bone-mineralisation": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Bone mineralisation",
+        "ru": "Минерализация костей",
+        "lt": "Kaulų mineralizacija"
+      },
+      "summary": {
+        "en": "Adequate calcium over time helps maintain bone mineral. The effect depends on total dietary intake and vitamin D status.",
+        "ru": "Достаточное поступление кальция со временем поддерживает минерализацию костей. Значение имеют весь рацион и обеспеченность витамином D.",
+        "lt": "Ilgainiui pakankamas kalcio kiekis padeda palaikyti kaulų mineralizaciją. Svarbi visa mityba ir vitamino D atsargos."
+      },
+      "sourceKeys": [
+        "ods-calcium"
+      ]
+    },
+    "calcium/constipation": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Constipation or bloating",
+        "ru": "Запор или вздутие живота",
+        "lt": "Vidurių užkietėjimas ar pūtimas"
+      },
+      "summary": {
+        "en": "Some supplements cause bloating or constipation during use, especially calcium carbonate. Portion size and salt form affect tolerance.",
+        "ru": "Некоторые добавки, особенно карбонат кальция, при приёме могут вызвать вздутие или запор. Переносимость зависит от размера порции и вида соли.",
+        "lt": "Vartojant kai kuriuos papildus, ypač kalcio karbonatą, gali pūsti pilvą ar užkietėti viduriai. Toleravimas priklauso nuo porcijos ir druskos formos."
+      },
+      "sourceKeys": [
+        "ods-calcium"
+      ]
+    },
+    "sodium/fluid-balance": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Fluid balance",
+        "ru": "Водный баланс",
+        "lt": "Skysčių pusiausvyra"
+      },
+      "summary": {
+        "en": "Sodium helps maintain fluid volume. Replacement needs vary with sweat, other losses, fluid intake and diet.",
+        "ru": "Натрий помогает поддерживать объём жидкости. Потребность в восполнении зависит от потерь с потом и другими путями, питья и рациона.",
+        "lt": "Natris padeda palaikyti skysčių tūrį. Poreikis papildyti jo kiekį priklauso nuo nuostolių su prakaitu ir kitais būdais, suvartotų skysčių bei mitybos."
+      },
+      "sourceKeys": [
+        "who-sodium"
+      ]
+    },
+    "sodium/raised-blood-pressure": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Higher blood pressure",
+        "ru": "Повышение артериального давления",
+        "lt": "Padidėjęs kraujospūdis"
+      },
+      "summary": {
+        "en": "Habitually high sodium intake can raise blood pressure. A single drink does not determine a person's blood pressure response.",
+        "ru": "Постоянный избыток натрия может повышать артериальное давление. По одному напитку нельзя предсказать индивидуальное изменение давления.",
+        "lt": "Nuolat vartojant daug natrio gali didėti kraujospūdis. Pagal vieną gėrimą negalima numatyti individualaus kraujospūdžio pokyčio."
+      },
+      "sourceKeys": [
+        "who-sodium"
+      ]
+    },
+    "potassium/muscle-function": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Nerve and muscle function",
+        "ru": "Работа нервов и мышц",
+        "lt": "Nervų ir raumenų veikla"
+      },
+      "summary": {
+        "en": "Adequate potassium supports nerve impulses and muscle contraction. Whether replacement is needed depends on losses and clinical assessment.",
+        "ru": "Достаточное поступление калия необходимо для нервных импульсов и сокращения мышц. Потребность в восполнении определяется потерями и клинической оценкой.",
+        "lt": "Pakankamas kalio kiekis reikalingas nerviniams impulsams ir raumenų susitraukimui. Ar reikia papildyti jo kiekį, priklauso nuo nuostolių ir klinikinio įvertinimo."
+      },
+      "sourceKeys": [
+        "ods-potassium"
+      ]
+    },
+    "potassium/hyperkalaemia": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "High blood potassium",
+        "ru": "Повышение калия в крови",
+        "lt": "Padidėjusi kalio koncentracija kraujyje"
+      },
+      "summary": {
+        "en": "Potassium can accumulate when kidney function is impaired or with certain medicines. A journal cannot identify when blood potassium becomes dangerously high.",
+        "ru": "При нарушении функции почек или приёме некоторых лекарств калий может накапливаться. По дневнику нельзя определить, когда уровень калия в крови становится опасным.",
+        "lt": "Sutrikus inkstų veiklai ar vartojant kai kuriuos vaistus kalis gali kauptis. Dienoraštis neparodo, kada kalio koncentracija kraujyje tampa pavojinga."
+      },
+      "sourceKeys": [
+        "ods-potassium"
+      ]
+    },
+    "ashwagandha/perceived-stress": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Perceived stress",
+        "ru": "Ощущение стресса",
+        "lt": "Juntama įtampa"
+      },
+      "summary": {
+        "en": "Some extracts studied over several weeks may reduce perceived stress. Results depend on the specific preparation and study population.",
+        "ru": "В исследованиях продолжительностью несколько недель некоторые экстракты уменьшали ощущение стресса. Результат зависит от состава экстракта и особенностей участников.",
+        "lt": "Kelias savaites trukusiuose tyrimuose kai kurie ekstraktai mažino juntamą įtampą. Rezultatas priklauso nuo preparato ir tirtų žmonių."
+      },
+      "sourceKeys": [
+        "nccih-ashwagandha"
+      ]
+    },
+    "ashwagandha/drowsiness": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Drowsiness or stomach upset",
+        "ru": "Сонливость или дискомфорт в желудке",
+        "lt": "Mieguistumas ar skrandžio diskomfortas"
+      },
+      "summary": {
+        "en": "Drowsiness, diarrhea or nausea can occur during use. Extracts vary too much to assign one time window.",
+        "ru": "Во время приёма возможны сонливость, диарея или тошнота. Из-за различий между экстрактами общее временное окно не установлено.",
+        "lt": "Vartojant gali apimti mieguistumas, prasidėti viduriavimas ar pykinimas. Dėl ekstraktų skirtumų bendras laiko intervalas nenustatytas."
+      },
+      "sourceKeys": [
+        "nccih-ashwagandha"
+      ]
+    },
+    "ashwagandha/liver-injury": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Rare liver injury",
+        "ru": "Редкое повреждение печени",
+        "lt": "Retas kepenų pažeidimas"
+      },
+      "summary": {
+        "en": "Rare cases of liver injury have been linked to ashwagandha products. Timing and susceptibility cannot be inferred from the amount of extract.",
+        "ru": "Описаны редкие случаи поражения печени при приёме средств с ашвагандой. По количеству экстракта нельзя предсказать время реакции или индивидуальную чувствительность.",
+        "lt": "Aprašyta retų kepenų pažeidimo atvejų, siejamų su ašvagandos preparatais. Pagal ekstrakto kiekį negalima numatyti laiko ar individualaus jautrumo."
+      },
+      "sourceKeys": [
+        "nccih-ashwagandha"
+      ]
+    },
+    "rhodiola/fatigue": {
+      "mode": "insufficient",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Fatigue relief under study",
+        "ru": "Уменьшение усталости в исследованиях",
+        "lt": "Tiriamas nuovargio sumažėjimas"
+      },
+      "summary": {
+        "en": "Rhodiola has been studied for fatigue. The magnitude and timing of any benefit remain uncertain.",
+        "ru": "Родиолу изучали как средство от усталости. Пока неясно, насколько она может помочь и когда можно ожидать изменений.",
+        "lt": "Rodiolė tirta siekiant išsiaiškinti, ar ji mažina nuovargį. Kol kas neaišku, kiek ji gali padėti ir kada būtų juntamas pokytis."
+      },
+      "sourceKeys": [
+        "nccih-rhodiola"
+      ],
+      "reason": {
+        "en": "Extracts and study outcomes differ, and the clinical evidence is limited.",
+        "ru": "Экстракты и оцениваемые исходы различаются, клинических данных мало.",
+        "lt": "Ekstraktai ir vertintos baigtys skiriasi, o klinikinių duomenų mažai."
+      }
+    },
+    "rhodiola/insomnia": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Difficulty sleeping",
+        "ru": "Нарушение сна",
+        "lt": "Miego sutrikimai"
+      },
+      "summary": {
+        "en": "Headache or difficulty sleeping can occur during use. Available evidence does not establish when symptoms begin or end after a dose.",
+        "ru": "Во время приёма возможны головная боль и нарушения сна. Данных о сроках их появления и окончания после порции недостаточно.",
+        "lt": "Vartojant gali skaudėti galvą ar sutrikti miegas. Trūksta duomenų, kada po dozės simptomai prasideda ir praeina."
+      },
+      "sourceKeys": [
+        "nccih-rhodiola"
+      ]
+    },
+    "nicotine/craving-relief": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Craving relief during smoking cessation",
+        "ru": "Ослабление тяги при отказе от курения",
+        "lt": "Potraukio sumažėjimas metant rūkyti"
+      },
+      "summary": {
+        "en": "Approved nicotine replacement can ease cravings and withdrawal when stopping smoking. Onset differs between gum and patches.",
+        "ru": "Зарегистрированные средства никотинзаместительной терапии могут уменьшать тягу и симптомы отмены при отказе от курения. Начало действия различается у жевательной резинки и пластыря.",
+        "lt": "Metant rūkyti registruoti pakaitinės nikotino terapijos preparatai gali sumažinti potraukį ir abstinencijos simptomus. Gumos ir pleistrų poveikio pradžia skiriasi."
+      },
+      "sourceKeys": [
+        "fda-nicotine"
+      ]
+    },
+    "nicotine/dependence": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Nicotine dependence",
+        "ru": "Никотиновая зависимость",
+        "lt": "Priklausomybė nuo nikotino"
+      },
+      "summary": {
+        "en": "Repeated nicotine exposure can sustain dependence. Delivery speed and route matter, and a time since last use cannot measure dependence.",
+        "ru": "Повторное поступление никотина может поддерживать зависимость. Важны скорость доставки и способ применения, время с последнего приёма не показывает степень зависимости.",
+        "lt": "Pakartotinis nikotino vartojimas gali palaikyti priklausomybę. Svarbus pasisavinimo greitis ir vartojimo būdas, o laikas nuo paskutinio vartojimo priklausomybės neparodo."
+      },
+      "sourceKeys": [
+        "fda-nicotine"
+      ]
+    },
+    "iodine/thyroid-hormones": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Thyroid hormone production",
+        "ru": "Образование гормонов щитовидной железы",
+        "lt": "Skydliaukės hormonų gamyba"
+      },
+      "summary": {
+        "en": "Habitual iodine intake supplies the thyroid with material for hormone production. The response to supplementation depends on baseline intake and thyroid health.",
+        "ru": "Регулярно поступающий йод нужен для образования гормонов щитовидной железы. Реакция на добавку зависит от исходного рациона и состояния железы.",
+        "lt": "Su maistu gaunamas jodas reikalingas skydliaukės hormonams gaminti. Atsakas į papildą priklauso nuo įprastos mitybos ir skydliaukės būklės."
+      },
+      "sourceKeys": [
+        "ods-iodine"
+      ]
+    },
+    "iodine/thyroid-dysfunction": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Thyroid dysfunction",
+        "ru": "Нарушение функции щитовидной железы",
+        "lt": "Skydliaukės veiklos sutrikimas"
+      },
+      "summary": {
+        "en": "Excess iodine can increase or decrease thyroid activity, especially with existing thyroid disease. Dose history alone gives no reliable onset time.",
+        "ru": "При избытке йода активность щитовидной железы может повышаться или снижаться, особенно при её заболеваниях. По дневнику нельзя надёжно предсказать начало изменений.",
+        "lt": "Per daug jodo gali sustiprinti ar susilpninti skydliaukės veiklą, ypač sergant jos ligomis. Pagal suvartotus kiekius negalima patikimai numatyti pokyčių pradžios."
+      },
+      "sourceKeys": [
+        "ods-iodine"
+      ]
+    },
+    "selenium/selenoproteins": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Selenium-dependent enzymes",
+        "ru": "Селензависимые ферменты",
+        "lt": "Nuo seleno priklausomi fermentai"
+      },
+      "summary": {
+        "en": "Adequate selenium supports enzymes involved in antioxidant defense. The response to regular supplementation depends on baseline status.",
+        "ru": "Достаточное поступление селена поддерживает работу ферментов антиоксидантной защиты. Результат регулярного приёма зависит от исходной обеспеченности.",
+        "lt": "Pakankamas seleno kiekis reikalingas antioksidacinėje apsaugoje dalyvaujantiems fermentams. Reguliaraus papildymo poveikis priklauso nuo pradinių atsargų."
+      },
+      "sourceKeys": [
+        "ods-selenium"
+      ]
+    },
+    "selenium/selenosis": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Hair and nail changes",
+        "ru": "Изменения волос и ногтей",
+        "lt": "Plaukų ir nagų pokyčiai"
+      },
+      "summary": {
+        "en": "Long-term excess can cause hair loss and brittle nails. Total selenium from foods and overlapping supplements matters.",
+        "ru": "При длительном избытке возможны выпадение волос и ломкость ногтей. Важно суммарное потребление селена из пищи и разных добавок.",
+        "lt": "Ilgalaikis perteklius gali sukelti plaukų slinkimą ir nagų trapumą. Svarbus bendras seleno kiekis iš maisto ir įvairių papildų."
+      },
+      "sourceKeys": [
+        "ods-selenium"
+      ]
+    },
+    "biotin/nutrient-metabolism": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Nutrient metabolism",
+        "ru": "Обмен питательных веществ",
+        "lt": "Maisto medžiagų apykaita"
+      },
+      "summary": {
+        "en": "Biotin is needed by enzymes that process fats, glucose and amino acids. Extra biotin has limited evidence for hair growth without a deficiency.",
+        "ru": "Биотин нужен ферментам обмена жиров, глюкозы и аминокислот. При отсутствии дефицита данных о пользе добавок для роста волос мало.",
+        "lt": "Biotinas reikalingas riebalų, gliukozės ir aminorūgščių apykaitos fermentams. Kai stokos nėra, duomenų apie papildų naudą plaukų augimui mažai."
+      },
+      "sourceKeys": [
+        "ods-biotin"
+      ]
+    },
+    "biotin/test-interference": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Misleading laboratory results",
+        "ru": "Искажение лабораторных результатов",
+        "lt": "Iškreipti laboratorinių tyrimų rezultatai"
+      },
+      "summary": {
+        "en": "Recent high-dose biotin can distort some thyroid or cardiac tests. Tell the clinician or laboratory what you took and when, as interference depends on the assay.",
+        "ru": "Недавний приём больших доз биотина может исказить некоторые анализы на гормоны щитовидной железы или сердечные маркеры. Сообщите врачу или лаборатории дозу и время приёма, поскольку влияние зависит от метода.",
+        "lt": "Neseniai vartotos didelės biotino dozės gali iškreipti kai kurių skydliaukės ar širdies tyrimų rezultatus. Pasakykite gydytojui ar laboratorijai, kiek ir kada vartojote, nes poveikis priklauso nuo tyrimo metodo."
+      },
+      "sourceKeys": [
+        "ods-biotin"
+      ]
+    },
+    "vitamin-a/vision": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Vision in dim light",
+        "ru": "Сумеречное зрение",
+        "lt": "Regėjimas prieblandoje"
+      },
+      "summary": {
+        "en": "Vitamin A is needed for vision in dim light. Improvement with replacement depends on a deficiency and cannot be timed from one capsule.",
+        "ru": "Витамин A необходим для зрения при слабом освещении. Улучшение при восполнении зависит от наличия дефицита, по одной капсуле его время не определить.",
+        "lt": "Vitaminas A reikalingas regėjimui prieblandoje. Pagerėjimas papildžius priklauso nuo stokos, o iš vienos kapsulės jo laiko nustatyti negalima."
+      },
+      "sourceKeys": [
+        "ods-vitamin-a"
+      ]
+    },
+    "vitamin-a/excess-retinol": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Excess preformed vitamin A",
+        "ru": "Избыток готового витамина A",
+        "lt": "Retinolio perteklius"
+      },
+      "summary": {
+        "en": "High preformed vitamin A intake can injure the liver and cause birth defects during pregnancy. Risk depends on total exposure and the form of vitamin A.",
+        "ru": "Избыток ретинола и его эфиров может повредить печень, а во время беременности — вызвать пороки развития плода. Риск зависит от общего количества и формы витамина A.",
+        "lt": "Per didelis retinolio ir jo esterių kiekis gali pažeisti kepenis, o nėštumo metu sukelti vaisiaus raidos ydų. Rizika priklauso nuo bendro kiekio ir vitamino A formos."
+      },
+      "sourceKeys": [
+        "ods-vitamin-a"
+      ]
+    },
+    "psyllium/stool-softening": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Easier bowel movements",
+        "ru": "Облегчение дефекации",
+        "lt": "Lengvesnis tuštinimasis"
+      },
+      "summary": {
+        "en": "With enough fluid the husk forms a gel that softens and adds bulk to stools. Relief of constipation depends on bowel transit over the following days.",
+        "ru": "При достаточном количестве жидкости оболочка образует гель, который размягчает стул и увеличивает его объём. Облегчение запора в последующие дни зависит от кишечного транзита.",
+        "lt": "Esant pakankamai skysčių luobelės sudaro gelį, kuris minkština išmatas ir didina jų tūrį. Kada per artimiausias dienas palengvės tuštinimasis, priklauso nuo žarnyno veiklos."
+      },
+      "sourceKeys": [
+        "ema-ispaghula"
+      ]
+    },
+    "psyllium/bloating": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Gas and bloating",
+        "ru": "Газы и вздутие живота",
+        "lt": "Dujų kaupimasis ir pilvo pūtimas"
+      },
+      "summary": {
+        "en": "Gas or bloating can occur when starting the husk. Timing depends on the amount taken and the person's usual fibre intake.",
+        "ru": "В начале приёма возможны газообразование и вздутие. Время зависит от порции и привычного количества клетчатки в рационе.",
+        "lt": "Pradėjus vartoti luobeles gali kauptis dujos ar pūsti pilvą. Laikas priklauso nuo porcijos ir įprasto skaidulų kiekio maiste."
+      },
+      "sourceKeys": [
+        "ema-ispaghula"
+      ]
+    },
+    "psyllium/obstruction": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "unknown",
+      "label": {
+        "en": "Blockage with inadequate liquid",
+        "ru": "Закупорка при недостатке жидкости",
+        "lt": "Užsikimšimas vartojant per mažai skysčių"
+      },
+      "summary": {
+        "en": "Husk taken with too little liquid can swell and cause a blockage. Swallowing difficulties increase concern and cannot be assessed from a logged dose.",
+        "ru": "При недостатке жидкости оболочка может набухнуть и вызвать закупорку. Особая осторожность нужна при нарушении глотания, которое нельзя оценить по записи о приёме.",
+        "lt": "Su per mažu skysčių kiekiu vartojamos luobelės gali išbrinkti ir sukelti užsikimšimą. Rizika didesnė sutrikus rijimui, o vartojimo įrašas to neparodo."
+      },
+      "sourceKeys": [
+        "ema-ispaghula"
+      ]
+    },
+    "iron/deficiency": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Rebuilding iron stores",
+        "ru": "Восполнение запасов железа",
+        "lt": "Geležies atsargų papildymas"
+      },
+      "summary": {
+        "en": "Oral iron can restore stores in iron deficiency over weeks to months. Progress depends on absorption and ongoing blood loss.",
+        "ru": "При дефиците приём железа может восполнять запасы в течение недель и месяцев. Результат зависит от всасывания и продолжающейся кровопотери.",
+        "lt": "Esant stokai geriamoji geležis gali papildyti atsargas per savaites ar mėnesius. Rezultatas priklauso nuo pasisavinimo ir tebesitęsiančio kraujavimo."
+      },
+      "sourceKeys": [
+        "nih-ods-iron-hp-2025"
+      ]
+    },
+    "zinc/deficiency": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Correcting zinc deficiency",
+        "ru": "Восполнение дефицита цинка",
+        "lt": "Cinko stokos korekcija"
+      },
+      "summary": {
+        "en": "Regular intake can correct a deficiency that impairs immune function. Benefit depends on baseline intake and absorption.",
+        "ru": "Регулярное поступление цинка может восполнить дефицит, нарушающий иммунную функцию. Результат зависит от исходного питания и всасывания.",
+        "lt": "Reguliarus cinko vartojimas gali pašalinti stoką, dėl kurios sutrinka imuninė funkcija. Rezultatas priklauso nuo įprastos mitybos ir pasisavinimo."
+      },
+      "sourceKeys": [
+        "nih-ods-zinc-hp-2026"
+      ]
+    },
+    "taurine/exercise-performance": {
+      "mode": "reference",
+      "role": "benefit",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Endurance running under study",
+        "ru": "Выносливость при беге в исследованиях",
+        "lt": "Tiriamas poveikis bėgimo ištvermei"
+      },
+      "summary": {
+        "en": "In one small study, trained runners completed a 3 km trial faster two hours after taurine. The result gives no reliable performance window for other activities.",
+        "ru": "В небольшом исследовании тренированные бегуны быстрее преодолели 3 км через два часа после таурина. Для других видов нагрузки надёжное окно эффекта не установлено.",
+        "lt": "Nedideliame tyrime treniruoti bėgikai greičiau įveikė 3 km praėjus dviem valandoms po taurino vartojimo. Kitoms veikloms patikimas poveikio laikas nenustatytas."
+      },
+      "sourceKeys": [
+        "taurine-running"
+      ]
+    },
+    "omega-3/atrial-fibrillation": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Atrial fibrillation with prolonged high intake",
+        "ru": "Фибрилляция предсердий при длительном приёме больших доз",
+        "lt": "Prieširdžių virpėjimas ilgai vartojant dideles dozes"
+      },
+      "summary": {
+        "en": "In trials of people with cardiovascular disease or high cardiovascular risk, 4 g daily for several years slightly increased atrial fibrillation risk. A capsule does not define a personal risk window.",
+        "ru": "В исследованиях у людей с сердечно-сосудистыми заболеваниями или высоким риском приём 4 г в день в течение нескольких лет немного повышал риск фибрилляции предсердий. По одной капсуле нельзя определить индивидуальное окно риска.",
+        "lt": "Širdies ir kraujagyslių ligomis sergančių ar didelės rizikos žmonių tyrimuose kelerius metus vartojant po 4 g per parą šiek tiek padidėjo prieširdžių virpėjimo rizika. Pagal vieną kapsulę individualaus rizikos laikotarpio nustatyti negalima."
+      },
+      "sourceKeys": [
+        "ods-omega-3"
+      ]
+    },
+    "niacin-ir/liver-injury": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Liver injury at high doses",
+        "ru": "Поражение печени при высоких дозах",
+        "lt": "Kepenų pažeidimas vartojant dideles dozes"
+      },
+      "summary": {
+        "en": "Long-term use of high-dose nicotinic acid can injure the liver. The risk varies with formulation and is especially important with sustained-release products.",
+        "ru": "Длительный приём высоких доз никотиновой кислоты может повредить печень. Риск зависит от формы и особенно важен для препаратов замедленного высвобождения.",
+        "lt": "Ilgai vartojant dideles nikotino rūgšties dozes gali būti pažeistos kepenys. Rizika priklauso nuo formos ir ypač svarbi vartojant pailginto atpalaidavimo preparatus."
+      },
+      "sourceKeys": [
+        "ods-niacin-ir"
+      ]
+    },
+    "omeprazole/low-magnesium": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "confidence": "rough",
+      "timing": "long-term",
+      "label": {
+        "en": "Low blood magnesium",
+        "ru": "Снижение магния в крови",
+        "lt": "Sumažėjusi magnio koncentracija kraujyje"
+      },
+      "summary": {
+        "en": "Prolonged use can rarely lead to severe magnesium depletion. Symptoms and blood levels cannot be predicted from the daily acid-suppression curve.",
+        "ru": "При длительном приёме в редких случаях развивается выраженный дефицит магния. По кривой подавления секреции кислоты нельзя предсказать симптомы или уровень магния в крови.",
+        "lt": "Ilgai vartojant retais atvejais gali atsirasti ryški magnio stoka. Pagal skrandžio rūgšties sekrecijos slopinimo kreivę negalima numatyti simptomų ar magnio koncentracijos kraujyje."
+      },
+      "sourceKeys": [
+        "smpc-omeprazole"
+      ]
+    },
+    "nicotine/gum-irritation": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "confidence": "rough",
+      "timing": "acute",
+      "label": {
+        "en": "Mouth irritation or hiccups from gum",
+        "ru": "Раздражение во рту или икота от жевательной резинки",
+        "lt": "Burnos dirginimas ar žagsulys nuo gumos"
+      },
+      "summary": {
+        "en": "Nicotine gum can irritate the mouth or cause hiccups during use, especially when chewed quickly. This reaction is specific to the gum.",
+        "ru": "Никотиновая жевательная резинка может вызвать раздражение во рту или икоту во время применения, особенно при быстром жевании. Это относится именно к жевательной резинке.",
+        "lt": "Vartojama nikotino guma gali dirginti burną ar sukelti žagsulį, ypač greitai kramtant. Ši reakcija būdinga gumai."
+      },
+      "sourceKeys": [
+        "cdc-gum"
+      ]
+    },
+    "ethanol/relaxation": {
+      "mode": "curve",
+      "role": "benefit",
+      "signal": "felt",
+      "timing": "acute",
+      "confidence": "rough",
+      "label": {
+        "en": "Feeling relaxed or uplifted",
+        "ru": "Расслабление или приподнятое настроение",
+        "lt": "Atsipalaidavimas ar pakili nuotaika"
+      },
+      "summary": {
+        "en": "Some people feel more at ease or upbeat as alcohol levels rise. This subjective response varies.",
+        "ru": "По мере роста уровня алкоголя некоторые люди чувствуют себя спокойнее или замечают, что настроение улучшается. Ощущения у всех разные.",
+        "lt": "Didėjant alkoholio kiekiui organizme kai kurie žmonės atsipalaiduoja ar pajunta, kad pagerėjo nuotaika. Pojūčiai skiriasi."
+      },
+      "sourceKeys": [
+        "biphasic"
+      ]
+    },
+    "ethanol/impairment": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "timing": "acute",
+      "confidence": "rough",
+      "label": {
+        "en": "Slower reactions and impaired judgment",
+        "ru": "Замедление реакции и нарушение способности оценивать ситуацию",
+        "lt": "Lėtesnė reakcija ir sutrikęs gebėjimas vertinti situaciją"
+      },
+      "summary": {
+        "en": "Alcohol can slow reactions and impair coordination and judgment, even when you feel alert. Never a measure of fitness to drive.",
+        "ru": "Алкоголь может замедлять реакцию, нарушать координацию и способность оценивать ситуацию, даже если вы чувствуете себя бодро. По этой кривой нельзя судить о способности управлять автомобилем.",
+        "lt": "Alkoholis gali sulėtinti reakciją, sutrikdyti koordinaciją ir gebėjimą vertinti situaciją, net jei jaučiatės žvalūs. Pagal šią kreivę negalima spręsti, ar galite vairuoti."
+      },
+      "sourceKeys": [
+        "cdc-caffeine",
+        "niaaa-hangover"
+      ]
+    },
+    "ethanol/sleep-disruption": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "exposure",
+      "timing": "acute",
+      "confidence": "rough",
+      "label": {
+        "en": "Alcohol remaining at bedtime",
+        "ru": "Алкоголь в организме перед сном",
+        "lt": "Alkoholio likutis prieš miegą"
+      },
+      "summary": {
+        "en": "Read this curve at bedtime and in the first hours of sleep. Alcohol still present then may alter sleep stages and contribute to broken sleep later in the night.",
+        "ru": "Посмотрите, что показывает кривая перед сном и в первые часы сна. Оставшийся в организме алкоголь может менять структуру сна, из-за чего позже ночью вы можете чаще просыпаться.",
+        "lt": "Pažvelkite į kreivę ties laiku, kai einate miegoti, ir pirmosiomis miego valandomis. Organizme likęs alkoholis gali pakeisti miego stadijas, todėl vėliau naktį galite dažniau prabusti."
+      },
+      "sourceKeys": [
+        "sleep-architecture"
+      ]
+    },
+    "ethanol/next-day": {
+      "mode": "curve",
+      "role": "side",
+      "severity": "unpleasant",
+      "signal": "felt",
+      "timing": "acute",
+      "confidence": "rough",
+      "label": {
+        "en": "Next-day fatigue or headache",
+        "ru": "Усталость или головная боль на следующий день",
+        "lt": "Nuovargis ar galvos skausmas kitą dieną"
+      },
+      "summary": {
+        "en": "After a heavier session, fatigue or headache may persist into the following day. The curve gives rough timing only. Individual symptoms and their duration vary.",
+        "ru": "После большого количества алкоголя усталость или головная боль могут сохраняться на следующий день. Кривая даёт лишь приблизительный ориентир по времени. Симптомы и их длительность индивидуальны.",
+        "lt": "Išgėrus daugiau alkoholio, nuovargis ar galvos skausmas gali tęstis kitą dieną. Kreivė rodo tik apytikrį laiką. Simptomai ir jų trukmė skiriasi."
+      },
+      "sourceKeys": [
+        "niaaa-hangover"
+      ]
+    },
+    "ethanol/dependence": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "long-term",
+      "timing": "long-term",
+      "label": {
+        "en": "Risk of dependence",
+        "ru": "Риск зависимости",
+        "lt": "Priklausomybės rizika"
+      },
+      "summary": {
+        "en": "Repeated drinking can lead to dependence. A single day’s curve cannot estimate that risk.",
+        "ru": "Регулярное употребление алкоголя может привести к зависимости. Кривая за один день не позволяет оценить этот риск.",
+        "lt": "Reguliariai vartojant alkoholį gali išsivystyti priklausomybė. Vienos dienos kreivė šios rizikos neparodo."
+      },
+      "sourceKeys": [
+        "who-alcohol"
+      ]
+    },
+    "ethanol/pregnancy": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "timing": "unknown",
+      "label": {
+        "en": "Alcohol during pregnancy",
+        "ru": "Алкоголь во время беременности",
+        "lt": "Alkoholis nėštumo metu"
+      },
+      "summary": {
+        "en": "Alcohol during pregnancy can harm fetal development. Avoiding alcohol throughout pregnancy is the safest approach.",
+        "ru": "Алкоголь во время беременности может нарушать развитие плода. Безопаснее всего воздерживаться от алкоголя на протяжении всей беременности.",
+        "lt": "Nėštumo metu alkoholis gali sutrikdyti vaisiaus vystymąsi. Saugiausia nevartoti alkoholio visą nėštumą."
+      },
+      "sourceKeys": [
+        "who-alcohol",
+        "uk-low-risk"
+      ]
+    },
+    "ethanol/paracetamol": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "timing": "unknown",
+      "label": {
+        "en": "Paracetamol and the liver",
+        "ru": "Парацетамол и печень",
+        "lt": "Paracetamolis ir kepenys"
+      },
+      "summary": {
+        "en": "Regular heavy drinking can increase susceptibility to liver injury from paracetamol. Dose, drinking history and other medicines matter.",
+        "ru": "Регулярное употребление больших количеств алкоголя может повышать риск поражения печени при приёме парацетамола. Значение имеют доза, характер употребления алкоголя и другие лекарства.",
+        "lt": "Reguliariai vartojant daug alkoholio, paracetamolis gali lengviau pažeisti kepenis. Rizika priklauso nuo dozės, alkoholio vartojimo įpročių ir kitų vaistų."
+      },
+      "sourceKeys": [
+        "niaaa-medicines"
+      ]
+    },
+    "ethanol/sedatives": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "timing": "acute",
+      "label": {
+        "en": "Alcohol with sedatives",
+        "ru": "Алкоголь и седативные средства",
+        "lt": "Alkoholis ir raminamieji vaistai"
+      },
+      "summary": {
+        "en": "Alcohol can intensify sedation. With some medicines, such as benzodiazepines, the combination can also suppress breathing.",
+        "ru": "Алкоголь может усиливать седативное действие лекарств. В сочетании с некоторыми средствами, например бензодиазепинами, возможно и угнетение дыхания.",
+        "lt": "Alkoholis gali sustiprinti slopinamąjį vaistų poveikį. Kartu su kai kuriais vaistais, pavyzdžiui, benzodiazepinais, jis taip pat gali slopinti kvėpavimą."
+      },
+      "sourceKeys": [
+        "niaaa-medicines"
+      ]
+    },
+    "ethanol/nsaid-bleeding": {
+      "mode": "reference",
+      "role": "side",
+      "severity": "caution",
+      "signal": "felt",
+      "timing": "acute",
+      "label": {
+        "en": "Gastrointestinal bleeding with NSAIDs",
+        "ru": "Риск желудочно-кишечного кровотечения при приёме НПВП",
+        "lt": "Kraujavimo iš virškinimo trakto rizika vartojant NVNU"
+      },
+      "summary": {
+        "en": "Alcohol with anti-inflammatory pain medicines such as ibuprofen, aspirin or naproxen can increase the risk of gastrointestinal bleeding.",
+        "ru": "Употребление алкоголя при приёме противовоспалительных средств, например ибупрофена, аспирина или напроксена, может повысить риск желудочно-кишечного кровотечения.",
+        "lt": "Vartojant alkoholį kartu su vaistais nuo uždegimo, pavyzdžiui, ibuprofenu, aspirinu ar naproksenu, gali padidėti kraujavimo iš virškinimo trakto rizika."
+      },
+      "sourceKeys": [
+        "niaaa-medicines"
+      ]
+    }
+  },
+  "interactions": [
+    {
+      "id": "caffeine-ethanol",
+      "ingredients": [
+        "caffeine",
+        "ethanol"
+      ],
+      "condition": "same-entry-or-active-overlap",
+      "summary": {
+        "en": "Caffeine may make you feel more alert while alcohol still impairs coordination and judgment.",
+        "ru": "Кофеин может придать ощущение бодрости, хотя алкоголь по-прежнему нарушает координацию и способность оценивать ситуацию.",
+        "lt": "Dėl kofeino galite jaustis žvalesni, nors alkoholis vis dar trikdo koordinaciją ir gebėjimą vertinti situaciją."
+      },
+      "sourceKeys": [
+        "ethanol/cdc-caffeine"
+      ]
+    },
+    {
+      "id": "paracetamol-ethanol",
+      "ingredients": [
+        "paracetamol",
+        "ethanol"
+      ],
+      "condition": "logged-within",
+      "summary": {
+        "en": "Regular heavy drinking can increase susceptibility to liver injury from paracetamol. Dose, drinking history and other medicines matter.",
+        "ru": "Регулярное употребление больших количеств алкоголя может повышать риск поражения печени при приёме парацетамола. Значение имеют доза, характер употребления алкоголя и другие лекарства.",
+        "lt": "Reguliariai vartojant daug alkoholio, paracetamolis gali lengviau pažeisti kepenis. Rizika priklauso nuo dozės, alkoholio vartojimo įpročių ir kitų vaistų."
+      },
+      "sourceKeys": [
+        "ethanol/niaaa-medicines"
+      ],
+      "windowH": 24,
+      "rolling": true
+    },
+    {
+      "id": "ibuprofen-ethanol",
+      "ingredients": [
+        "ibuprofen",
+        "ethanol"
+      ],
+      "condition": "same-entry-or-active-overlap",
+      "summary": {
+        "en": "Alcohol with ibuprofen can increase the risk of gastrointestinal bleeding.",
+        "ru": "Употребление алкоголя при приёме ибупрофена может повысить риск желудочно-кишечного кровотечения.",
+        "lt": "Kartu vartojant alkoholį ir ibuprofeną gali padidėti kraujavimo iš virškinimo trakto rizika."
+      },
+      "sourceKeys": [
+        "ethanol/niaaa-medicines"
+      ]
+    },
+    {
+      "id": "naproxen-ethanol",
+      "ingredients": [
+        "naproxen",
+        "ethanol"
+      ],
+      "condition": "same-entry-or-active-overlap",
+      "summary": {
+        "en": "Alcohol with naproxen can increase the risk of gastrointestinal bleeding.",
+        "ru": "Употребление алкоголя при приёме напроксена может повысить риск желудочно-кишечного кровотечения.",
+        "lt": "Kartu vartojant alkoholį ir naprokseną gali padidėti kraujavimo iš virškinimo trakto rizika."
+      },
+      "sourceKeys": [
+        "ethanol/niaaa-medicines"
+      ]
+    },
+    {
+      "id": "aspirin-ethanol",
+      "ingredients": [
+        "aspirin",
+        "ethanol"
+      ],
+      "condition": "same-entry-or-active-overlap",
+      "summary": {
+        "en": "Alcohol with aspirin can increase the risk of gastrointestinal bleeding.",
+        "ru": "Употребление алкоголя при приёме аспирина может повысить риск желудочно-кишечного кровотечения.",
+        "lt": "Kartu vartojant alkoholį ir aspiriną gali padidėti kraujavimo iš virškinimo trakto rizika."
+      },
+      "sourceKeys": [
+        "ethanol/niaaa-medicines"
+      ]
+    },
+    {
+      "id": "cetirizine-ethanol",
+      "ingredients": [
+        "cetirizine",
+        "ethanol"
+      ],
+      "condition": "same-entry-or-active-overlap",
+      "summary": {
+        "en": "Alcohol can make drowsiness from cetirizine more pronounced.",
+        "ru": "Алкоголь может усиливать сонливость при приёме цетиризина.",
+        "lt": "Alkoholis gali sustiprinti cetirizino sukeliamą mieguistumą."
+      },
+      "sourceKeys": [
+        "ethanol/nhs-cetirizine"
+      ]
+    },
+    {
+      "id": "iron-calcium",
+      "ingredients": [
+        "iron",
+        "calcium"
+      ],
+      "condition": "logged-within",
+      "summary": {
+        "en": "Calcium taken with an iron supplement may reduce how much iron is absorbed. The size of the effect varies.",
+        "ru": "При одновременном приёме кальция и препарата железа усвоение железа может снижаться. Выраженность эффекта различается.",
+        "lt": "Kartu su geležies papildu vartojamas kalcis gali mažinti geležies pasisavinimą. Poveikio dydis skiriasi."
+      },
+      "sourceKeys": [
+        "iron/nih-ods-iron-hp-2025"
+      ],
+      "windowH": 2
+    },
+    {
+      "id": "ibuprofen-aspirin",
+      "ingredients": [
+        "ibuprofen",
+        "aspirin"
+      ],
+      "condition": "logged-within",
+      "summary": {
+        "en": "Taking ibuprofen with aspirin can increase side effects. Regular ibuprofen use may also interfere with the antiplatelet effect of low-dose aspirin.",
+        "ru": "При совместном приёме ибупрофена и аспирина риск побочных эффектов может возрастать. Регулярный приём ибупрофена также может ослаблять антиагрегантное действие низких доз аспирина.",
+        "lt": "Kartu vartojant ibuprofeną ir aspiriną gali padidėti šalutinio poveikio rizika. Reguliariai vartojamas ibuprofenas taip pat gali silpninti mažų aspirino dozių poveikį trombocitų agregacijai."
+      },
+      "sourceKeys": [
+        "ibuprofen/emc-nurofen-200-smpc-2026"
+      ],
+      "windowH": 6,
+      "sameDay": true
+    },
+    {
+      "id": "iron-coffee-tea",
+      "ingredients": [
+        "iron",
+        "caffeine"
+      ],
+      "condition": "logged-within",
+      "windowH": 2,
+      "beverages": [
+        "coffee",
+        "tea"
+      ],
+      "summary": {
+        "en": "Coffee or tea close to an iron dose may reduce iron absorption.",
+        "ru": "Кофе или чай, выпитые незадолго до или после приёма железа, могут уменьшить его всасывание.",
+        "lt": "Kava ar arbata, geriama prieš pat geležies vartojimą ar netrukus po jo, gali mažinti geležies pasisavinimą."
+      },
+      "sourceKeys": [
+        "iron/von-siebenthal-2023-iron-food",
+        "iron/medlineplus-iron"
+      ]
+    }
+  ],
+  "version": 2
+}

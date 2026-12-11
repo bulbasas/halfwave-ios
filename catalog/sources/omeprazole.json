@@ -1,0 +1,96 @@
+{
+  "id": "omeprazole",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "smpc-omeprazole",
+      "title": "Omeprazole 20 mg capsules – Summary of Product Characteristics",
+      "publisher": "electronic Medicines Compendium",
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/4895/smpc",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Acid inhibition persists beyond plasma exposure and approaches maximum after about four days of daily dosing. Headache and abdominal symptoms are listed."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "store.gainPerRef": {
+      "class": "fitted",
+      "sources": [
+        "smpc-omeprazole"
+      ]
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "smpc-omeprazole"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "smpc-omeprazole"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-omeprazole"
+      ]
+    },
+    "effects.acid-suppression.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-omeprazole"
+      ]
+    },
+    "effect.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-omeprazole"
+      ]
+    },
+    "effects.acid-suppression.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-omeprazole"
+      ]
+    },
+    "effect.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-omeprazole"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Headache",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "smpc-omeprazole"
+    },
+    {
+      "name": "Low blood magnesium",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "smpc-omeprazole"
+    }
+  ],
+  "contradictions": [],
+  "notes": "The saturating pool approximates inhibited pumps, with recovery between doses. Parameters reproduce a multiday approach to maximal inhibition and are not measured pump-turnover constants.",
+  "longQuotes": []
+}

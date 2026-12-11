@@ -1,0 +1,443 @@
+{
+  "id": "beta-alanine",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "issn-2015-beta-alanine",
+      "title": "International society of sports nutrition position stand: Beta-Alanine",
+      "publisher": "J Int Soc Sports Nutr (Trexler ET et al.)",
+      "year": 2015,
+      "type": "position-stand",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4501114/",
+      "doi": "10.1186/s12970-015-0090-y",
+      "supports": [
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "4–6 g/day: up to +64% at 4 weeks",
+          "quote": "Doses of 4 to 6 g/day of beta-alanine have been shown to increase muscle carnosine concentrations by up to 64 % after 4 weeks"
+        },
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "up to +80% at 10 weeks",
+          "quote": "and up to 80 % after 10 weeks"
+        },
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "4–6 g/day in doses <= 2 g: +20–30% after 2 weeks, +40–60% after 4 weeks",
+          "quote": "a minimum of two weeks (which results in a 20-30 % increase in muscle carnosine concentrations)"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "6–15 weeks to return to baseline",
+          "quote": "requiring 6 to 15 weeks to return to normal"
+        },
+        {
+          "path": "store.maintenancePerDay",
+          "topic": "store",
+          "param": "store.maintenancePerDay",
+          "value": "maintenance dose not established",
+          "quote": "we cannot yet provide information on the optimal loading or maintenance doses"
+        },
+        {
+          "path": "store.saturating",
+          "topic": "store",
+          "param": "store.saturating",
+          "value": "no ceiling for muscle carnosine identified",
+          "quote": "with no upper limit for muscle carnosine concentrations having yet been identified"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "4–6 g/day for >= 2–4 weeks improves performance",
+          "quote": "Daily supplementation with 4 to 6 g of beta-alanine for at least 2 to 4 weeks has been shown to improve exercise performance"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "threshold > 800 mg (non-sustained-release)",
+          "quote": "commonly experienced in individuals consuming more than 800 mg of beta-alanine in a non-sustained release form"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "gone within 60–90 min",
+          "quote": "paraesthesia has generally been reported to disappear within 60 to 90 min following supplementation"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "split doses of 1.6 g (or sustained release)",
+          "quote": "can be attenuated by using divided lower doses (1.6 g) or using a sustained-release formula"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "divided doses of 2 g or less",
+          "quote": "a chronic loading dose of 4 to 6 g daily in divided doses of 2 g or less"
+        }
+      ]
+    },
+    {
+      "key": "harris-2006-absorption",
+      "title": "The absorption of orally supplied beta-alanine and its effect on muscle carnosine synthesis in human vastus lateralis",
+      "publisher": "Amino Acids (Harris RC et al.)",
+      "year": 2006,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/16554972",
+      "doi": "10.1007/s00726-006-0299-9",
+      "design": "human PK (10–40 mg/kg) + 4-week supplementation",
+      "supports": [
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "plasma back to baseline by 2 h after 10–40 mg/kg",
+          "quote": "Concentrations regained baseline at 2 h."
+        },
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "4 weeks: +42.1% at 3.2 g/day, +64.2% at 6.4 g/day (doses of 400 or 800 mg)",
+          "quote": "for 4 w resulted in significant increases in muscle carnosine estimated at 42.1, 64.2 and 65.8%"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "6.4 g/day = highest dose arm in this study",
+          "quote": "3.2 and II) 6.4 g . d(-1) beta-alanine (as multiple doses of 400 or 800 mg)"
+        }
+      ]
+    },
+    {
+      "key": "hill-2007-carnosine",
+      "title": "Influence of beta-alanine supplementation on skeletal muscle carnosine concentrations and high intensity cycling capacity",
+      "publisher": "Amino Acids (Hill CA et al.)",
+      "year": 2007,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/16868650",
+      "doi": "10.1007/s00726-006-0364-4",
+      "design": "placebo-controlled, biopsies at 0/4/10 weeks (dose not stated in the abstract)",
+      "supports": [
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "+58.8% at 4 weeks, +80.1% at 10 weeks",
+          "quote": "Muscle carnosine was significantly increased by +58.8% and +80.1% after 4 and 10 wks beta-alanine supplementation."
+        }
+      ]
+    },
+    {
+      "key": "baguet-2009-washout",
+      "title": "Carnosine loading and washout in human skeletal muscles",
+      "publisher": "J Appl Physiol (Baguet A et al.)",
+      "year": 2009,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/19131472",
+      "doi": "10.1152/japplphysiol.91357.2008",
+      "design": "placebo-controlled, 4.8 g/day for 5–6 weeks, MRS at 3 and 9 weeks washout",
+      "supports": [
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "4.8 g/day for 5–6 weeks: +39% soleus, +27% tibialis, +23% gastrocnemius",
+          "quote": "increased the carnosine content in soleus by 39%, in tibialis by 27%, and in gastrocnemius by 23%"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "decline 2–4% per week",
+          "quote": "declined post-supplementation at a rate of 2-4%/wk"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "1/3 of the gain gone after 3 weeks",
+          "quote": "only one-third of the supplementation-induced increase had disappeared"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "group back to baseline within 9 weeks",
+          "quote": "returned to baseline values within 9 wk at group level"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "high responders 15 weeks, low responders 6 weeks",
+          "quote": "washout period was 15 and 6 wk, respectively"
+        }
+      ]
+    },
+    {
+      "key": "stellingwerff-2012-dosing",
+      "title": "Effect of two β-alanine dosing protocols on muscle carnosine synthesis and washout",
+      "publisher": "Amino Acids (Stellingwerff T et al.)",
+      "year": 2012,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/21847611",
+      "doi": "10.1007/s00726-011-1054-4",
+      "design": "placebo-controlled, 3.2→1.6 g/day vs 1.6 g/day for 8 weeks + 8-week washout, MRS",
+      "supports": [
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "+2.01 mmol/kg ww per 100 g consumed, depends only on total consumed",
+          "quote": "carnosine increase of 2.01 mmol/kgww per 100 g of consumed BA, which was only dependent upon the total accumulated BA consumed"
+        },
+        {
+          "path": "store.maintenancePerDay",
+          "topic": "store",
+          "param": "store.maintenancePerDay",
+          "value": "1.6 g/day after 4 weeks at 3.2 g/day still raised carnosine",
+          "quote": "induced continual rises in already augmented muscle carnosine stores (week 4-8, high-low regime)"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "~2% per week",
+          "quote": "Washout rates were gradual (0.18 mmol/kgww and 0.43 mmol/kgww/week; ~2%/week)."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "trivial symptoms at 1.6–3.2 g/day",
+          "quote": "Flushing symptoms and blood clinical chemistry were trivial in all three groups"
+        }
+      ]
+    },
+    {
+      "key": "decombaz-2012-paresthesia",
+      "title": "Effect of slow-release β-alanine tablets on absorption kinetics and paresthesia",
+      "publisher": "Amino Acids (Décombaz J et al.)",
+      "year": 2012,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/22139410",
+      "doi": "10.1007/s00726-011-1169-7",
+      "design": "randomized 3-arm, n=11, 1.6 g solution vs 1.6 g slow-release vs placebo, fasted",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "0.5 h for 1.6 g in solution (1.0 h slow-release)",
+          "quote": "delayed time to peak (1.0 vs. 0.5 h, p<0.01)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "doses > 800 mg cause paresthesia",
+          "quote": "Oral β-alanine (βA) doses larger than 800 mg commonly result in unpleasant sensory symptoms (paresthesia)."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "symptom peak 15 min; time course mimics plasma",
+          "quote": "were perceived rapidly on the skin of the arms and trunk after REF (Tmax=15 min) and their time course nearly mimicked plasma concentrations"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "slow-release 1.6 g indistinguishable from placebo",
+          "quote": "sensory side-effects that cannot be differentiated from PLA"
+        }
+      ]
+    },
+    {
+      "key": "dolan-2019-risk",
+      "title": "A Systematic Risk Assessment and Meta-Analysis on the Use of Oral β-Alanine Supplementation",
+      "publisher": "Adv Nutr (Dolan E et al.)",
+      "year": 2019,
+      "type": "meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6520041/",
+      "doi": "10.1093/advances/nmy115",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.paresthesia",
+          "value": "only reported side effect, OR 8.9 vs placebo",
+          "quote": "Paraesthesia was the only reported side effect and had an estimated OR of 8.9"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "no adverse effects within researched doses",
+          "quote": "β-alanine supplementation within the doses used in the available research designs, does not adversely affect those consuming it."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "issn-2015-beta-alanine"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "decombaz-2012-paresthesia"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "harris-2006-absorption"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "issn-2015-beta-alanine",
+        "baguet-2009-washout",
+        "stellingwerff-2012-dosing"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "fitted",
+      "sources": []
+    },
+    "store.gainPerRef": {
+      "class": "fitted",
+      "sources": [
+        "issn-2015-beta-alanine",
+        "harris-2006-absorption",
+        "hill-2007-carnosine",
+        "baguet-2009-washout",
+        "stellingwerff-2012-dosing"
+      ]
+    },
+    "store.maintenancePerDay": {
+      "class": "fitted",
+      "sources": [
+        "issn-2015-beta-alanine",
+        "stellingwerff-2012-dosing"
+      ]
+    },
+    "effect.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "hill-2007-carnosine"
+      ]
+    },
+    "effect.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "hill-2007-carnosine"
+      ]
+    },
+    "effects.paresthesia.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2015-beta-alanine",
+        "stellingwerff-2012-dosing",
+        "decombaz-2012-paresthesia",
+        "dolan-2019-risk"
+      ]
+    },
+    "effects.paresthesia.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2015-beta-alanine",
+        "stellingwerff-2012-dosing",
+        "decombaz-2012-paresthesia",
+        "dolan-2019-risk"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.carnosine.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "hill-2007-carnosine"
+      ]
+    },
+    "effects.carnosine.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "hill-2007-carnosine"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "paresthesia (tingling, pins and needles)",
+      "doseFrom": "> 800 mg single dose, non-sustained-release (1.6 g solution clearly felt)",
+      "onset": "within minutes; peak intensity ~15 min after 1.6 g, follows the plasma curve (plasma peak ~30 min)",
+      "duration": "disappears within 60–90 min",
+      "sourceKey": "decombaz-2012-paresthesia",
+      "alsoSee": [
+        "issn-2015-beta-alanine"
+      ],
+      "modifiers": "slow-release 1.6 g tablets: indistinguishable from placebo; split doses of 1.6 g or less reduce it"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "store.washoutHalfLifeDays",
+      "catalog": 63,
+      "source": "Sources give a linear decline / time to baseline, not a half-life: 2–4%/week, one-third of the gain gone at 3 weeks, group back to baseline within 9 weeks (6 wk low responders, 15 wk high responders); ~2%/week (Stellingwerff); 6–15 weeks to normal (ISSN). A 63-day half-life still leaves half of the gain at 9 weeks and only ~21% gone at 3 weeks, so it is slower than all three sources. The catalog note ('washout over 6–15 weeks') matches the sources; the parameter does not. Maintainers should reconcile; no replacement value is proposed here.",
+      "sourceKey": "baguet-2009-washout",
+      "path": "store.washoutHalfLifeDays"
+    },
+    {
+      "param": "store.saturating",
+      "catalog": true,
+      "source": "Over 8 weeks the carnosine rise depended only on total beta-alanine consumed (2.01 mmol/kg ww per 100 g), not on baseline or daily dose (1.6–3.2 g/day); ISSN: no upper limit for muscle carnosine identified. Within studied durations the store behaves closer to linear-in-cumulative-dose than saturating. Model-shape tension, not a single number.",
+      "sourceKey": "stellingwerff-2012-dosing",
+      "path": "store.saturating"
+    }
+  ],
+  "notes": "Plasma: tmax 0.5 h (Décombaz, 1.6 g solution) and baseline by 2 h (Harris), consistent with catalog tmaxH 0.5 / halfLifeH 0.5 (no source states a plasma half-life directly). Loading well supported: 3.2 g/day +42% and 6.4 g/day +64% at 4 weeks (Harris), +58.8% at 4 wk and +80.1% at 10 wk (Hill; dose not in abstract), 4.8 g/day +23–39% at 5–6 wk (Baguet). store.maintenancePerDay 1.2 g has no source: ISSN says maintenance dose is unknown; Stellingwerff shows 1.6 g/day still raises stores after loading (so maintenance is <= 1.6 g/day, value not established). limits.upperPerDay 6.4 g is the highest studied dose arm (Harris 2006), not a regulatory limit; no UL exists. limits.maxSingle is null in the catalog although its own limits.source and ISSN say split doses of <= 1.6 g; consider setting maxSingle to 1.6 (paresthesia threshold > 800 mg). No source for the workout uptake modifier (x1.1). Saunders 2017 BJSM meta-analysis: only an infographic record opened (no abstract), dropped. Europe PMC abstract pages were the opened pages for PubMed-indexed papers.",
+  "longQuotes": []
+}

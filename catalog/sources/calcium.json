@@ -1,0 +1,35 @@
+{
+  "id": "calcium",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-calcium",
+      "title": "Calcium – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Calcium is needed for bone maintenance. Supplemental salts can cause gas, bloating or constipation, especially carbonate."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Constipation or bloating",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-calcium"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

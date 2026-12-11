@@ -1,0 +1,87 @@
+# Puts the iPhone app into TestFlight: by hand (Actions > ios-testflight > Run workflow) or by a tag ios-v<version>, e.g. ios-v0.1.0.
+# The secrets lie in the environment "testflight" and not in the repository; only main and the tags ios-v* may use it. A fork has neither
+# the environment nor the secrets. The job that has them takes no cache and leaves no artifacts: a log may name the key.
+name: ios-testflight
+
+on:
+  workflow_dispatch:
+    inputs:
+      notes:
+        description: "What to test (testers see it)"
+        default: ""
+  push:
+    tags: ["ios-v*"]
+
+permissions: {}
+
+concurrency:
+  group: ios-testflight
+  cancel-in-progress: false
+
+jobs:
+  # Everything that needs no Mac: engine vectors, texts, release conditions. The simulator tests run in the workflow ios.
+  checks:
+    runs-on: ubuntu-24.04
+    container: swift:6.2-noble
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: swift test
+        working-directory: ios-app/EngineCheck
+      - run: node ios-app/scripts/l10n.mjs --check
+      - run: node ios-app/scripts/release-check.mjs
+      - run: node ios-app/scripts/static-check.mjs
+
+  upload:
+    needs: checks
+    if: ${{ !github.event.repository.fork }}
+    runs-on: macos-26
+    environment: testflight
+    timeout-minutes: 75
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: ios-app
+        shell: bash -eo pipefail {0}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: The tag names the version of project.yml
+        if: ${{ github.ref_type == 'tag' }}
+        run: |
+          version=$(sed -n 's/^ *MARKETING_VERSION: "\(.*\)"/\1/p' project.yml)
+          [ "$GITHUB_REF_NAME" = "ios-v$version" ] || { echo "::error::the tag is $GITHUB_REF_NAME, project.yml has $version"; exit 1; }
+      - run: bash scripts/ci-xcodegen.sh
+      - name: Build, sign, upload
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          DIST_CERT_ID: ${{ secrets.DIST_CERT_ID }}
+          DIST_P12: ${{ secrets.DIST_P12 }}
+          DIST_P12_PASSWORD: ${{ secrets.DIST_P12_PASSWORD }}
+          DIST_P12_PATH: ${{ runner.temp }}/asc/dist.p12
+          WHAT_TO_TEST: ${{ inputs.notes }}
+          FASTLANE_SKIP_UPDATE_CHECK: "1"
+          LC_ALL: en_US.UTF-8
+        run: |
+          for v in APPLE_TEAM_ID ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 DIST_CERT_ID DIST_P12 DIST_P12_PASSWORD; do
+            [ -n "${!v}" ] || { echo "::error::the environment testflight has no secret $v"; exit 1; }
+          done
+          umask 077
+          mkdir -p "$RUNNER_TEMP/asc"
+          base64 -d <<< "$DIST_P12" > "$DIST_P12_PATH"
+          fastlane beta
+      - name: Wipe the key
+        if: ${{ always() }}
+        run: rm -rf "$RUNNER_TEMP/asc" build/signed

@@ -1,0 +1,313 @@
+{
+  "id": "paracetamol",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "emc-paracetamol-500-zentiva-smpc-2025",
+      "title": "Paracetamol 500 mg Tablets – Summary of Product Characteristics (UK)",
+      "publisher": "Zentiva Pharma UK Limited, via electronic medicines compendium (emc)",
+      "year": 2025,
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/5164/smpc",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "1000 mg (2 × 500 mg)",
+          "quote": "Two tablets every four hours as required."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "4000 mg (8 × 500 mg)",
+          "quote": "Not more than eight tablets in 24 hours"
+        },
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "4 h; max four doses per 24 h",
+          "quote": "These doses should not be given more frequently than every four hours nor should more than four doses be given in any 24 hour period."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "0.5–2 h",
+          "quote": "Paracetamol is readily absorbed from the gastrointestinal tract with peak plasma concentrations occurring about 30 minutes to 2 hours after ingestion."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "~1–4 h",
+          "quote": "The elimination half-life varies from about 1 to 4 hours."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect timing",
+          "value": "peak effect 1–3 h, duration of action 3–4 h",
+          "quote": "the time to peak effect 1 to 3 hours and the duration of action 3 to 4 hours"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.overdose-hepatotoxicity",
+          "value": "liver damage apparent 12–48 h after overdose",
+          "quote": "Liver damage may become apparent 12 to 48 hours after ingestion."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.overdose-early",
+          "value": "first 24 h of overdose: pallor, nausea, vomiting, anorexia, abdominal pain",
+          "quote": "Symptoms of paracetamol overdosage, in the first 24 hours are pallor, nausea, vomiting, anorexia and abdominal pain."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.skin",
+          "value": "very rare serious skin reactions",
+          "quote": "Very rare cases of serious skin reactions have been reported."
+        }
+      ]
+    },
+    {
+      "key": "dailymed-tylenol-extra-strength-2026",
+      "title": "TYLENOL EXTRA STRENGTH (acetaminophen 500 mg) caplets – OTC Drug Facts label (US)",
+      "publisher": "Kenvue Brands LLC, via DailyMed (US National Library of Medicine)",
+      "year": 2026,
+      "type": "smpc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "6 h (US brand label)",
+          "quote": "take 2 caplets every 6 hours while symptoms last"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "3000 mg (6 × 500 mg) without a doctor (US brand label)",
+          "quote": "do not take more than 6 caplets in 24 hours, unless directed by a doctor"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.liver",
+          "value": "liver-damage warning above 4000 mg/24 h, with other acetaminophen products, or ≥3 drinks/day",
+          "quote": "Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours"
+        }
+      ]
+    },
+    {
+      "key": "forrest-1982-paracetamol-pk",
+      "title": "Clinical pharmacokinetics of paracetamol",
+      "publisher": "Clinical Pharmacokinetics (Forrest JA, Clements JA, Prescott LF)",
+      "year": 1982,
+      "type": "review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7039926/",
+      "doi": "10.2165/00003088-198207020-00001",
+      "supports": [
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "1.9–2.5 h (healthy subjects)",
+          "quote": "The plasma half-life in such subjects ranges from 1.9 to 2.5 hours"
+        },
+        {
+          "path": "plasma.food.tmaxMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.tmaxMultiplier",
+          "value": "absorption rate delayed by food (gastric emptying)",
+          "quote": "Its rate of oral absorption is predominantly dependent on the rate of gastric emptying, being delayed by food"
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "oral bioavailability 70–90 %, dose-dependent",
+          "quote": "its systemic bioavailability being dose-dependent and ranging from 70 to 90%"
+        }
+      ]
+    },
+    {
+      "key": "cochrane-toms-2008-paracetamol",
+      "title": "Single dose oral paracetamol (acetaminophen) for postoperative pain in adults (Cochrane review)",
+      "publisher": "Cochrane Database of Systematic Reviews (Toms L, McQuay HJ, Derry S, Moore RA)",
+      "year": 2008,
+      "type": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18843665/",
+      "doi": "10.1002/14651858.CD004602.pub2",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "NNT 3.5 (500 mg), 4.6 (600–650 mg), 3.6 (975–1000 mg)",
+          "quote": "500 mg NNT 3.5 (2.7 to 4.8); 600 to 650 mg NNT 4.6 (3.9 to 5.5); 975 to 1000 mg NNT 3.6 (3.4 to 4.0)"
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "no dose response between 500 and 1000 mg",
+          "quote": "There was no dose response."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect duration",
+          "value": "~4 h analgesia from a single dose",
+          "quote": "A single dose of paracetamol provides effective analgesia for about half of patients with acute postoperative pain, for a period of about four hours"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.single-dose",
+          "value": "mild, transient, placebo-like at 1000 mg",
+          "quote": "Reported adverse events were mainly mild and transient, and occurred at similar rates with 1000 mg paracetamol and placebo."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "emc-paracetamol-500-zentiva-smpc-2025",
+        "forrest-1982-paracetamol-pk"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "measured",
+      "sources": [
+        "forrest-1982-paracetamol-pk"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "measured",
+      "sources": [
+        "forrest-1982-paracetamol-pk"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-paracetamol-500-zentiva-smpc-2025",
+        "cochrane-toms-2008-paracetamol"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-paracetamol-500-zentiva-smpc-2025",
+        "cochrane-toms-2008-paracetamol"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": ["emc-paracetamol-500-zentiva-smpc-2025"]
+    },
+    "limits.maxSingle": {
+      "class": "measured",
+      "sources": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    },
+    "limits.minIntervalH": {
+      "class": "measured",
+      "sources": ["emc-paracetamol-500-zentiva-smpc-2025"]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "emc-paracetamol-500-zentiva-smpc-2025"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "hepatotoxicity (overdose)",
+      "doseFrom": "above the label maximum; US label warns above 4,000 mg/24 h, with other paracetamol products, or with ≥3 alcoholic drinks/day",
+      "onset": "liver damage may become apparent 12–48 h after ingestion",
+      "duration": null,
+      "sourceKey": "emc-paracetamol-500-zentiva-smpc-2025"
+    },
+    {
+      "name": "early overdose symptoms (pallor, nausea, vomiting, anorexia, abdominal pain)",
+      "doseFrom": "overdose",
+      "onset": "within the first 24 h",
+      "duration": null,
+      "sourceKey": "emc-paracetamol-500-zentiva-smpc-2025"
+    },
+    {
+      "name": "adverse events at a therapeutic single dose",
+      "doseFrom": "1000 mg single dose",
+      "frequency": "similar to placebo; mild and transient",
+      "onset": null,
+      "duration": null,
+      "sourceKey": "cochrane-toms-2008-paracetamol"
+    },
+    {
+      "name": "serious skin reactions",
+      "doseFrom": "any dose",
+      "frequency": "very rare",
+      "onset": null,
+      "duration": null,
+      "sourceKey": "emc-paracetamol-500-zentiva-smpc-2025"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "limits.upperPerDay",
+      "catalog": 4000,
+      "source": "US Tylenol Extra Strength label: max 6 × 500 mg = 3000 mg/24 h without a doctor (UK SmPC supports 4000 mg). Label-specific; the US label keeps 4,000 mg only as the liver-damage warning threshold.",
+      "sourceKey": "dailymed-tylenol-extra-strength-2026",
+      "path": "limits.upperPerDay"
+    },
+    {
+      "param": "limits.minIntervalH",
+      "catalog": 4,
+      "source": "US Tylenol Extra Strength label: 2 caplets every 6 h (UK SmPC supports 4 h).",
+      "sourceKey": "dailymed-tylenol-extra-strength-2026",
+      "path": "limits.minIntervalH"
+    }
+  ],
+  "notes": "tmax (catalog 0.75 h fasting) sits inside the SmPC 0.5–2 h range; half-life 2.5 h matches Forrest 1.9–2.5 h and SmPC 1–4 h. Food delays absorption (Forrest) but no source opened here quantifies the delay, so tmaxMultiplier 1.6 is unsourced as a number. Cochrane finds no dose response between 500 and 1000 mg (consistent with a low ec50). SmPC gives duration of action 3–4 h; Cochrane ~4 h. The only side effects with a time course are overdose effects (liver damage apparent 12–48 h). The catalog 'max 4 g/day' is the UK/EU SmPC value; the main US brand label is stricter (3 g/day, 6 h) — the app may want to show both or pick a region.",
+  "longQuotes": []
+}

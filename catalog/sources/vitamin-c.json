@@ -1,0 +1,374 @@
+{
+  "id": "vitamin-c",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "nih-ods-vitamin-c-hp-2025",
+      "title": "Vitamin C – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "year": 2025,
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "2,000 mg/day, 19+ y (Table: male, female, pregnancy, lactation)",
+          "quote": "19+ years 2,000 mg 2,000 mg 2,000 mg 2,000 mg"
+        },
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "19+ y: men 90 mg, women 75 mg",
+          "quote": "19+ years 90 mg 75 mg 85 mg 120 mg"
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "70–90 % absorbed at 30–180 mg/day",
+          "quote": "Approximately 70% to 90% of vitamin C is absorbed at moderate intakes of 30 to 180 milligrams (mg)/day."
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "above 1 g/day absorption <50 %, excess excreted in urine",
+          "quote": "at doses above 1 gram (g)/day, absorption falls to less than 50%, and absorbed, unmetabolized ascorbic acid is excreted in the urine"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "1.25 g/day oral → mean peak plasma ~135 µmol/L",
+          "quote": "oral doses of 1.25 g/day ascorbic acid produce mean peak plasma vitamin C concentrations of 135 micromoles/liter (L)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "diarrhoea, nausea, cramps — osmotic effect of unabsorbed vitamin C",
+          "quote": "The most common complaints are diarrhea, nausea, abdominal cramps, and other gastrointestinal disturbances due to the osmotic effect of unabsorbed vitamin C"
+        }
+      ]
+    },
+    {
+      "key": "efsa-2004-vitamin-c-ul",
+      "title": "Opinion of the Scientific Panel on Dietetic Products, Nutrition and Allergies on the Tolerable Upper Intake Level of Vitamin C (in: Tolerable Upper Intake Levels for Vitamins and Minerals, 2006)",
+      "publisher": "EFSA NDA Panel",
+      "year": 2004,
+      "type": "regulator",
+      "url": "https://www.efsa.europa.eu/sites/default/files/efsa_rep/blobserver_assets/ndatolerableuil.pdf",
+      "doi": null,
+      "pages": "295–308 (vitamin C chapter, printed pagination of the compendium)",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "EU: no UL set (insufficient data)",
+          "quote": "There are insufficient data to establish a tolerable upper intake level for vitamin C."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "no GI effects up to ~1 g/day supplemental",
+          "quote": "supplemental daily doses of vitamin C up to about 1 g, in addition to normal dietary intakes, are not associated with adverse gastrointestinal effects"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "acute GI effects at 3–4 g/day",
+          "quote": "acute gastrointestinal effects may occur at higher intakes (3-4 g/day)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "GI effects reduced by taking after meals",
+          "quote": "but these can be reduced by taking the vitamin after meals"
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "5× intake (0.5→2.5 g/day) raises plasma only ~20 %",
+          "quote": "a 5-fold increase in intake from 0.5 g/day to 2.5 g/day producing only a 20% increase in plasma levels"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "elimination half-life is dose-dependent (shorter at higher doses)",
+          "quote": "This increasing renal elimination of ascorbic acid with increase in dose results in an inverse relationship between the elimination half-life and the dosage"
+        }
+      ]
+    },
+    {
+      "key": "levine-1996-vitamin-c-pk",
+      "title": "Vitamin C pharmacokinetics in healthy volunteers: evidence for a recommended dietary allowance",
+      "publisher": "PNAS (Levine M et al.)",
+      "year": 1996,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8623000/",
+      "doi": "10.1073/pnas.93.8.3704",
+      "supports": [
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "bioavailability complete at 200 mg single dose",
+          "quote": "Bioavailability was complete for 200 mg of vitamin C as a single dose."
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "≥500 mg single dose: bioavailability falls, absorbed excess excreted",
+          "quote": "At single doses of 500 mg and higher, bioavailability declined and the absorbed amount was excreted."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "steady-state plasma saturates at 1000 mg/day",
+          "quote": "complete plasma saturation occurred at 1000 mg daily"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "authors: doses above 400 mg/day have no evident value; safe below 1000 mg/day",
+          "quote": "Safe doses of vitamin C are less than 1000 mg daily, and vitamin C daily doses above 400 mg have no evident value."
+        }
+      ]
+    },
+    {
+      "key": "padayatty-2004-vitamin-c-oral-iv",
+      "title": "Vitamin C pharmacokinetics: implications for oral and intravenous use",
+      "publisher": "Annals of Internal Medicine (Padayatty SJ et al.)",
+      "year": 2004,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15068981/",
+      "doi": "10.7326/0003-4819-140-7-200404060-00010",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "1.25 g oral → peak ~135 µmol/L",
+          "quote": "Vitamin C at a dose of 1.25 g administered orally produced mean (+/-sd) peak plasma concentrations of 134.8 +/- 20.6 micromol/L"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "modelled ceiling ~220 µmol/L even at 3 g every 4 h",
+          "quote": "For the maximum tolerated oral dose of 3 g every 4 hours, pharmacokinetic modeling predicted peak plasma vitamin C concentrations of 220 micromol/L"
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "oral plasma levels tightly controlled",
+          "quote": "Oral vitamin C produces plasma concentrations that are tightly controlled."
+        }
+      ]
+    },
+    {
+      "key": "lykkesfeldt-carr-2023-nnr-vitamin-c",
+      "title": "Vitamin C – a scoping review for Nordic Nutrition Recommendations 2023",
+      "publisher": "Food & Nutrition Research (Lykkesfeldt J, Carr AC)",
+      "year": 2023,
+      "type": "review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770653/",
+      "doi": "10.29219/fnr.v67.10300",
+      "supports": [
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "~2 h for excess at supraphysiological doses",
+          "quote": "At higher supraphysiological doses, excess vitamin C is quantitatively excreted through the urine with a half-life of about 2 h"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "plasma plateau 70–80 µmol/L at ~400–500 mg/day",
+          "quote": "the maximal 70–80 µmol/L reached at intakes of about 400–500 mg/day in healthy individuals"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "no known toxicity UL; some authorities set 1–2 g/day",
+          "quote": "vitamin C has no known upper limit (UL) for toxicity, although some authorities have set ULs of 1–2 g/day"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "GI disturbance from unabsorbed gram doses",
+          "quote": "Adverse side effects are mostly related to gastrointestinal disturbance due to unabsorbed vitamin C from high gram doses"
+        }
+      ]
+    },
+    {
+      "key": "choi-2025-vitamin-c-bioavailability",
+      "title": "Comparative Bioavailability of Vitamin C After Short-Term Consumption of Raw Fruits and Vegetables and Their Juices: A Randomized Crossover Study",
+      "publisher": "Nutrients (Choi et al.)",
+      "year": 2025,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12608462/",
+      "doi": "10.3390/nu17213331",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~2 h after ~100 mg (supplement powder, fruit/veg, juice)",
+          "quote": "plasma vitamin C levels began to increase at 1 h and reached peak levels 2 h post-intake"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "levine-1996-vitamin-c-pk"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "choi-2025-vitamin-c-bioavailability"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "efsa-2004-vitamin-c-ul",
+        "lykkesfeldt-carr-2023-nnr-vitamin-c"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-vitamin-c-hp-2025",
+        "levine-1996-vitamin-c-pk"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-vitamin-c-hp-2025",
+        "efsa-2004-vitamin-c-ul",
+        "levine-1996-vitamin-c-pk",
+        "padayatty-2004-vitamin-c-oral-iv",
+        "lykkesfeldt-carr-2023-nnr-vitamin-c"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-vitamin-c-hp-2025",
+        "efsa-2004-vitamin-c-ul",
+        "levine-1996-vitamin-c-pk",
+        "padayatty-2004-vitamin-c-oral-iv",
+        "lykkesfeldt-carr-2023-nnr-vitamin-c"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-vitamin-c-hp-2025",
+        "efsa-2004-vitamin-c-ul",
+        "lykkesfeldt-carr-2023-nnr-vitamin-c"
+      ]
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "rda": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-vitamin-c-hp-2025"
+      ]
+    },
+    "effects.osmotic-gi-upset.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "efsa-2004-vitamin-c-ul"
+      ]
+    },
+    "effects.osmotic-gi-upset.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "efsa-2004-vitamin-c-ul"
+      ]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "levine-1996-vitamin-c-pk"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "levine-1996-vitamin-c-pk"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "GI upset (osmotic diarrhoea, nausea, abdominal cramps, flatulence, distension)",
+      "doseFrom": "acute effects at 3–4 g/day (EFSA); not seen up to ~1 g/day supplemental (EFSA); ODS UL of 2 g/day is based on these effects",
+      "onset": null,
+      "duration": null,
+      "modifiers": "reduced by taking after meals (EFSA)",
+      "sourceKey": "efsa-2004-vitamin-c-ul"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "plasma.halfLifeH",
+      "catalog": 3,
+      "source": "About 2 h for the excess at supraphysiological doses (Lykkesfeldt & Carr 2023). EFSA notes the half-life shortens as the dose rises, so a single fixed 3 h overstates elimination at supplement doses.",
+      "sourceKey": "lykkesfeldt-carr-2023-nnr-vitamin-c",
+      "path": "plasma.halfLifeH"
+    },
+    {
+      "param": "limits.upperPerDay",
+      "catalog": 2000,
+      "source": "EU: EFSA set no UL (insufficient data). GI effects appear at 3–4 g/day; ≤1 g/day supplemental shows none. The US UL of 2000 mg (ODS) matches the catalog. EU vs US difference.",
+      "sourceKey": "efsa-2004-vitamin-c-ul",
+      "path": "limits.upperPerDay"
+    }
+  ],
+  "notes": "tmax: the only opened source with a time to peak is Choi 2025 (~100 mg, peak at 2 h, sampled at 1/2/4 h). Catalog tmaxH 2.5 is close but not confirmed, and tmax at 500 mg+ doses is unsourced. Absorption and plasma saturate: bioavailability is complete at 200 mg and falls from ≥500 mg (Levine 1996); plasma plateaus at 70–80 µmol/L from ~400–500 mg/day; 1.25 g gives a peak of ~135 µmol/L (Padayatty 2004, ODS). This supports a strongly saturating dose curve, consistent with the catalog's refDose of 500 being near the plateau. The catalog maxSingle 1000 mg has no direct source; Levine reports declining bioavailability from 500 mg and calls doses <1000 mg/day safe. No source gives onset or duration for GI symptoms. RDA 90 mg is the men's value (women 75 mg). Dropped: Graumlich 1997 Pharm Res (abstract has no numeric tmax/t½); Evans 2020 gummy vs caplet (abstract has no Tmax value); Davis 2016 liposomal (full text has no oral peak time); Levine 1996 full text not machine-readable on PMC (abstract only used).",
+  "longQuotes": []
+}

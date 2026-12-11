@@ -1,0 +1,35 @@
+{
+  "id": "iodine",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-iodine",
+      "title": "Iodine – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Iodine is required for thyroid hormones. Excess can disturb thyroid function, particularly in susceptible people."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Thyroid dysfunction",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-iodine"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

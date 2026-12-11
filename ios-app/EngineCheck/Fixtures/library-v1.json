@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "ingredients": [
+    {
+      "id": "caffeine",
+      "name": {
+        "en": "Caffeine",
+        "ru": "Кофеин",
+        "lt": "Kofeinas"
+      },
+      "aliases": [
+        "caffeine anhydrous",
+        "caffeine citrate",
+        "natural caffeine",
+        "кофеин"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "refDose": 100,
+      "color": "#ffb547",
+      "primary": "plasma",
+      "plasma": {
+        "tmaxH": 0.75,
+        "halfLifeH": 5,
+        "lagH": 0,
+        "food": {
+          "tmaxMultiplier": 1.5,
+          "fMultiplier": 1
+        }
+      },
+      "store": null,
+      "effect": {
+        "kind": "hill",
+        "ec50": 0.75,
+        "hill": 2,
+        "tolerance": {
+          "tauH": 168,
+          "maxShift": 0.6,
+          "halfAtPerDay": 300
+        }
+      },
+      "effects": [
+        {
+          "id": "alertness",
+          "role": "benefit",
+          "primary": true,
+          "driver": {
+            "kind": "plasma"
+          },
+          "curve": {
+            "kind": "hill",
+            "ec50": 0.75,
+            "hill": 2
+          },
+          "tolerance": {
+            "tauH": 168,
+            "maxShift": 0.6,
+            "halfAtPerDay": 300
+          },
+          "label": {
+            "en": "Alertness",
+            "ru": "Бодрость",
+            "lt": "Budrumas"
+          }
+        },
+        {
+          "id": "jitters",
+          "role": "side",
+          "severity": "unpleasant",
+          "driver": {
+            "kind": "plasma"
+          },
+          "curve": {
+            "kind": "hill",
+            "ec50": 3,
+            "hill": 3
+          },
+          "tolerance": {
+            "tauH": 168,
+            "maxShift": 0.6,
+            "halfAtPerDay": 300
+          },
+          "label": {
+            "en": "Jitters and restlessness",
+            "ru": "Дрожь и беспокойство",
+            "lt": "Drebulys ir nerimas"
+          }
+        },
+        {
+          "id": "sleep-disruption",
+          "role": "side",
+          "severity": "unpleasant",
+          "driver": {
+            "kind": "plasma"
+          },
+          "curve": {
+            "kind": "hill",
+            "ec50": 0.6,
+            "hill": 2
+          },
+          "label": {
+            "en": "Caffeine remaining at bedtime",
+            "ru": "Остаточное действие кофеина ко сну",
+            "lt": "Kofeino poveikis prieš miegą"
+          }
+        }
+      ],
+      "modifiers": [],
+      "roles": {
+        "preWorkout": 1,
+        "sleepAid": false
+      },
+      "sleepThreshold": 0.6,
+      "limits": {
+        "upperPerDay": 400,
+        "minIntervalH": null,
+        "maxSingle": 200,
+        "source": "EFSA: 400 mg/day, 200 mg single dose for healthy adults",
+        "sourceRu": "EFSA: 400 мг в день, 200 мг за один приём для здоровых взрослых",
+        "sourceLt": "EFSA: 400 mg/d., 200 mg vienkartinė dozė sveikiems suaugusiesiems"
+      },
+      "rda": null,
+      "unitConversions": {},
+      "confidence": "high",
+      "note": "Plasma t½ 3–7 h (longer with oral contraceptives, pregnancy, liver issues); tmax 30–60 min. Personal EC50 and t½ vary a lot — calibrate. Coffee, guarana or green-tea extracts list the extract mass, not caffeine: enter the caffeine amount.",
+      "noteRu": "Период полувыведения 3–7 ч (дольше при оральных контрацептивах, беременности, болезнях печени); пик через 30–60 мин. Личная чувствительность сильно различается — откалибруйте. Экстракты кофе, гуараны и зелёного чая указывают массу экстракта, а не кофеина: вводите количество кофеина.",
+      "noteLt": "Kofeino pusinės eliminacijos laikas plazmoje (t½) – 3–7 val. (ilgesnis vartojant geriamuosius kontraceptikus, nėštumo metu ir esant kepenų sutrikimams); tmax 30–60 min. Individualios EC50 ir t½ vertės labai skiriasi – kalibruokite. Kavos, guaranos ar žaliosios arbatos ekstraktų etiketėse nurodoma ekstrakto masė, o ne kofeino kiekis: įveskite kofeino kiekį.",
+      "labelLimit": null,
+      "upperLevel": {
+        "upperPerDay": 400,
+        "maxSingle": 200,
+        "sourceKey": "efsa-2015-caffeine",
+        "type": "guidance"
+      },
+      "studiedRange": null
+    }
+  ],
+  "pendingIngredients": [],
+  "products": []
+}

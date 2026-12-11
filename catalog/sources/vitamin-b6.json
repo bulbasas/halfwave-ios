@@ -1,0 +1,135 @@
+{
+  "id": "vitamin-b6",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-vitamin-b6",
+      "title": "Vitamin B6 – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Vitamin B6 supports amino acid metabolism. Chronic excess can cause sensory neuropathy. EFSA's adult upper level is 12 mg/day."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "12 mg"
+        }
+      ]
+    },
+    {
+      "key": "small-dose-b6",
+      "title": "The metabolism of small doses of vitamin B-6 in men",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7354399/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "With small pyridoxine doses total plasma B6 peaked at 0.5–1 h and approached fasting levels at 3–5 h."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "derived",
+      "sources": [
+        "small-dose-b6"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "small-dose-b6"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "ods-vitamin-b6"
+      ]
+    },
+    "effects.availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6",
+        "ods-vitamin-b6"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6",
+        "ods-vitamin-b6"
+      ]
+    },
+    "effects.availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6",
+        "ods-vitamin-b6"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6",
+        "ods-vitamin-b6"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "small-dose-b6"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Sensory nerve damage",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-vitamin-b6"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

@@ -1,0 +1,417 @@
+{
+  "id": "creatine",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "issn-2017-creatine",
+      "title": "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine",
+      "publisher": "J Int Soc Sports Nutr (Kreider RB et al.)",
+      "year": 2017,
+      "type": "position-stand",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/",
+      "doi": "10.1186/s12970-017-0173-z",
+      "supports": [
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "~0.3 g/kg/day (5 g x4) for 5–7 days saturates stores",
+          "quote": "ingest 5 g of creatine monohydrate (or approximately 0.3 g/kg body weight) four times daily for 5–7 days"
+        },
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "3–5 g/day raises stores over 3–4 weeks",
+          "quote": "ingesting smaller amounts of creatine monohydrate (e.g., 3–5 g/day) will increase muscle creatine stores over a 3–4 week period"
+        },
+        {
+          "path": "store.maintenancePerDay",
+          "topic": "store",
+          "param": "store.maintenancePerDay",
+          "value": "3–5 g/day (larger athletes up to 5–10 g/day)",
+          "quote": "creatine stores can generally be maintained by ingesting 3–5 g/day"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "back to baseline 4–6 weeks after stopping",
+          "quote": "it generally takes 4–6 weeks for creatine stores to return to baseline"
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~1 h",
+          "quote": "Plasma levels of creatine typically peak at about 60 min after oral ingestion of creatine monohydrate"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect.range",
+          "value": "muscle creatine + PCr +20–40% at saturation",
+          "quote": "dietary supplementation of creatine serves to increase muscle creatine and PCr by 20–40%"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "up to 30 g/day for 5 years judged safe",
+          "quote": "short and long-term supplementation (up to 30 g/day for 5 years) is safe and well-tolerated in healthy individuals"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.weightGain",
+          "value": "weight gain is the only consistent side effect",
+          "quote": "The only consistently reported side effect from creatine supplementation that has been described in the literature has been weight gain"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.fluidRetention",
+          "value": "0.5–1.0 L short-term fluid retention during loading",
+          "quote": "creatine loading promoted a short-term fluid retention (e.g., about 0.5 – 1.0 L) that was generally proportional to the acute weight gain observed"
+        }
+      ]
+    },
+    {
+      "key": "hultman-1996-loading",
+      "title": "Muscle creatine loading in men",
+      "publisher": "J Appl Physiol (Hultman E, Söderlund K, Timmons JA, Cederblad G, Greenhaff PL)",
+      "year": 1996,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/8828669",
+      "doi": "10.1152/jappl.1996.81.1.232",
+      "design": "human supplementation study, n=31, muscle biopsies",
+      "supports": [
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "+~20% total creatine after 6 days at 20 g/day",
+          "quote": "Muscle total creatine concentration increased by approximately 20% after 6 days of creatine supplementation at a rate of 20 g/day"
+        },
+        {
+          "path": "store.gainPerRef",
+          "topic": "store",
+          "param": "store.gainPerRef",
+          "value": "same ~20% rise over 28 days at 3 g/day",
+          "quote": "20% increase in muscle total creatine concentration was observed over a period of 28 days when supplementation was undertaken at a rate of 3 g/day"
+        },
+        {
+          "path": "store.maintenancePerDay",
+          "topic": "store",
+          "param": "store.maintenancePerDay",
+          "value": "2 g/day maintained the loaded level for 30 days",
+          "quote": "This elevated tissue concentration can then be maintained by ingestion of 2 g/day thereafter."
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "no different from baseline 30 days after stopping",
+          "quote": "30 days after the cessation of supplementation the concentration was no different from the presupplementation value"
+        }
+      ]
+    },
+    {
+      "key": "harris-1992-creatine",
+      "title": "Elevation of creatine in resting and exercised muscle of normal subjects by creatine supplementation",
+      "publisher": "Clin Sci (Harris RC, Söderlund K, Hultman E)",
+      "year": 1992,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/1327657",
+      "doi": "10.1042/cs0830367",
+      "design": "human supplementation study (abstract opened; truncated at 250 words)",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "5 g dose: plasma peak after ~1 h",
+          "quote": "5g resulted in a mean peak after 1h of 795 (SD 104) mumol/l in three subjects weighing 76-87 kg"
+        },
+        {
+          "path": "store.saturating",
+          "topic": "store",
+          "param": "store.saturating",
+          "value": "uptake highest in the first 2 days, larger in low-baseline subjects",
+          "quote": "Uptake into muscle was greatest during the first 2 days of supplementation"
+        },
+        {
+          "path": "store.saturating",
+          "topic": "store",
+          "param": "store.saturating",
+          "value": "rise greatest when initial content is low",
+          "quote": "This was greatest in subjects with a low initial total creatine content"
+        }
+      ]
+    },
+    {
+      "key": "jager-2007-plasma",
+      "title": "Comparison of new forms of creatine in raising plasma creatine levels",
+      "publisher": "J Int Soc Sports Nutr (Jäger R, Harris RC, Purpura M, Francaux M)",
+      "year": 2007,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2206055/",
+      "doi": "10.1186/1550-2783-4-17",
+      "design": "crossover PK, n=6, single 4.4 g creatine dose, 8 h sampling",
+      "supports": [
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "30 ± 11.6 min (elimination, 4.4 g)",
+          "quote": "The mean half-life of elimination was 30 ± 11.6 min."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "Tmax 1.5 h (SD 0.13) for creatine monohydrate 4.4 g (Table 3 row; 'c'/'a' are significance markers, then citrate and pyruvate columns)",
+          "quote": "T max 1.5 c 0.13 1.2 0.1 1.1 a 0.08"
+        },
+        {
+          "path": "plasma.food",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food",
+          "value": "absorption of monohydrate ~100%",
+          "quote": "absorption of CrM is already close to 100%"
+        }
+      ]
+    },
+    {
+      "key": "persky-2003-pk",
+      "title": "Single- and multiple-dose pharmacokinetics of oral creatine",
+      "publisher": "J Clin Pharmacol (Persky AM et al.)",
+      "year": 2003,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/12520625",
+      "doi": "10.1177/0091270002239703",
+      "design": "open-label PK, n=6, 71 mg/kg single dose and qid x6 days",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "1.9 ± 0.88 h after 71 mg/kg (~5 g)",
+          "quote": "tmax was 1.9 +/- 0.88 hours"
+        },
+        {
+          "path": "store.saturating",
+          "topic": "store",
+          "param": "store.saturating",
+          "value": "clearance falls on repeated dosing, consistent with muscle pool saturation",
+          "quote": "repeated dosing of Cr caused a reduction in clearance that could result from saturation of the skeletal muscle pool of Cr"
+        }
+      ]
+    },
+    {
+      "key": "ostojic-2008-gi",
+      "title": "Gastrointestinal distress after creatine supplementation in athletes: are side effects dose dependent?",
+      "publisher": "Res Sports Med (Ostojic SM, Ahmetovic Z)",
+      "year": 2008,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/18373286",
+      "doi": "10.1080/15438620701693280",
+      "design": "double-blind RCT, n=59, 2x5 g vs 1x10 g vs placebo for 28 days (side-effect survey)",
+      "supports": [
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "diarrhoea risk rises at 10 g per single serving",
+          "quote": "The risk of diarrhoea may be increased, however, following intake of 10 grams of creatine per single serving."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.diarrhea",
+          "value": "28.6% (2x5 g) vs 55.6% (1x10 g) vs 35.0% placebo",
+          "quote": "diarrhoea between the C5 and C10 groups (28.6% vs. 55.6%, respectively, p < 0.05)"
+        }
+      ]
+    },
+    {
+      "key": "efsa-2016-creatine",
+      "title": "Creatine in combination with resistance training and improvement in muscle strength: evaluation of a health claim pursuant to Article 13(5) of Regulation (EC) No 1924/2006",
+      "publisher": "EFSA NDA Panel",
+      "year": 2016,
+      "type": "regulator",
+      "url": "https://europepmc.org/article/MED/42016888",
+      "doi": "10.2903/j.efsa.2016.4400",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "effect at >= 3 g/day daily with resistance training (adults > 55)",
+          "quote": "consumed at doses of at least 3 g/day in combination with regular resistance training"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "efsa-2016-creatine"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "issn-2017-creatine",
+        "harris-1992-creatine",
+        "jager-2007-plasma",
+        "persky-2003-pk"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "jager-2007-plasma"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "issn-2017-creatine",
+        "hultman-1996-loading"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "fitted",
+      "sources": []
+    },
+    "store.gainPerRef": {
+      "class": "fitted",
+      "sources": [
+        "issn-2017-creatine",
+        "hultman-1996-loading"
+      ]
+    },
+    "store.maintenancePerDay": {
+      "class": "fitted",
+      "sources": [
+        "issn-2017-creatine",
+        "hultman-1996-loading"
+      ]
+    },
+    "effect.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2017-creatine"
+      ]
+    },
+    "effect.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2017-creatine"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.water-weight.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2017-creatine",
+        "hultman-1996-loading"
+      ]
+    },
+    "effects.water-weight.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "issn-2017-creatine",
+        "hultman-1996-loading"
+      ]
+    },
+    "effects.gi-upset.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ostojic-2008-gi"
+      ]
+    },
+    "effects.gi-upset.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ostojic-2008-gi"
+      ]
+    },
+    "effects.saturation.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "hultman-1996-loading"
+      ]
+    },
+    "effects.saturation.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "hultman-1996-loading"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "weight gain / fluid retention",
+      "doseFrom": "loading ~0.3 g/kg/day (about 20 g/day)",
+      "onset": "during loading (source only says 'short-term'; no day-by-day course)",
+      "duration": "not quantified; described as short-term, ~0.5–1.0 L fluid",
+      "sourceKey": "issn-2017-creatine"
+    },
+    {
+      "name": "diarrhoea",
+      "doseFrom": "10 g in one serving (2 x 5 g did not differ from placebo for GI distress overall)",
+      "onset": "not reported",
+      "duration": "not reported (28-day survey only)",
+      "sourceKey": "ostojic-2008-gi"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "plasma.halfLifeH",
+      "catalog": 3,
+      "source": "30 ± 11.6 min elimination half-life after 4.4 g (Table 3 also gives kel 0.73 h^-1 for monohydrate). Note: with tmaxH 1.5 the engine rule tmax <= 0.95·t½/ln2 needs t½ >= ~1.1 h, so the two published values do not fit together in the current model.",
+      "sourceKey": "jager-2007-plasma",
+      "path": "plasma.halfLifeH"
+    },
+    {
+      "param": "limits.maxSingle",
+      "catalog": 10,
+      "source": "10 g per single serving roughly doubled diarrhoea vs 2 x 5 g (55.6% vs 28.6%); ISSN loading is given as 5 g servings. The catalog maximum sits exactly at the dose where the side effect appears.",
+      "sourceKey": "ostojic-2008-gi",
+      "path": "limits.maxSingle"
+    }
+  ],
+  "notes": "Loading, maintenance and washout are well supported: 20 g/day saturates in 5–7 days, 3 g/day reaches the same ~20% rise in ~28 days, 2–5 g/day maintains, back to baseline 30 days (Hultman) to 4–6 weeks (ISSN) after stopping. Sources give a time to baseline, not a half-life; washoutHalfLifeDays 14 leaves ~23% of the loaded excess at day 30, which is within biopsy noise of Hultman's 'no different from baseline' (not counted as a contradiction). Plasma tmax 1–1.9 h depending on dose (Harris 1 h at 5 g, Jäger 1.5 h at 4.4 g, Persky 1.9 h at 71 mg/kg), so catalog tmaxH 1.5 is fine. The workout uptake modifier (x1.15) has no opened source: the Harris 1992 abstract is truncated before its exercise result. EFSA 2011 opinion 2303 (3 g/day, short high-intensity exercise) could not be opened (efsa.europa.eu and Wiley return 403, not in Europe PMC) and was dropped. Europe PMC abstract pages were the opened pages for PubMed-indexed papers (pubmed.ncbi.nlm.nih.gov needs cookies). The ostojic/hultman/harris/persky entries use type 'pk-study' as the closest enum value; 'design' says what the study actually was.",
+  "longQuotes": []
+}

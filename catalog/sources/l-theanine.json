@@ -1,0 +1,303 @@
+{
+  "id": "l-theanine",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "vanderpijl-2010-theanine-pk",
+      "title": "Human disposition of L-theanine in tea or aqueous solution",
+      "publisher": "Journal of Functional Foods 2(4):239–244 (van der Pijl, Chen, Mulder)",
+      "year": 2010,
+      "type": "pk-study",
+      "url": "https://agris.fao.org/search/en/records/67597722c7a957febdf7c158",
+      "doi": "10.1016/j.jff.2010.08.001",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~50 min (0.83 h)",
+          "quote": "After approximately 50 min, maximum plasma concentrations of between 1.0 and 4.4 mg/L were achieved."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "elimination t½ ~65 min (1.08 h); absorption t½ ~15 min",
+          "quote": "half-lives of absorption and elimination were approximately 15 and 65 min respectively"
+        },
+        {
+          "path": "plasma.lagH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.lagH",
+          "value": "~10 min (0.17 h)",
+          "quote": "the lag time was approximately 10 min"
+        },
+        {
+          "path": null,
+          "topic": "pharmacokinetics",
+          "param": "plasma.doseLinearity",
+          "value": "PK dose range: PK measured at 25–100 mg",
+          "quote": "Volunteers received 25–100 mg of L-theanine as tea"
+        }
+      ]
+    },
+    {
+      "key": "scheid-2012-theanine-kinetics",
+      "title": "Kinetics of L-theanine uptake and metabolism in healthy participants are comparable after ingestion of L-theanine via capsules and green tea",
+      "publisher": "The Journal of Nutrition (Scheid et al.)",
+      "year": 2012,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23096008/",
+      "doi": "10.3945/jn.112.166371",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "0.8 h after 100 mg (capsules)",
+          "quote": "The maximum plasma concentration of L-theanine occurred 0.8 h after intake of 100 mg L-theanine via capsules"
+        },
+        {
+          "path": null,
+          "topic": "pharmacokinetics",
+          "param": "plasma.doseLinearity",
+          "value": "AUC rises dose-dependently over 50–200 mg",
+          "quote": "The AUC of L-theanine in plasma increased dose dependently after intake of 50, 100, and 200 mg L-theanine via capsules."
+        }
+      ]
+    },
+    {
+      "key": "gerolymos-2026-theanine-meta",
+      "title": "Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials",
+      "publisher": "Molecular Psychiatry 31(11):6592–6602 (Gerolymos et al.)",
+      "year": 2026,
+      "type": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42410082/",
+      "doi": "10.1038/s41380-026-03727-9",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "single 200 mg dose, 30–60 min before testing",
+          "quote": "A single 200 mg dose taken 30-60 min before cognitive testing significantly improved choice reaction time"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "acute stress reduction modest (SMD 0.31), high risk of bias",
+          "quote": "The reduction in acute stress was modest (SMD = 0.31) and largely influenced by studies with a high risk of bias."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "anxiety effects inconsistent; one positive study at 400 mg/day × 8 weeks",
+          "quote": "Anxiety effects were inconsistent and non-significant except for one study on psychotic anxiety"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "safety: no serious adverse events across 31 RCTs",
+          "quote": "No serious adverse events were reported."
+        }
+      ]
+    },
+    {
+      "key": "owen-2008-theanine-caffeine",
+      "title": "The combined effects of L-theanine and caffeine on cognitive performance and mood",
+      "publisher": "Nutritional Neuroscience (Owen et al.)",
+      "year": 2008,
+      "type": "rct",
+      "url": "https://doi.org/10.1179/147683008x301513",
+      "doi": "10.1179/147683008x301513",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "100 mg theanine + 50 mg caffeine (2:1 pairing)",
+          "quote": "compare 50 mg caffeine, with and without 100 mg L-theanine"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "time course: effects measured at 60 and 90 min post-dose",
+          "quote": "Performance was measured at baseline and again 60 min and 90 min after each treatment"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "combination improved attention-switching speed and accuracy",
+          "quote": "The L-theanine and caffeine combination improved both speed and accuracy"
+        }
+      ]
+    },
+    {
+      "key": "haskell-2008-theanine-caffeine",
+      "title": "The effects of L-theanine, caffeine and their combination on cognition and mood",
+      "publisher": "Biological Psychology (Haskell et al.)",
+      "year": 2008,
+      "type": "rct",
+      "url": "https://doi.org/10.1016/j.biopsycho.2007.09.008",
+      "doi": "10.1016/j.biopsycho.2007.09.008",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "250 mg theanine with 150 mg caffeine",
+          "quote": "L-theanine (250 mg), and caffeine (150 mg), in isolation and in combination"
+        }
+      ]
+    },
+    {
+      "key": "sarris-2019-theanine-gad",
+      "title": "L-theanine in the adjunctive treatment of generalized anxiety disorder: A double-blind, randomised, placebo-controlled trial",
+      "publisher": "Journal of Psychiatric Research (Sarris et al.)",
+      "year": 2019,
+      "type": "rct",
+      "url": "https://doi.org/10.1016/j.jpsychires.2018.12.014",
+      "doi": "10.1016/j.jpsychires.2018.12.014",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "highest studied daily dose 900 mg/day (range 450–900 mg)",
+          "quote": "Participants received adjunctive L-theanine (450-900 mg) or matching placebo"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "studied for 8 weeks",
+          "quote": "consisting of an 8-week double-blind placebo-controlled period"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "gerolymos-2026-theanine-meta"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "vanderpijl-2010-theanine-pk",
+        "scheid-2012-theanine-kinetics"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "vanderpijl-2010-theanine-pk"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "measured",
+      "sources": [
+        "vanderpijl-2010-theanine-pk"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "gerolymos-2026-theanine-meta",
+        "owen-2008-theanine-caffeine",
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "gerolymos-2026-theanine-meta",
+        "owen-2008-theanine-caffeine",
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.headache.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "effects.headache.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "vanderpijl-2010-theanine-pk",
+        "haskell-2008-theanine-caffeine"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "vanderpijl-2010-theanine-pk",
+        "haskell-2008-theanine-caffeine"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Headache",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "haskell-2008-theanine-caffeine"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "plasma.lagH",
+      "catalog": 0,
+      "source": "lag time ~10 min (0.17 h) in a 1-compartment fit",
+      "sourceKey": "vanderpijl-2010-theanine-pk",
+      "path": "plasma.lagH"
+    },
+    {
+      "param": "plasma.halfLifeH",
+      "catalog": 1.2,
+      "source": "elimination t½ ~65 min (1.08 h) — minor, inside the catalog note's 1–1.5 h range",
+      "sourceKey": "vanderpijl-2010-theanine-pk",
+      "path": "plasma.halfLifeH"
+    }
+  ],
+  "notes": "PK is well supported: tmaxH 0.8 matches Scheid 2012 (0.8 h) and van der Pijl 2010 (~50 min). refDose 200 mg matches the meta-analysis' acute dose. limits.upperPerDay 900 is NOT a regulatory UL: it equals the highest dose tested in an 8-week RCT (Sarris 2019); no regulator sets a UL for L-theanine. limits.maxSingle 400: no fetched source supports it (how Sarris split 900 mg/day is not in the abstract). No side effects with a time course were found: the 2026 meta-analysis reports no serious adverse events and compares only dropouts, so sideEffects is left empty. Efficacy evidence is weak (acute stress SMD 0.31, high risk of bias; anxiety mostly null). Secondary claims seen in search (FDA GRAS 'no questions' at 250 mg/serving; Natural Medicines '900 mg for 8 weeks'; Cleveland Clinic 500 mg/day) were not opened on primary pages and are not cited. Dropped: none fetched-and-failed; Hidese 2019 (sleep, 200 mg/day × 4 weeks) not fetched — candidate if a sleep/chronic source is wanted. Type 'rct' is used for randomized trials (not in the brief's enum). 'plasma.doseLinearity' is a proposed param path (not in the brief's list) for dose-proportional AUC.",
+  "longQuotes": []
+}

@@ -1,0 +1,393 @@
+{
+  "id": "melatonin",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "harpsoe-2015-pk-review",
+      "title": "Clinical pharmacokinetics of melatonin: a systematic review",
+      "publisher": "Eur J Clin Pharmacol (Harpsøe NG, Andersen LP, Gögenur I, Rosenberg J)",
+      "year": 2015,
+      "type": "review",
+      "url": "https://europepmc.org/article/MED/26008214",
+      "doi": "10.1007/s00228-015-1873-4",
+      "design": "systematic review of 22 PK studies (0.3–100 mg)",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~50 min for oral immediate-release (range 15–210 min across studies)",
+          "quote": "Tmax was approximately 50 min following oral immediate-release formulations of melatonin"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "~45 min (range 28–126 min across studies)",
+          "quote": "T1/2 was 45 min in both administration routes."
+        },
+        {
+          "path": "plasma.food",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food",
+          "value": "oral bioavailability ~15% (9–33%)",
+          "quote": "Bioavailability of oral melatonin was approximately 15%."
+        },
+        {
+          "path": "plasma.food",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food",
+          "value": "feeding status, caffeine, smoking, age affect PK (no IR food factor given)",
+          "quote": "Pharmacokinetics was affected by age, caffeine, smoking, oral contraceptives, feeding status, and fluvoxamine."
+        }
+      ]
+    },
+    {
+      "key": "zhdanova-2001-dose",
+      "title": "Melatonin treatment for age-related insomnia",
+      "publisher": "J Clin Endocrinol Metab (Zhdanova IV, Wurtman RJ et al.)",
+      "year": 2001,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/11600532",
+      "doi": "10.1210/jcem.86.10.7901",
+      "design": "double-blind placebo-controlled crossover, 0.1/0.3/3.0 mg 30 min before bedtime for 1 week, subjects > 50 y, PSG",
+      "supports": [
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "0.3 mg (physiologic) restored sleep efficiency in insomniacs; 0.1 and 3.0 mg also improved sleep",
+          "quote": "The physiologic melatonin dose (0.3 mg) restored sleep efficiency"
+        },
+        {
+          "path": "note",
+          "topic": "note",
+          "param": "note",
+          "value": "taken 30 min before bedtime",
+          "quote": "orally 30 min before bedtime for a week"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.nextMorning",
+          "value": "3.0 mg: hypothermia and plasma melatonin elevated into daylight hours",
+          "quote": "it induced hypothermia and caused plasma melatonin to remain elevated into the daylight hours"
+        }
+      ]
+    },
+    {
+      "key": "circadin-smpc",
+      "title": "Circadin 2 mg prolonged-release tablets: Summary of Product Characteristics (EPAR product information)",
+      "publisher": "European Medicines Agency",
+      "year": 2007,
+      "type": "smpc",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/circadin-epar-product-information_en.pdf",
+      "doi": null,
+      "design": "prolonged-release 2 mg medicine; values are for the PR form unless stated. Year = first EU authorisation (29 June 2007, renewed 20 April 2012); the revision-date field in the PDF is a placeholder",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "2 mg once daily, 1–2 h before bedtime, after food (PR form)",
+          "quote": "The recommended dose is 2 mg once daily, 1-2 hours before bedtime and after food."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "5 mg/day given in trials for 12 months",
+          "quote": "Circadin has been administered at 5 mg daily doses in clinical trials over 12 months"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "up to 300 mg/day reported without clinically significant reactions",
+          "quote": "Administration of daily doses of up to 300 mg of melatonin without causing clinically significant adverse reactions have been reported in the literature."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.drowsiness",
+          "value": "clearance expected within 12 h after ingestion",
+          "quote": "Clearance of the active substance is expected within 12 hours after ingestion."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.drowsiness",
+          "value": "moderate influence on driving; may cause drowsiness",
+          "quote": "Circadin has moderate influence on the ability to drive and use machines."
+        },
+        {
+          "path": "plasma.food",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food",
+          "value": "PR form: food delays Tmax from 0.75 h to 3.0 h",
+          "quote": "The presence of food delayed the absorption of the melatonin resulting in a later (Tmax=3.0 h versus Tmax=0.75 h)"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "terminal t½ 3.5–4 h for the prolonged-release tablet",
+          "quote": "Terminal half life (t½) is 3.5-4 hours."
+        },
+        {
+          "path": "note",
+          "topic": "note",
+          "param": "note",
+          "value": "linear kinetics 2–8 mg",
+          "quote": "The kinetics of melatonin are linear over the range of 2-8 mg."
+        }
+      ]
+    },
+    {
+      "key": "besag-2019-ae-review",
+      "title": "Adverse Events Associated with Melatonin for the Treatment of Primary or Secondary Sleep Disorders: A Systematic Review",
+      "publisher": "CNS Drugs (Besag FMC, Vasey MJ, Lao KSJ, Wong ICK)",
+      "year": 2019,
+      "type": "review",
+      "url": "https://europepmc.org/article/MED/31722088",
+      "doi": "10.1007/s40263-019-00680-w",
+      "design": "systematic review of 37 RCTs, 0.15–12 mg/day",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.daytimeSleepiness",
+          "value": "most frequent AE: daytime sleepiness 1.66%, headache 0.74%",
+          "quote": "The most frequently reported AEs were daytime sleepiness (1.66%), headache (0.74%)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.daytimeSleepiness",
+          "value": "AEs resolve within a few days or on stopping",
+          "quote": "Most AEs either resolved spontaneously within a few days with no adjustment in melatonin, or immediately upon withdrawal of treatment."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "RCT dose range 0.15–12 mg/day",
+          "quote": "Daily melatonin doses ranged from 0.15 mg to 12 mg."
+        }
+      ]
+    },
+    {
+      "key": "nave-2002-residual",
+      "title": "Residual effects of daytime administration of melatonin on performance relevant to flight",
+      "publisher": "Behav Brain Res (Nave R, Iani C, Herer P, Gopher D, Lavie P)",
+      "year": 2002,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/11844575",
+      "doi": "10.1016/s0166-4328(01)00348-5",
+      "design": "placebo-controlled, 3 mg at 16:00 before a nap, n=15 pilots",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.sleepiness",
+          "value": "3 mg: subjectively sleepier 2–4 h after dosing (daytime dosing)",
+          "quote": "Subjects felt sleepier 2-4 h after melatonin administration."
+        }
+      ]
+    },
+    {
+      "key": "graw-2001-pvt",
+      "title": "Early morning melatonin administration impairs psychomotor vigilance",
+      "publisher": "Behav Brain Res (Graw P, Werth E, Kräuchi K, Gutzwiller F, Cajochen C, Wirz-Justice A)",
+      "year": 2001,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/11275293",
+      "doi": "10.1016/s0166-4328(01)00158-9",
+      "design": "double-blind placebo-controlled, dose at 07:00, n=9 (dose not stated in the abstract)",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.psychomotor",
+          "value": "PVT decrement lasted 6 h after a morning dose",
+          "quote": "A clear decrement in neurobehavioral functions as measured by the Psychomotor Vigilance Test lasted for 6 h after melatonin administration"
+        }
+      ]
+    },
+    {
+      "key": "atkinson-2001-hangover",
+      "title": "Are there hangover-effects on physical performance when melatonin is ingested by athletes before nocturnal sleep?",
+      "publisher": "Int J Sports Med (Atkinson G, Buckley P, Edwards B, Reilly T, Waterhouse J)",
+      "year": 2001,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/11354528",
+      "doi": "10.1055/s-2001-16387",
+      "design": "double-blind crossover, 5 mg before sleep, n=12, morning grip strength and 4 km time trial",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.nextMorning",
+          "value": "5 mg at bedtime: no meaningful next-morning physical performance effect",
+          "quote": "it is unlikely that 5 mg of melatonin would have any meaningful effects on physical performance in the morning"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "circadin-smpc"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "harpsoe-2015-pk-review"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "harpsoe-2015-pk-review",
+        "circadin-smpc"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhdanova-2001-dose"
+      ],
+      "rationale": "Editorial threshold below the modelled peak of the 1 mg immediate-release serving; not a clinical EC50."
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhdanova-2001-dose"
+      ]
+    },
+    "effects.grogginess.driver.equilibrationHalfLifeH": {
+      "class": "fitted",
+      "sources": [],
+      "basis": [
+        "zhdanova-2001-dose",
+        "circadin-smpc",
+        "besag-2019-ae-review",
+        "nave-2002-residual",
+        "graw-2001-pvt",
+        "atkinson-2001-hangover"
+      ]
+    },
+    "effects.grogginess.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhdanova-2001-dose",
+        "circadin-smpc",
+        "besag-2019-ae-review",
+        "nave-2002-residual",
+        "graw-2001-pvt",
+        "atkinson-2001-hangover"
+      ]
+    },
+    "effects.grogginess.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhdanova-2001-dose",
+        "circadin-smpc",
+        "besag-2019-ae-review",
+        "nave-2002-residual",
+        "graw-2001-pvt",
+        "atkinson-2001-hangover"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.sleep-onset.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "harpsoe-2015-pk-review",
+        "zhdanova-2001-dose"
+      ]
+    },
+    "effects.sleep-onset.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "harpsoe-2015-pk-review",
+        "zhdanova-2001-dose"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "next-morning carry-over (elevated melatonin, hypothermia)",
+      "doseFrom": "3 mg at bedtime (0.3 mg kept levels physiological); adults > 50 y",
+      "onset": "night of dosing",
+      "duration": "plasma melatonin still elevated 'into the daylight hours' (no hour count given)",
+      "sourceKey": "zhdanova-2001-dose"
+    },
+    {
+      "name": "sleepiness after a dose (subjective)",
+      "doseFrom": "3 mg (daytime dose at 16:00)",
+      "onset": "within the first hours",
+      "duration": "felt sleepier 2–4 h after dosing",
+      "sourceKey": "nave-2002-residual"
+    },
+    {
+      "name": "reduced psychomotor vigilance (reaction time, lapses)",
+      "doseFrom": "dose not stated in abstract; given at 07:00 (morning, not bedtime)",
+      "onset": "after dosing",
+      "duration": "6 h after dosing",
+      "sourceKey": "graw-2001-pvt"
+    },
+    {
+      "name": "next-morning physical performance",
+      "doseFrom": "5 mg before sleep",
+      "onset": "n/a",
+      "duration": "no meaningful effect found next morning (negative finding)",
+      "sourceKey": "atkinson-2001-hangover"
+    },
+    {
+      "name": "daytime sleepiness (all indications)",
+      "doseFrom": "0.15–12 mg/day in RCTs; incidence 1.66%",
+      "onset": "not reported",
+      "duration": "resolved within a few days on continued use, or immediately on stopping",
+      "sourceKey": "besag-2019-ae-review"
+    },
+    {
+      "name": "drowsiness (prolonged-release 2 mg)",
+      "doseFrom": "2 mg PR",
+      "onset": "not stated",
+      "duration": "clearance of the drug expected within 12 h after ingestion",
+      "sourceKey": "circadin-smpc"
+    }
+  ],
+  "contradictions": [],
+  "notes": "Immediate-release timing is based on the Harpsøe review. The 1 mg window uses an editorial response threshold informed by low-dose studies. Food timing for immediate release and next-morning carry-over remain uncertain. The studied dose range comes from Zhdanova, not a regulatory upper level.",
+  "longQuotes": []
+}

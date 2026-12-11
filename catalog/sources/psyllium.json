@@ -1,0 +1,42 @@
+{
+  "id": "psyllium",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ema-ispaghula",
+      "title": "Ispaghula husk – summary for the public",
+      "publisher": "European Medicines Agency",
+      "type": "regulator",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-summary/ispaghula-husk-summary-public_en.pdf",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Ispaghula increases stool bulk with water. Gas and bloating can occur, with obstruction a concern if taken with inadequate fluid."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Gas and bloating",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ema-ispaghula"
+    },
+    {
+      "name": "Blockage with inadequate liquid",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ema-ispaghula"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

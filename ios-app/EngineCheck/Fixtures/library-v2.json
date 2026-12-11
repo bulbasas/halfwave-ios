@@ -1,0 +1,264 @@
+{
+  "schema": 2,
+  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "catalogVersion": 2,
+  "ingredients": [
+    {
+      "id": "caffeine",
+      "name": {
+        "en": "Caffeine",
+        "ru": "Кофеин",
+        "lt": "Kofeinas"
+      },
+      "aliases": [
+        "caffeine anhydrous",
+        "caffeine citrate",
+        "natural caffeine",
+        "кофеин"
+      ],
+      "kind": "supplement",
+      "unit": "mg",
+      "refDose": 100,
+      "color": "#ffb547",
+      "primary": "plasma",
+      "plasma": {
+        "tmaxH": 0.75,
+        "halfLifeH": 5,
+        "lagH": 0,
+        "food": {
+          "tmaxMultiplier": 1.5,
+          "fMultiplier": 1
+        }
+      },
+      "store": null,
+      "effect": {
+        "kind": "hill",
+        "ec50": 0.75,
+        "hill": 2,
+        "tolerance": {
+          "tauH": 168,
+          "maxShift": 0.6,
+          "halfAtPerDay": 300
+        }
+      },
+      "effects": [
+        {
+          "id": "alertness",
+          "role": "benefit",
+          "primary": true,
+          "driver": {
+            "kind": "plasma"
+          },
+          "curve": {
+            "kind": "hill",
+            "ec50": 0.75,
+            "hill": 2
+          },
+          "tolerance": {
+            "tauH": 168,
+            "maxShift": 0.6,
+            "halfAtPerDay": 300
+          },
+          "label": {
+            "en": "Alertness",
+            "ru": "Бодрость",
+            "lt": "Budrumas"
+          }
+        },
+        {
+          "id": "jitters",
+          "role": "side",
+          "severity": "unpleasant",
+          "driver": {
+            "kind": "plasma"
+          },
+          "curve": {
+            "kind": "hill",
+            "ec50": 3,
+            "hill": 3
+          },
+          "tolerance": {
+            "tauH": 168,
+            "maxShift": 0.6,
+            "halfAtPerDay": 300
+          },
+          "label": {
+            "en": "Jitters and restlessness",
+            "ru": "Дрожь и беспокойство",
+            "lt": "Drebulys ir nerimas"
+          }
+        },
+        {
+          "id": "sleep-disruption",
+          "role": "side",
+          "severity": "unpleasant",
+          "driver": {
+            "kind": "plasma"
+          },
+          "curve": {
+            "kind": "hill",
+            "ec50": 0.6,
+            "hill": 2
+          },
+          "label": {
+            "en": "Caffeine remaining at bedtime",
+            "ru": "Остаточное действие кофеина ко сну",
+            "lt": "Kofeino poveikis prieš miegą"
+          }
+        }
+      ],
+      "modifiers": [],
+      "roles": {
+        "preWorkout": 1,
+        "sleepAid": false
+      },
+      "sleepThreshold": 0.6,
+      "limits": {
+        "upperPerDay": 400,
+        "minIntervalH": null,
+        "maxSingle": 200,
+        "source": "EFSA: 400 mg/day, 200 mg single dose for healthy adults",
+        "sourceRu": "EFSA: 400 мг в день, 200 мг за один приём для здоровых взрослых",
+        "sourceLt": "EFSA: 400 mg/d., 200 mg vienkartinė dozė sveikiems suaugusiesiems"
+      },
+      "rda": null,
+      "unitConversions": {},
+      "confidence": "high",
+      "note": "Plasma t½ 3–7 h (longer with oral contraceptives, pregnancy, liver issues); tmax 30–60 min. Personal EC50 and t½ vary a lot — calibrate. Coffee, guarana or green-tea extracts list the extract mass, not caffeine: enter the caffeine amount.",
+      "noteRu": "Период полувыведения 3–7 ч (дольше при оральных контрацептивах, беременности, болезнях печени); пик через 30–60 мин. Личная чувствительность сильно различается — откалибруйте. Экстракты кофе, гуараны и зелёного чая указывают массу экстракта, а не кофеина: вводите количество кофеина.",
+      "noteLt": "Kofeino pusinės eliminacijos laikas plazmoje (t½) – 3–7 val. (ilgesnis vartojant geriamuosius kontraceptikus, nėštumo metu ir esant kepenų sutrikimams); tmax 30–60 min. Individualios EC50 ir t½ vertės labai skiriasi – kalibruokite. Kavos, guaranos ar žaliosios arbatos ekstraktų etiketėse nurodoma ekstrakto masė, o ne kofeino kiekis: įveskite kofeino kiekį.",
+      "labelLimit": null,
+      "upperLevel": {
+        "upperPerDay": 400,
+        "maxSingle": 200,
+        "sourceKey": "efsa-2015-caffeine",
+        "type": "guidance"
+      },
+      "studiedRange": null
+    }
+  ],
+  "products": [
+    {
+      "id": "test-drink",
+      "name": "Fixture",
+      "serving": "1 cup",
+      "kind": "food",
+      "items": [
+        {
+          "ingredientId": "pending-drink",
+          "unit": "g",
+          "doseUnknown": true
+        }
+      ],
+      "origin": "catalog",
+      "status": "reviewed",
+      "updatedAt": "1970-01-01T00:00:00.000Z"
+    }
+  ],
+  "pendingIngredients": [
+    {
+      "id": "pending-drink",
+      "name": {
+        "en": "Test drink",
+        "ru": "Test drink"
+      },
+      "kind": "food",
+      "unit": "g",
+      "status": "review"
+    }
+  ],
+  "effectGuide": {
+    "schema": 1,
+    "journalOnly": [],
+    "effects": {
+      "caffeine/alertness": {
+        "mode": "curve",
+        "role": "benefit",
+        "signal": "felt",
+        "confidence": "modelled",
+        "timing": "acute",
+        "label": {
+          "en": "Alertness",
+          "ru": "Бодрость",
+          "lt": "Budrumas"
+        },
+        "summary": {
+          "en": "Alertness may increase within the first hour after caffeine and ease over the next several hours. Regular use can lessen the response.",
+          "ru": "В первый час после приёма кофеина вы можете почувствовать себя бодрее. В следующие несколько часов эффект обычно ослабевает. При регулярном употреблении он может быть слабее.",
+          "lt": "Per pirmąją valandą po kofeino vartojimo budrumas gali padidėti ir per tolesnes kelias valandas palaipsniui mažėti. Reguliariai vartojant poveikis gali susilpnėti."
+        },
+        "sourceKeys": [
+          "issn-2021-caffeine"
+        ]
+      },
+      "caffeine/jitters": {
+        "mode": "curve",
+        "role": "side",
+        "severity": "unpleasant",
+        "signal": "felt",
+        "confidence": "rough",
+        "timing": "acute",
+        "label": {
+          "en": "Jitters and restlessness",
+          "ru": "Дрожь и беспокойство",
+          "lt": "Drebulys ir nerimas"
+        },
+        "summary": {
+          "en": "Higher caffeine exposure may bring on shakiness or restlessness. Sensitivity varies.",
+          "ru": "При более высоком уровне кофеина могут появиться дрожь или беспокойство. Чувствительность индивидуальна.",
+          "lt": "Esant didesnei kofeino koncentracijai gali sustiprėti drebulys ar nerimas. Jautrumas kofeinui skiriasi."
+        },
+        "sourceKeys": [
+          "issn-2021-caffeine"
+        ]
+      },
+      "caffeine/sleep-disruption": {
+        "mode": "curve",
+        "role": "side",
+        "severity": "unpleasant",
+        "signal": "exposure",
+        "confidence": "rough",
+        "timing": "acute",
+        "label": {
+          "en": "Caffeine remaining at bedtime",
+          "ru": "Остаточное действие кофеина ко сну",
+          "lt": "Kofeino poveikis prieš miegą"
+        },
+        "summary": {
+          "en": "Read this curve at your bedtime. Caffeine still present then may delay sleep or shorten it, depending on the dose, timing and your sensitivity.",
+          "ru": "Смотрите на кривую в то время, когда ложитесь спать. Оставшийся кофеин может затруднять засыпание или сокращать сон в зависимости от дозы, времени приёма и чувствительности.",
+          "lt": "Žiūrėkite kreivės reikšmę tuo metu, kai einate miegoti. Likęs kofeinas gali apsunkinti užmigimą ar sutrumpinti miegą, priklausomai nuo dozės, vartojimo laiko ir jautrumo."
+        },
+        "sourceKeys": [
+          "drake-2013-caffeine-sleep",
+          "efsa-2015-caffeine"
+        ]
+      },
+      "caffeine/withdrawal-headache": {
+        "mode": "reference",
+        "role": "side",
+        "severity": "unpleasant",
+        "signal": "felt",
+        "confidence": "rough",
+        "timing": "unknown",
+        "label": {
+          "en": "Withdrawal headache",
+          "ru": "Головная боль при отмене",
+          "lt": "Galvos skausmas nutraukus vartojimą"
+        },
+        "summary": {
+          "en": "After regular caffeine use, a missed or reduced dose can bring on a headache the next day.",
+          "ru": "После регулярного употребления кофеина пропуск или уменьшение порции может вызвать головную боль на следующий день.",
+          "lt": "Reguliariai vartojant kofeiną, praleidus ar sumažinus dozę kitą dieną gali skaudėti galvą."
+        },
+        "sourceKeys": [
+          "juliano-griffiths-2004-withdrawal"
+        ]
+      }
+    },
+    "interactions": [],
+    "version": 2
+  },
+  "referenceIngredients": [],
+  "effectGuideVersion": 2
+}

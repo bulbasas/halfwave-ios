@@ -1,0 +1,321 @@
+{
+  "id": "l-tyrosine",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "vanderest-2017-tyrosine-dose",
+      "title": "Dose-Dependent Effects of Oral Tyrosine Administration on Plasma Tyrosine Levels and Cognition in Aging",
+      "publisher": "Nutrients (van de Rest et al.)",
+      "year": 2017,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5748730/",
+      "doi": "10.3390/nu9121279",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "1.5 h (100 and 150 mg/kg) to 2 h (200 mg/kg) in older adults",
+          "quote": "plasma levels peaked at 90 min after the 100 mg/kg and 150 mg/kg body weight dose, but at 120 min after the 200 mg/kg dose"
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~2 h in young adults (citing Glaeser 1979)",
+          "quote": "peak plasma concentrations of the compound were reached approximately two hours after ingestion."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "decline from 2.5 h, still above baseline at 4 h (no t½ given)",
+          "quote": "tyrosine levels decreased from 2.5 h after ingestion, not returning to baseline levels within four hours."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "studied doses 100–150 mg/kg body weight",
+          "quote": "after doses of 100 mg/kg body weight and 150 mg/kg body weight"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "inverted U: higher doses (150–200 mg/kg) worsened working memory in older adults",
+          "quote": "Load-dependent working memory performance decreased with higher doses of tyrosine"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "single-dose tolerability: single 100–200 mg/kg doses well tolerated",
+          "quote": "Tyrosine administrations were well tolerated; no adverse events were reported."
+        }
+      ]
+    },
+    {
+      "key": "colzato-2013-tyrosine-nback",
+      "title": "Working memory reloaded: tyrosine repletes updating in the N-back task",
+      "publisher": "Frontiers in Behavioral Neuroscience (Colzato et al.)",
+      "year": 2013,
+      "type": "rct",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3863934/",
+      "doi": "10.3389/fnbeh.2013.00200",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "2.0 g single oral dose",
+          "quote": "an oral dose (powder) of 2.0 g of l-Tyrosine (TYR)"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "time course: testing started 1 h after intake",
+          "quote": "One hour following the administration of TYR"
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "maximal at 2 h after 100 mg/kg (citing Glaeser 1979)",
+          "quote": "mean plasma TYR levels were maximal after 2 h"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "helped only the demanding 2-back condition",
+          "quote": "TYR promoted performance in the more demanding (2-back) but not in the easier (1-back) condition"
+        }
+      ]
+    },
+    {
+      "key": "jongkees-2015-tyrosine-review",
+      "title": "Effect of tyrosine supplementation on clinical and healthy populations under stress or cognitive demands — A review",
+      "publisher": "Journal of Psychiatric Research (Jongkees et al.)",
+      "year": 2015,
+      "type": "review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26424423/",
+      "doi": "10.1016/j.jpsychires.2015.08.014",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "benefit mainly under short-term stress / high cognitive demand",
+          "quote": "particularly in short-term stressful and/or cognitively demanding situations"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "only when dopamine/noradrenaline is temporarily depleted",
+          "quote": "but only when neurotransmitter function is intact and DA and/or NE is temporarily depleted"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "limited clinical use",
+          "quote": "The potential of using TYR supplementation to treat clinical disorders seems limited"
+        }
+      ]
+    },
+    {
+      "key": "vkm-2016-tyrosine",
+      "title": "Risk assessment of \"other substances\" – L-tyrosine (VKM Report 2016:61)",
+      "publisher": "Norwegian Scientific Committee for Food Safety (VKM)",
+      "year": 2016,
+      "type": "regulator",
+      "url": "https://vkm.no/download/18.645b840415d03a2fe8f25cb4/1502802270055/Risk%20assessment%20of%20%22other%20substances%22%20%E2%80%93%20L-tyrosine.pdf",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "1250–2000 mg/day in supplements 'may represent a risk' (adults)",
+          "quote": "the specified doses of 1250, 1500, 1750, and 2000 mg/day L-tyrosine in food supplements may represent a risk of adverse health effects."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "basis: rat 90-day NOAEL 600 / LOAEL 2000 mg/kg bw/day; no human studies",
+          "quote": "No human studies have been identified."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "AESAN (Spain, 2012): max 1900 mg/day for tyrosine + phenylalanine combined (as tabulated by VKM)",
+          "quote": "A maximum daily amount of 1900 mg for the sum of L-tyrosine and L-phenylalanine is acceptable from the safety point of view"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "IOM 2005 (as quoted by VKM): no UL can be set",
+          "quote": "a UL for L-tyrosine cannot be set for apparently healthy humans."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "tolerability: IOM 2005 (as quoted by VKM): 100–150 mg/kg loads without adverse effects",
+          "quote": "Loads of L-tyrosine of 100 to 150 mg/kg bw/day have not been found to have any adverse effects on physiological systems"
+        }
+      ]
+    },
+    {
+      "key": "tyrosine-flexibility",
+      "title": "Tyrosine negatively affects flexible-like behaviour under cognitively demanding conditions",
+      "publisher": "PubMed",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31521870/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Task switching was impaired under high cognitive load."
+        }
+      ]
+    },
+    {
+      "key": "tyrosine-tolerance",
+      "title": "Evaluation of the safety and tolerability of L-tyrosine supplementation in healthy adult men",
+      "publisher": "PubMed",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42356406/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Adverse events in this crossover study did not establish a typical, time-linked symptom."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "colzato-2013-tyrosine-nback"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "vanderest-2017-tyrosine-dose",
+        "colzato-2013-tyrosine-nback"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "vanderest-2017-tyrosine-dose"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "vanderest-2017-tyrosine-dose",
+        "colzato-2013-tyrosine-nback",
+        "jongkees-2015-tyrosine-review"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "vanderest-2017-tyrosine-dose",
+        "colzato-2013-tyrosine-nback",
+        "jongkees-2015-tyrosine-review"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "vanderest-2017-tyrosine-dose"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "vanderest-2017-tyrosine-dose"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Task switching under load",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "tyrosine-flexibility"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "limits.upperPerDay",
+      "catalog": 6000,
+      "source": "VKM 2016: 1250–2000 mg/day from supplements 'may represent a risk of adverse health effects' (MOE 13–34 from a rat NOAEL); AESAN 2012: 1900 mg/day max for tyrosine + phenylalanine combined. IOM 2005: no UL can be set; 100–150 mg/kg loads without observed adverse effects.",
+      "sourceKey": "vkm-2016-tyrosine",
+      "path": "limits.upperPerDay"
+    },
+    {
+      "param": "limits.maxSingle",
+      "catalog": 3000,
+      "source": "Above the whole daily range VKM flags (1250–2000 mg/day); no source states a single-dose maximum",
+      "sourceKey": "vkm-2016-tyrosine",
+      "path": "limits.maxSingle"
+    },
+    {
+      "param": "refDose",
+      "catalog": 2000,
+      "source": "Most effect studies dose 100–150 mg/kg (≈7–10.5 g for 70 kg); one positive trial used 2.0 g (Colzato 2013), so 2000 mg is defensible but sits at the low end",
+      "sourceKey": "vanderest-2017-tyrosine-dose",
+      "path": "refDose"
+    },
+    {
+      "param": "plasma.tmaxH",
+      "catalog": 1.5,
+      "source": "~2 h in young adults (Glaeser 1979 as cited by Colzato 2013 and van de Rest 2017); 1.5–2 h in older adults",
+      "sourceKey": "colzato-2013-tyrosine-nback",
+      "path": "plasma.tmaxH"
+    }
+  ],
+  "notes": "Key finding: catalog limits (6000/day, 3000 single) are far above what the only regulator risk assessment found (VKM 2016 flags 1250–2000 mg/day as a possible risk; it is based on a rat NOAEL, with no human studies). IOM 2005 says no UL can be set and 100–150 mg/kg loads showed no adverse effects; the sources conflict, so the wiki should show both. halfLifeH 2.5: no fetched source states a plasma t½; van de Rest only shows a decline from 2.5 h with levels still above baseline at 4 h (fits t½ ≥ 2 h). Effect evidence is conditional: Jongkees 2015 says benefit only under acute stress / high demand with temporary catecholamine depletion; van de Rest found worse working memory at higher doses in older adults (inverted U). No side effects with a time course found in fetched sources (van de Rest: no adverse events); MAOI/thyroid-medication interactions were not found on any page I opened, so they are not cited. Dropped: Glaeser 1979 (Life Sci 25:265, DOI 10.1016/0024-3205(79)90294-7): Europe PMC has metadata only, no abstract, so it is cited only via Colzato and van de Rest; VKM HTML landing pages (ntnuopen/hdl/nva.sikt.no: redirects, JS-only, empty); VKM 'other substances' overview page (no tyrosine numbers). The VKM PDF was fetched with WebFetch and text-extracted with pdftotext to read it. Type 'rct' is used for Colzato 2013 (not in the brief's enum).",
+  "longQuotes": []
+}

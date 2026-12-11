@@ -1,0 +1,35 @@
+{
+  "id": "rhodiola",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "nccih-rhodiola",
+      "title": "Rhodiola",
+      "publisher": "NIH NCCIH",
+      "type": "factsheet",
+      "url": "https://www.nccih.nih.gov/health/rhodiola",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Evidence for health applications is limited. Dizziness, headache and insomnia are possible."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Difficulty sleeping",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "nccih-rhodiola"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

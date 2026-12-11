@@ -1,0 +1,331 @@
+{
+  "id": "vitamin-d3",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "nih-ods-vitamin-d",
+      "title": "Vitamin D - Fact Sheet for Health Professionals (updated June 27, 2025)",
+      "publisher": "NIH Office of Dietary Supplements",
+      "year": 2025,
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "doi": null,
+      "design": "opened in a browser (direct fetch blocked by a bot check)",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "UL 25–100 mcg (1,000–4,000 IU) depending on age; 4,000 IU adults",
+          "quote": "The Tolerable Upper Intake Level for vitamin D ranges from 25 to 100 mcg (1,000–4,000 IU), depending on age."
+        },
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "adults 15–20 mcg (600–800 IU)",
+          "quote": "These values range from 15 to 20 mcg (600–800 IU) for adults"
+        },
+        {
+          "path": null,
+          "topic": "food",
+          "param": "store.food",
+          "value": "fat in the gut enhances absorption; some absorbed without fat",
+          "quote": "The concurrent presence of fat in the gut enhances vitamin D absorption, but some vitamin D is absorbed even without dietary fat."
+        },
+        {
+          "path": "note",
+          "topic": "note",
+          "param": "note",
+          "value": "D3 raises 25(OH)D more and longer than D2",
+          "quote": "vitamin D3 increases serum 25(OH)D levels to a greater extent than vitamin D2 and can maintain those higher levels for longer periods of time"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.toxicity",
+          "value": "hypercalcemia, hypercalciuria at excess intake",
+          "quote": "Vitamin D toxicity can cause hypercalcemia, hypercalciuria, and high serum 25(OH)D concentrations"
+        }
+      ]
+    },
+    {
+      "key": "efsa-2023-vitd-ul",
+      "title": "Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate",
+      "publisher": "EFSA NDA Panel",
+      "year": 2023,
+      "type": "regulator",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407748/",
+      "doi": "10.2903/j.efsa.2023.8145",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "UL 100 µg (4,000 IU)/day for adults",
+          "quote": "A UL of 100 μg vitamin D equivalents (VDE)/day is established for adults (including pregnant and lactating women)"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "LOAEL 250 µg/day (hypercalciuria), uncertainty factor 2.5",
+          "quote": "A lowest-observed-adverse-effect-level (LOAEL) of 250 μg/day is identified from two randomised controlled trials in humans"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "intermittent high bolus doses (monthly/annual) linked to falls and fractures",
+          "quote": "There is some evidence that high vitamin D supplementation with intermittent high bolus doses given annually or monthly increases the risk of falls and fractures"
+        },
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "EU adequate intake for adults is 15 µg/day (600 IU)",
+          "quote": "< 15 μg/day for sQ3a and sQ4a/b/c because such intakes are lower than the current adequate intake for vitamin D in adults"
+        }
+      ]
+    },
+    {
+      "key": "jones-2008-vitd-pk",
+      "title": "Pharmacokinetics of vitamin D toxicity",
+      "publisher": "Am J Clin Nutr (Jones G)",
+      "year": 2008,
+      "type": "review",
+      "url": "https://europepmc.org/article/MED/18689406",
+      "doi": "10.1093/ajcn/88.2.582s",
+      "supports": [
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "25(OH)D3 half-life ~15 days",
+          "quote": "25-hydroxyvitamin D(3) [25(OH)D(3)], shows a half-life of approximately 15 d"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "body vitamin D (adipose) turnover half-life ~2 months",
+          "quote": "its slow turnover in the body (half-life approximately 2 mo)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.toxicity",
+          "value": "toxicity needs 25(OH)D > 750 nmol/L; 250 nmol/L prudent upper limit",
+          "quote": "plasma 25(OH)D concentration must rise above 750 nmol/L to produce vitamin D toxicity"
+        }
+      ]
+    },
+    {
+      "key": "jones-2014-25ohd-halflife",
+      "title": "25(OH)D2 half-life is shorter than 25(OH)D3 half-life and is influenced by DBP concentration and genotype",
+      "publisher": "J Clin Endocrinol Metab (Jones KS et al.)",
+      "year": 2014,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4207933/",
+      "doi": "10.1210/jc.2014-1714",
+      "design": "stable-isotope tracer, n=36 men (UK and The Gambia), 33-day sampling",
+      "supports": [
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "25(OH)D3 half-life 15.1 (SD 3.1) days",
+          "quote": "25(OH)D2 half-life [mean (SD)] [13.9 (2.6) d] was shorter than 25(OH)D3 half-life [15.1 (3.1) d; P = .001]"
+        }
+      ]
+    },
+    {
+      "key": "heaney-2003-dose-response",
+      "title": "Human serum 25-hydroxycholecalciferol response to extended oral dosing with cholecalciferol",
+      "publisher": "Am J Clin Nutr (Heaney RP, Davies KM, Chen TC, Holick MF, Barger-Lux MJ)",
+      "year": 2003,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/12499343",
+      "doi": "10.1093/ajcn/77.1.204",
+      "design": "0, 25, 125, 250 µg/day for ~20 weeks in winter, n=67 men",
+      "supports": [
+        {
+          "path": "store.saturating",
+          "topic": "store",
+          "param": "store.saturating",
+          "value": "steady-state 25(OH)D rises linearly, ~0.70 nmol/L per µg/day",
+          "quote": "in direct proportion to the dose, with a slope of approximately 0.70 nmol/L for each additional 1 micro g cholecalciferol input"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "dosing ~20 weeks to reach equilibrium values",
+          "quote": "for approximately 20 wk during the winter to 67 men"
+        }
+      ]
+    },
+    {
+      "key": "ilahi-2008-bolus",
+      "title": "Pharmacokinetics of a single, large dose of cholecalciferol",
+      "publisher": "Am J Clin Nutr (Ilahi M, Armas LA, Heaney RP)",
+      "year": 2008,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/18326608",
+      "doi": "10.1093/ajcn/87.3.688",
+      "design": "single 100,000 IU dose, n=30, followed 4 months",
+      "supports": [
+        {
+          "path": "store.absorptionHalfLifeH",
+          "topic": "store",
+          "param": "store.absorptionHalfLifeH",
+          "value": "25(OH)D rises promptly after a single dose",
+          "quote": "Serum calcidiol rose promptly after cholecalciferol dosing"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "after one 100,000 IU dose, levels stay above baseline < ~2 months",
+          "quote": "The dosing interval should be < or =2 mo to ensure continuous serum calcidiol concentrations above baseline."
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "single 100,000 IU judged safe",
+          "quote": "Cholecalciferol (100,000 IU) is a safe, effective, and simple way to increase calcidiol concentrations."
+        }
+      ]
+    },
+    {
+      "key": "dawson-hughes-2015-fat",
+      "title": "Dietary fat increases vitamin D-3 absorption",
+      "publisher": "J Acad Nutr Diet (Dawson-Hughes B et al.)",
+      "year": 2015,
+      "type": "pk-study",
+      "url": "https://europepmc.org/article/MED/25441954",
+      "doi": "10.1016/j.jand.2014.09.014",
+      "design": "single 50,000 IU with fat-free vs 30%-fat meal, n=50 older adults",
+      "supports": [
+        {
+          "path": null,
+          "topic": "food",
+          "param": "store.food",
+          "value": "peak plasma D3 32% higher with a fat-containing meal",
+          "quote": "plasma vitamin D-3 level after the dose was 32% (95% CI 11% to 52%) greater in subjects consuming fat-containing compared with fat-free meals"
+        },
+        {
+          "path": "store.absorptionHalfLifeH",
+          "topic": "store",
+          "param": "store.absorptionHalfLifeH",
+          "value": "plasma vitamin D3 (parent) peak expected ~12 h after dose",
+          "quote": "before and 10, 12 (the expected peak), and 14 hours after the dose"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": []
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "jones-2008-vitd-pk",
+        "jones-2014-25ohd-halflife",
+        "heaney-2003-dose-response",
+        "ilahi-2008-bolus"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "ilahi-2008-bolus",
+        "dawson-hughes-2015-fat"
+      ]
+    },
+    "effect.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "jones-2014-25ohd-halflife",
+        "heaney-2003-dose-response"
+      ]
+    },
+    "effect.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "jones-2014-25ohd-halflife",
+        "heaney-2003-dose-response"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-vitamin-d",
+        "efsa-2023-vitd-ul"
+      ]
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "rda": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-vitamin-d",
+        "efsa-2023-vitd-ul"
+      ]
+    },
+    "effects.saturation.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "jones-2014-25ohd-halflife",
+        "heaney-2003-dose-response"
+      ]
+    },
+    "effects.saturation.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "jones-2014-25ohd-halflife",
+        "heaney-2003-dose-response"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "hypercalcaemia / hypercalciuria",
+      "doseFrom": "LOAEL 250 µg (10,000 IU)/day for 1–3 years (hypercalciuria); toxicity when 25(OH)D > 750 nmol/L",
+      "onset": "months to years of high intake (no acute time course)",
+      "duration": "follows 25(OH)D, which falls with t½ ~15 d (body stores ~2 mo)",
+      "sourceKey": "efsa-2023-vitd-ul",
+      "alsoSee": [
+        "jones-2008-vitd-pk"
+      ]
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "store.washoutHalfLifeDays",
+      "catalog": 18,
+      "source": "25(OH)D3 half-life ~15 d (Jones 2008) and 15.1 ± 3.1 d by stable-isotope tracer (Jones 2014). Small difference; the catalog value could be argued for because body vitamin D stores turn over more slowly (~2 months), which slows the fall after long-term use.",
+      "sourceKey": "jones-2014-25ohd-halflife",
+      "path": "store.washoutHalfLifeDays"
+    },
+    {
+      "param": "rda",
+      "catalog": 800,
+      "source": "ODS gives 600–800 IU for adults (800 is the top of the range); EFSA adequate intake for adults is 15 µg = 600 IU. Using 800 IU as the general adult value overstates the reference for most adults.",
+      "sourceKey": "nih-ods-vitamin-d",
+      "path": "rda"
+    }
+  ],
+  "notes": "UL 4000 IU (100 µg) is confirmed by EFSA 2023 and NIH ODS. Linear store (saturating=false) is supported by Heaney's dose-proportional steady state (0.70 nmol/L per µg/day). Loading: sources show ~20 weeks of daily dosing in Heaney but no explicit time-to-plateau sentence in the abstract; with t½ ~15 d steady state is reached in roughly 2 months (inference, not a quoted source value). absorptionHalfLifeH 6 h: no source gives the D3 to 25(OH)D conversion time; plasma D3 peaks ~12 h (Dawson-Hughes) and 25(OH)D 'rose promptly' after a bolus (Ilahi; the day of the 25(OH)D peak is in the full text, which was blocked). maxSingle 10,000 IU is not a published limit: a single 100,000 IU was safe (Ilahi), while EFSA flags intermittent monthly or annual high boluses for falls and fractures. Fat with the meal: +32% peak plasma D3 (Dawson-Hughes) supports the catalog note. NIH ODS was opened in a browser because direct fetches hit a bot check. Ilahi and Heaney full texts (AJCN) returned 403; abstracts were opened on Europe PMC.",
+  "longQuotes": []
+}

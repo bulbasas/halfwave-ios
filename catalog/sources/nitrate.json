@@ -1,0 +1,497 @@
+{
+  "id": "nitrate",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "webb-2008-nitrate-bp",
+      "title": "Acute blood pressure lowering, vasoprotective, and antiplatelet properties of dietary nitrate via bioconversion to nitrite",
+      "publisher": "Hypertension 51(3):784–790 (Webb et al.)",
+      "year": 2008,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2839282/",
+      "doi": "10.1161/hypertensionaha.107.103523",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "nitrate: plasma nitrate peaks at 1.5 h (rises within 30 min)",
+          "quote": "Following ingestion of beetroot juice plasma nitrate concentration increased rapidly (within 30 min), peaking at 1.5h."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "nitrite: plasma nitrite peaks at 2.5–3 h",
+          "quote": "the appearance of nitrite in the circulation was considerably slower, peaking at 2.5-3h."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "nitrate: ~8 h",
+          "quote": "nitrate (which has a long half life of ~8h)"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "nitrite washout: nitrite back near baseline by 24 h",
+          "quote": "Levels had returned to near baseline by 24h"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "time course: peak BP drop ~3 h after 500 mL beetroot juice (≈22.5 mmol, computed from 500 mL × 45 mmol/L; not stated on the page)",
+          "quote": "In healthy volunteers, approximately 3 hours after ingestion of a dietary nitrate load (beetroot juice 500 mL),"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "juice nitrate concentration 45 mmol/L",
+          "quote": "The mean concentration of nitrate in the beetroot juice was 45.0±2.6 mMol/L"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.mouthwashInterference",
+          "value": "spitting out saliva for 3 h prevented the nitrite rise and BP drop",
+          "quote": "prevented the rise in plasma nitrite, blocked the decrease in BP,"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.beeturia",
+          "value": "red urine and red stools common",
+          "quote": "Beeturia (red urine) and red stools were common, expected effects."
+        }
+      ]
+    },
+    {
+      "key": "wylie-2013-beetroot-dose-response",
+      "title": "Beetroot juice and exercise: pharmacodynamic and dose-response relationships",
+      "publisher": "Journal of Applied Physiology 115(3):325–336 (Wylie et al.)",
+      "year": 2013,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23640589/",
+      "doi": "10.1152/japplphysiol.00372.2013",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "tested 4.2 / 8.4 / 16.8 mmol (70 / 140 / 280 mL concentrated juice)",
+          "quote": "ingested 70, 140, or 280 ml concentrated BR (containing 4.2, 8.4, and 16.8 mmol NO3(-), respectively)"
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "nitrite: dose-dependent nitrite rise, peak ~2–3 h",
+          "quote": "plasma [NO2(-)] increased in a dose-dependent manner, with the peak changes occurring at approximately 2-3 h."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "plateau: no extra benefit at 16.8 vs 8.4 mmol",
+          "quote": "there is no additional improvement in exercise tolerance after ingesting BR containing 16.8 compared with 8.4 mmol NO3(-)."
+        }
+      ]
+    },
+    {
+      "key": "ioc-2018-supplements",
+      "title": "IOC consensus statement: dietary supplements and the high-performance athlete",
+      "publisher": "British Journal of Sports Medicine (Maughan et al.)",
+      "year": 2018,
+      "type": "position-stand",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867441/",
+      "doi": "10.1136/bjsports-2018-099027",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "5–9 mmol (310–560 mg) bolus; benefit within 2–3 h (also gives 1 mmol ≈ 62 mg)",
+          "quote": "Acute performance benefits are generally seen within 2–3 hours following an NO3 − bolus of 5–9 mmol (310–560 mg)."
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.loadingDays",
+          "value": "multi-day intake (> 3 days) also beneficial",
+          "quote": "Prolonged periods of NO3 − intake (>3 days) also appear beneficial to performance"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "smaller gains in highly trained athletes",
+          "quote": "Performance gains appear harder to obtain in highly trained athletes."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "plateau: upper limit to benefit",
+          "quote": "There appears to be an upper limit to the benefits of consumption"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.giUpset",
+          "value": "possible GI upset in susceptible athletes",
+          "quote": "There may exist the potential for GI upset in susceptible athletes"
+        }
+      ]
+    },
+    {
+      "key": "jones-2014-nitrate-review",
+      "title": "Dietary Nitrate Supplementation and Exercise Performance",
+      "publisher": "Sports Medicine 44(Suppl 1):35–45 (Jones)",
+      "year": 2014,
+      "type": "review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4008816/",
+      "doi": "10.1007/s40279-014-0149-y",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "nitrate peak 1–2 h, nitrite peak 2–3 h",
+          "quote": "plasma nitrate concentration ([nitrate]) peaks after 1–2 h and plasma [nitrite] peaks after 2–3 h"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "washout (nitrate and nitrite): both back to baseline after ~24 h",
+          "quote": "arriving back at baseline values after about 24 h"
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.loadingDays",
+          "value": "5–9 mmol/day for 1–15 days",
+          "quote": "approximately 5–9 mmol of nitrate/day for 1–15 days can elicit favorable effects"
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.loadingDays",
+          "value": "chronic vs acute: chronic intake may beat a single dose",
+          "quote": "longer-term supplementation may be more effective than acute supplementation for enhancing performance"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "trained athletes may respond less to a standard dose",
+          "quote": "the response to a standard dose of nitrate may be diminished"
+        }
+      ]
+    },
+    {
+      "key": "vanhatalo-2010-nitrate-chronic",
+      "title": "Acute and chronic effects of dietary nitrate supplementation on blood pressure and the physiological responses to moderate-intensity and incremental exercise",
+      "publisher": "American Journal of Physiology – Regulatory, Integrative and Comparative Physiology (Vanhatalo et al.)",
+      "year": 2010,
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20702806/",
+      "doi": "10.1152/ajpregu.00206.2010",
+      "supports": [
+        {
+          "path": "store.maintenancePerDay",
+          "topic": "store",
+          "param": "store.maintenancePerDay",
+          "value": "0.5 L/day beetroot juice = 5.2 mmol/day",
+          "quote": "receive BR (0.5 l/day; 5.2 mmol of NO(3)(-)/day)"
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.loadingDays",
+          "value": "time course: nitrite +39 % at 2.5 h, +25 % at 5 d, +46 % at 15 d",
+          "quote": "was significantly elevated (+39% at 2.5 h postingestion; +25% at 5 days; +46% at 15 days; P < 0.05)"
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.loadingDays",
+          "value": "time course: acute effects maintained ≥ 15 days with continued intake",
+          "quote": "these effects are maintained for at least 15 days if supplementation is continued."
+        },
+        {
+          "path": null,
+          "topic": "store",
+          "param": "store.loadingDays",
+          "value": "ramp-test peak power gains only reported at 15 days",
+          "quote": "were elevated after 15 days of BR (331 ± 68 W and 105 ± 28 W; P < 0.05) but not PL"
+        }
+      ]
+    },
+    {
+      "key": "kapil-2015-nitrate-hypertension",
+      "title": "Dietary nitrate provides sustained blood pressure lowering in hypertensive patients: a randomized, phase 2, double-blind, placebo-controlled study",
+      "publisher": "Hypertension (Kapil et al.)",
+      "year": 2015,
+      "type": "rct",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4288952/",
+      "doi": "10.1161/hypertensionaha.114.04675",
+      "supports": [
+        {
+          "path": "store.maintenancePerDay",
+          "topic": "store",
+          "param": "store.maintenancePerDay",
+          "value": "~6.4 mmol/day (250 mL juice)",
+          "quote": "The nitrate content of the active treatment juice was 25.7±5·3 mmol/L, giving ~6·4mmol nitrate in a 250mL daily dose."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect.tolerance",
+          "value": "no tachyphylaxis over 4 weeks",
+          "quote": "with no evidence of tachyphylaxis over the 4-week intervention period"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "plasma/urine/saliva nitrate and nitrite back to baseline after 2-week washout (exact speed not stated)",
+          "quote": "These levels returned to baseline following a two-week washout period"
+        },
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "BP 'started to return' to baseline during washout",
+          "quote": "Following washout both SBP and DBP started to return to baseline"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.beeturia",
+          "value": "beeturia and faecal discolouration; no serious AEs",
+          "quote": "Common, expected findings were beeturia and faecal discolouration."
+        }
+      ]
+    },
+    {
+      "key": "govoni-2008-mouthwash",
+      "title": "The increase in plasma nitrite after a dietary nitrate load is markedly attenuated by an antibacterial mouthwash",
+      "publisher": "Nitric Oxide: Biology and Chemistry (Govoni et al.)",
+      "year": 2008,
+      "type": "pk-study",
+      "url": "https://doi.org/10.1016/j.niox.2008.08.003",
+      "doi": "10.1016/j.niox.2008.08.003",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.mouthwashInterference",
+          "value": "antibacterial mouthwash before a 10 mg/kg nitrate load blunts the plasma nitrite rise",
+          "quote": "markedly attenuated the rise in plasma nitrite"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.mouthwashInterference",
+          "value": "plasma/saliva nitrate unaffected; only conversion to nitrite blocked",
+          "quote": "had no effect on nitrate accumulation in saliva or plasma"
+        }
+      ]
+    },
+    {
+      "key": "efsa-2017-nitrate",
+      "title": "Re-evaluation of sodium nitrate (E 251) and potassium nitrate (E 252) as food additives",
+      "publisher": "EFSA ANS Panel (EFSA Journal 15(6):e04787)",
+      "year": 2017,
+      "type": "regulator",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010087/",
+      "doi": "10.2903/j.efsa.2017.4787",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "ADI 3.7 mg/kg bw/day (≈ 259 mg ≈ 4.2 mmol for 70 kg)",
+          "quote": "The current acceptable daily intakes (ADIs) for nitrate of 3.7 mg/kg body weight (bw) per day"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "ADI kept",
+          "quote": "the Panel concluded that currently there was insufficient evidence to withdraw this ADI."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "ADI basis: methaemoglobin via salivary nitrite",
+          "quote": "based on the formation of methaemoglobin, following the conversion of nitrate, excreted in the saliva, to nitrite"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.mouthwashInterference",
+          "value": "mechanism: 20–25 % of a dose is secreted into saliva",
+          "quote": "most estimates available varied between 20% and 25% of the dose"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "webb-2008-nitrate-bp",
+        "wylie-2013-beetroot-dose-response",
+        "ioc-2018-supplements"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "webb-2008-nitrate-bp",
+        "wylie-2013-beetroot-dose-response",
+        "jones-2014-nitrate-review"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "webb-2008-nitrate-bp",
+        "jones-2014-nitrate-review"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "kapil-2015-nitrate-hypertension"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "fitted",
+      "sources": []
+    },
+    "store.gainPerRef": {
+      "class": "fitted",
+      "sources": []
+    },
+    "store.maintenancePerDay": {
+      "class": "fitted",
+      "sources": [
+        "vanhatalo-2010-nitrate-chronic",
+        "kapil-2015-nitrate-hypertension"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "webb-2008-nitrate-bp",
+        "wylie-2013-beetroot-dose-response",
+        "ioc-2018-supplements",
+        "jones-2014-nitrate-review",
+        "kapil-2015-nitrate-hypertension"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "webb-2008-nitrate-bp",
+        "wylie-2013-beetroot-dose-response",
+        "ioc-2018-supplements",
+        "jones-2014-nitrate-review",
+        "kapil-2015-nitrate-hypertension"
+      ]
+    },
+    "effects.adaptation.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "webb-2008-nitrate-bp",
+        "wylie-2013-beetroot-dose-response",
+        "ioc-2018-supplements",
+        "jones-2014-nitrate-review",
+        "kapil-2015-nitrate-hypertension"
+      ]
+    },
+    "effects.adaptation.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "webb-2008-nitrate-bp",
+        "wylie-2013-beetroot-dose-response",
+        "ioc-2018-supplements",
+        "jones-2014-nitrate-review",
+        "kapil-2015-nitrate-hypertension"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "wylie-2013-beetroot-dose-response"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "wylie-2013-beetroot-dose-response"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "beeturia / red stools",
+      "doseFrom": "beetroot-juice doses used in trials (≈ 6.4 mmol (Kapil, stated) to ≈ 22.5 mmol (Webb, computed)); a property of the beet pigment, not nitrate",
+      "onset": "not stated by the sources",
+      "duration": "not stated by the sources (harmless, 'expected')",
+      "sourceKey": "webb-2008-nitrate-bp"
+    },
+    {
+      "name": "GI upset",
+      "doseFrom": "not quantified; 'susceptible athletes'",
+      "onset": "not stated",
+      "duration": "not stated",
+      "sourceKey": "ioc-2018-supplements"
+    },
+    {
+      "name": "antibacterial mouthwash / spitting cancels the effect (interaction, not an adverse effect)",
+      "doseFrom": "any dose; mouthwash used before the nitrate load (Govoni); spitting out saliva for 3 h after the dose (Webb)",
+      "onset": "for that dose",
+      "duration": "not stated how long after mouthwash the oral bacteria recover",
+      "sourceKey": "govoni-2008-mouthwash"
+    }
+  ],
+  "contradictions": [],
+  "notes": "No catalog entry exists, so there are no contradictions. Suggested model, taken from the sources. ACUTE: plasma nitrate tmax ~1.5 h (1–2 h), t½ ~8 h (Webb). The active marker, plasma nitrite, peaks at 2.5–3 h (2–3 h) and is near baseline by ~24 h (Webb, Jones). The ergogenic window is 2–3 h after a 5–9 mmol (310–560 mg) bolus (IOC); 1 mmol nitrate = 62 mg. Plateau around 8.4 mmol: 16.8 mmol gave no extra benefit (Wylie). CHRONIC: > 3 days 'also beneficial' (IOC); 1–15 days at 5–9 mmol/day (Jones); effects held ≥ 15 days with continued intake, and ramp-test gains were reported only at day 15 (Vanhatalo); no tolerance over 4 weeks (Kapil). WASHOUT after stopping: plasma levels are near baseline about 24 h after a dose. After 4 weeks of intake, nitrate/nitrite were back to baseline at the end of a 2-week washout and BP 'started to return'. No fetched source gives a day-by-day decay, so store.washoutHalfLifeDays cannot be set from sources (it is short: days, not weeks). A skeletal-muscle nitrate store exists in humans (seen in search results, not opened), but no human washout data was found. LIMITS: the EFSA/JECFA ADI of 3.7 mg/kg/day (≈ 4.2 mmol for 70 kg) is BELOW the usual ergogenic dose of 5–9 mmol. The ADI targets lifelong daily intake and is based on methaemoglobin. Flag this in the wiki rather than setting upperPerDay to the ADI without comment. MOUTHWASH: antibacterial mouthwash (Govoni) and spitting out saliva (Webb) block the nitrate → nitrite step and remove the BP effect. Dropped: Wylie 2013 full text (not in PMC; abstract only, so its BP-nadir timing and 24 h data are not cited); the Kapil 2015 Europe PMC abstract (superseded by the PMC full text); NIH 2019 muscle-store papers (search snippets only, not opened). Type 'rct' is used for randomized trials (not in the brief's enum). Quote formatting: NO3(-) / NO(3)(-) are Europe PMC's plain-text renderings of the nitrate ion. Proposed param paths not in the brief's list: 'store.loadingDays' (days of daily intake before the chronic effect) and 'effect.tolerance'. plasma.tmaxH / plasma.halfLifeH values are prefixed 'nitrate:' or 'nitrite:'. The nitrite curve is the one that tracks the effect.",
+  "longQuotes": []
+}

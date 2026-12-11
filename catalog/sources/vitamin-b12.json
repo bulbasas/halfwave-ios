@@ -1,0 +1,50 @@
+{
+  "id": "vitamin-b12",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-vitamin-b12",
+      "title": "Vitamin B12 – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "B12 supports red blood cell production and neurological function. Oral absorption depends on dose and intrinsic factor."
+        }
+      ]
+    },
+    {
+      "key": "mhra-cobalt",
+      "title": "Vitamin B12 and sensitivity reactions in patients with known cobalt allergy",
+      "publisher": "MHRA",
+      "type": "regulator",
+      "url": "https://www.gov.uk/drug-safety-update/vitamin-b12-hydroxocobalamin-cyanocobalamin-advise-patients-with-known-cobalt-allergy-to-be-vigilant-for-sensitivity-reactions",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Cobalt sensitivity can cause immediate or delayed reactions to cyanocobalamin or hydroxocobalamin."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Cobalt allergy reaction",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "mhra-cobalt"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

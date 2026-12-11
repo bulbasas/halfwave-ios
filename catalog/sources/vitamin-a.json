@@ -1,0 +1,35 @@
+{
+  "id": "vitamin-a",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-vitamin-a",
+      "title": "Vitamin A and Carotenoids – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Preformed vitamin A supports vision. Excess intake can cause liver abnormalities and birth defects."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Excess preformed vitamin A",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-vitamin-a"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

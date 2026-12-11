@@ -1,0 +1,151 @@
+{
+  "id": "cetirizine",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "smpc-cetirizine",
+      "title": "Cetirizine dihydrochloride 10 mg film-coated tablets – Summary of Product Characteristics",
+      "publisher": "electronic Medicines Compendium",
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/100094/smpc",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Adult peak around one hour and terminal half-life around ten hours. Allergy symptoms can improve and somnolence can occur."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "1 h"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "10 h"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "10 mg"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "smpc-cetirizine"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "smpc-cetirizine"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effects.allergy-relief.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effects.allergy-relief.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effects.drowsiness.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effects.drowsiness.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "effects.drowsiness.driver.equilibrationHalfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "smpc-cetirizine"
+      ]
+    },
+    "limits.maxSingle": {"class": "measured", "sources": ["smpc-cetirizine"]},
+    "limits.minIntervalH": {"class": "measured", "sources": ["smpc-cetirizine"]}
+  },
+  "sideEffects": [
+    {
+      "name": "Drowsiness",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "smpc-cetirizine"
+    }
+  ],
+  "contradictions": [],
+  "notes": "Food delays absorption without changing its extent. The timing multiplier is editorial.",
+  "longQuotes": []
+}

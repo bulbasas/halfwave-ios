@@ -1,0 +1,410 @@
+{
+  "id": "magnesium",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "nih-ods-magnesium",
+      "title": "Magnesium - Fact Sheet for Health Professionals (updated January 6, 2026)",
+      "publisher": "NIH Office of Dietary Supplements",
+      "year": 2026,
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "doi": null,
+      "design": "opened in a browser (direct fetch blocked by a bot check)",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "UL 350 mg/day from supplements (adults)",
+          "quote": "The Tolerable Upper Intake Level for supplemental magnesium is 350 mg for adults"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.diarrhea",
+          "value": "high supplemental doses: diarrhea, nausea, cramping",
+          "quote": "high doses of magnesium from dietary supplements or medications can cause diarrhea, nausea, and abdominal cramping"
+        },
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "RDA/AI 310–420 mg for adults",
+          "quote": "These values range from 310 to 420 mg for adults"
+        },
+        {
+          "path": "note",
+          "topic": "note",
+          "param": "note",
+          "value": "< 1% in serum, tightly controlled",
+          "quote": "Less than 1% of total magnesium is in blood serum, and these levels are kept under tight control."
+        },
+        {
+          "path": "note",
+          "topic": "note",
+          "param": "note",
+          "value": "~25 g in the body, 50–60% in bone",
+          "quote": "An adult body contains approximately 25 grams magnesium, with 50% to 60% present in the bones"
+        },
+        {
+          "path": null,
+          "topic": "food",
+          "param": "store.food",
+          "value": "~30–40% of dietary Mg absorbed",
+          "quote": "approximately 30% to 40% of the magnesium obtained from food and beverages is absorbed by the body"
+        },
+        {
+          "path": null,
+          "topic": "food",
+          "param": "store.food",
+          "value": "aspartate, citrate, lactate, chloride better than oxide and sulfate",
+          "quote": "the aspartate, citrate, lactate, and chloride forms of magnesium tend to have higher bioavailability than magnesium oxide and magnesium sulfate"
+        }
+      ]
+    },
+    {
+      "key": "costello-2023-mg-ul",
+      "title": "Perspective: Call for Re-evaluation of the Tolerable Upper Intake Level for Magnesium Supplementation in Adults",
+      "publisher": "Adv Nutr (Costello R, Rosanoff A, Nielsen F, West C)",
+      "year": 2023,
+      "type": "review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509448/",
+      "doi": "10.1016/j.advnut.2023.06.008",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "IOM 1997 UL 350 mg/d from supplements alone",
+          "quote": "established a magnesium (Mg) tolerable upper intake level (UL) for adults of 350 mg/d from supplemental intake alone"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "basis: LOAEL 360 mg/d, uncertainty factor 1.0",
+          "quote": "based on a lowest observed adverse event level (LOAEL) of 360 mg (15 mmol)/d and an uncertainty factor of 1.0"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.diarrhea",
+          "value": "diarrhea is the limiting effect; mild and reversible",
+          "quote": "some individuals in the population may be at risk of a mild, reversible adverse effect (diarrhea)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.diarrhea",
+          "value": "many trials 128–1200 mg/d found no excess diarrhea",
+          "quote": "Seven studies (Mg intakes of 128–1200 mg/d) found no significant differences in diarrhea occurrence between the intervention and control groups."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.diarrhea",
+          "value": "cramp meta-analysis (200–520 mg): diarrhea 11–37% vs 10–14% control",
+          "quote": "Diarrhea was experienced by 11%–37% of the Mg group and 10%–14% of the control group."
+        }
+      ]
+    },
+    {
+      "key": "efsa-2015-mg-drv",
+      "title": "Scientific Opinion on Dietary Reference Values for magnesium",
+      "publisher": "EFSA NDA Panel",
+      "year": 2015,
+      "type": "regulator",
+      "url": "https://europepmc.org/article/MED/42109801",
+      "doi": "10.2903/j.efsa.2015.4186",
+      "supports": [
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "EU adequate intake 350 mg/day men, 300 mg/day women",
+          "quote": "For adults, an AI for magnesium is set at 350 mg/day for men and 300 mg/day for women."
+        }
+      ]
+    },
+    {
+      "key": "zhang-2016-mg-dose-time",
+      "title": "The Circulating Concentration and 24-h Urine Excretion of Magnesium Dose- and Time-Dependently Respond to Oral Magnesium Supplementation in a Meta-Analysis of Randomized Controlled Trials",
+      "publisher": "J Nutr (Zhang X et al.)",
+      "year": 2016,
+      "type": "meta-analysis",
+      "url": "https://europepmc.org/article/MED/26865651",
+      "doi": "10.3945/jn.115.223453",
+      "design": "48 RCTs, 197–994 mg/day elemental Mg, 3 weeks to 5 years",
+      "supports": [
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "circulating Mg plateaus at ~300 mg/d and after ~20 weeks; urine Mg at ~400 mg/d and ~40 weeks",
+          "quote": "gradually reaching a steady state at doses of 300 mg/d and 400 mg/d, or after ~20 wk and 40 wk, respectively"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect.range",
+          "value": "mean rise in circulating Mg only 0.04 mmol/L vs placebo",
+          "quote": "Mg supplementation significantly elevated circulating Mg by 0.04 mmol/L (95% CI: 0.02, 0.06)"
+        },
+        {
+          "path": "store.saturating",
+          "topic": "store",
+          "param": "store.saturating",
+          "value": "higher baseline, smaller response",
+          "quote": "The higher the circulating Mg concentration at baseline, the lower the responsiveness of circulating Mg to supplementation"
+        }
+      ]
+    },
+    {
+      "key": "jahnen-dechent-2012-basics",
+      "title": "Magnesium basics",
+      "publisher": "Clin Kidney J (Jahnen-Dechent W, Ketteler M)",
+      "year": 2012,
+      "type": "review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4455825/",
+      "doi": "10.1093/ndtplus/sfr163",
+      "supports": [
+        {
+          "path": "store.washoutHalfLifeDays",
+          "topic": "store",
+          "param": "store.washoutHalfLifeDays",
+          "value": "~85% of body Mg exchanges slowly, biological half-life ~1000 h (~42 days)",
+          "quote": "exchanges very slowly with a roughly estimated biological half-life of ∼1000 h"
+        },
+        {
+          "path": "store.absorptionHalfLifeH",
+          "topic": "store",
+          "param": "store.absorptionHalfLifeH",
+          "value": "intracellular Mg of heart, kidney, adipocytes exchanges with plasma within 3–4 h",
+          "quote": "total intracellular magnesium is able to exchange with plasma magnesium within 3–4 h"
+        },
+        {
+          "path": "note",
+          "topic": "note",
+          "param": "note",
+          "value": "only 0.3% of body Mg in serum",
+          "quote": "only 0.3% of total body magnesium is found in serum"
+        },
+        {
+          "path": null,
+          "topic": "food",
+          "param": "store.food",
+          "value": "fractional absorption higher when intake or status is low",
+          "quote": "relative magnesium absorption is high when intake is low and vice versa"
+        }
+      ]
+    },
+    {
+      "key": "fine-1991-absorption",
+      "title": "Intestinal absorption of magnesium from food and supplements",
+      "publisher": "J Clin Invest (Fine KD, Santa Ana CA, Porter JL, Fordtran JS)",
+      "year": 1991,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC295344/",
+      "doi": "10.1172/jci115317",
+      "design": "net absorption after meals with 0–80 mEq Mg acetate",
+      "supports": [
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "fractional absorption falls from 65% to 11% as the dose rises (saturable)",
+          "quote": "fractional magnesium absorption fell progressively (from 65% at the lowest to 11% at the highest intake)"
+        }
+      ]
+    },
+    {
+      "key": "dailymed-mg-citrate-label",
+      "title": "Magnesium citrate oral solution (CVS, cherry) OTC Drug Facts label",
+      "publisher": "US National Library of Medicine DailyMed (label updated Dec 30, 2024)",
+      "year": 2024,
+      "type": "smpc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb80ffce-a7b6-7f19-e053-6294a90a5c6b",
+      "doi": null,
+      "design": "OTC saline laxative label (laxative doses, far above supplement doses)",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.laxative",
+          "value": "bowel movement 1/2 to 6 h after a laxative dose",
+          "quote": "Generally produces bowel movement in 1/2 to 6 hours"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.laxative",
+          "value": "290 mg magnesium per fl oz; adult laxative dose 6.5–10 fl oz (~1.9–2.9 g Mg)",
+          "quote": "each fl oz contains: magnesium 290 mg"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.laxative",
+          "value": "adult dose 6.5–10 fl oz, max 10 fl oz in 24 h",
+          "quote": "6.5 to 10 fl oz maximum 10 fl oz in 24 hours"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": []
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "zhang-2016-mg-dose-time",
+        "jahnen-dechent-2012-basics"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "jahnen-dechent-2012-basics"
+      ]
+    },
+    "effect.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhang-2016-mg-dose-time"
+      ]
+    },
+    "effect.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhang-2016-mg-dose-time"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-magnesium",
+        "costello-2023-mg-ul"
+      ]
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "rda": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-magnesium",
+        "efsa-2015-mg-drv"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium"
+      ]
+    },
+    "effects.loose-stools.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium",
+        "costello-2023-mg-ul"
+      ]
+    },
+    "effects.loose-stools.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium",
+        "costello-2023-mg-ul"
+      ]
+    },
+    "effects.saturation.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhang-2016-mg-dose-time"
+      ]
+    },
+    "effects.saturation.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "zhang-2016-mg-dose-time"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "nih-ods-magnesium"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "diarrhea / loose stools (osmotic)",
+      "doseFrom": "UL basis: LOAEL 360 mg/day supplemental; many trials up to 1200 mg/day found no excess over placebo",
+      "onset": "supplement doses: not reported; laxative doses (~1.9–2.9 g Mg as citrate): 1/2 to 6 h",
+      "duration": "described as mild and reversible; no duration in hours found",
+      "sourceKey": "costello-2023-mg-ul",
+      "alsoSee": [
+        "dailymed-mg-citrate-label",
+        "nih-ods-magnesium"
+      ]
+    },
+    {
+      "name": "nausea, abdominal cramping",
+      "doseFrom": "high supplemental doses (no threshold given)",
+      "onset": "not reported",
+      "duration": "not reported",
+      "sourceKey": "nih-ods-magnesium"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "store.washoutHalfLifeDays",
+      "catalog": 10,
+      "source": "Circulating Mg reaches a new steady state only after ~20 weeks of supplementation (urine Mg ~40 weeks) (Zhang 2016); ~85% of body Mg exchanges with a biological half-life of ~1000 h (~42 days) (Jahnen-Dechent 2012). A 10-day half-life reaches steady state in ~6–7 weeks, far faster than either source. The catalog index is a rough 'status' proxy rather than serum Mg, so this is a modelling choice, but no opened source supports 10 days.",
+      "sourceKey": "zhang-2016-mg-dose-time",
+      "path": "store.washoutHalfLifeDays"
+    },
+    {
+      "param": "rda",
+      "catalog": 400,
+      "source": "ODS adult range 310–420 mg (sex- and age-dependent); EFSA AI 350 mg men / 300 mg women. 400 mg fits US adult men only.",
+      "sourceKey": "efsa-2015-mg-drv",
+      "path": "rda"
+    }
+  ],
+  "notes": "Headline limit confirmed: UL 350 mg/day of supplemental Mg (food not counted), set on mild, reversible diarrhea (LOAEL 360 mg/day, UF 1.0); Costello 2023 argues the UL is conservative, as many trials at 128–1200 mg/day show no excess diarrhea. The EU SCF/EFSA UL of 250 mg/day for readily dissociable salts could NOT be opened (efsa.europa.eu 403; the EFSA 2015 DRV full text was not retrievable) and is not cited. Laxative time course comes only from an OTC laxative label at roughly 5–8x the UL dose; no source gives onset or duration at ordinary supplement doses. Absorption is saturable (65% to 11% fractional, Fine 1991), which argues for split doses but gives no maxSingle value. No source for the workout washout modifier (x1.3 for sweat losses). refDose 200 mg has no direct source (trial doses usually 197–994 mg/day; circulating Mg plateaus at ~300 mg/day). maintenancePerDay null is consistent with a linear store. NIH ODS was opened in a browser because direct fetches hit a bot check. The extra plasma-shaped pulse is an editorial clock for post-dose gut exposure only. It does not represent serum magnesium or predict laxative onset.",
+  "longQuotes": []
+}

@@ -1,0 +1,179 @@
+{
+  "id": "l-carnitine",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-l-carnitine",
+      "title": "Carnitine – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Carnitine-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Oral carnitine is used for deficiency. Larger supplemental amounts are associated with nausea, cramping and fishy body odor."
+        }
+      ]
+    },
+    {
+      "key": "oral-carnitine",
+      "title": "Comparison of pharmacokinetics of L-carnitine, acetyl-L-carnitine and propionyl-L-carnitine after single oral administration of L-carnitine in healthy volunteers",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19178874/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Twelve participants received 2 g of liquid L-carnitine. Mean time to peak was 3.4 h."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "3.4 h"
+        }
+      ]
+    },
+    {
+      "key": "bach-oral-carnitine",
+      "title": "Free and total carnitine in human serum after oral ingestion of L-carnitine",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6617931/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Serum levels peaked near 3.5 h after 2 g. By 24 h they were falling but still above baseline."
+        }
+      ]
+    },
+    {
+      "key": "carnitine-discrepancy",
+      "title": "Single dose administration of L-carnitine improves antioxidant activities in healthy subjects",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21701126/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "This report gives the same peak estimates as the earlier oral study, but describes the half-life in minutes."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "oral-carnitine"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "bach-oral-carnitine",
+        "oral-carnitine"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "effects.availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "effects.availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-carnitine"
+      ]
+    },
+    "effects.cramping.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-l-carnitine"
+      ]
+    },
+    "effects.cramping.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-l-carnitine"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Nausea and abdominal cramps",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-l-carnitine"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "plasma.halfLifeH",
+      "path": "plasma.halfLifeH",
+      "catalog": 8,
+      "source": "Two reports with matching peak estimates give 60.3 as hours or minutes. Neither value is used as the measured half-life of a full oral pulse.",
+      "sourceKey": "carnitine-discrepancy"
+    }
+  ],
+  "notes": "The 8 h decline is editorial, consistent with a peak around 3–4 h and a smaller increment still present at 24 h in the placebo comparison. It is not a terminal elimination constant or a measure of the muscle carnitine pool.",
+  "longQuotes": []
+}

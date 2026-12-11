@@ -1,0 +1,57 @@
+{
+  "id": "nicotine",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "fda-nicotine",
+      "title": "Nicotine Is Why Tobacco Products Are Addictive",
+      "publisher": "US FDA",
+      "type": "regulator",
+      "url": "https://www.fda.gov/tobacco-products/health-effects-tobacco-use/nicotine-why-tobacco-products-are-addictive",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Nicotine causes dependence. Approved replacement therapy helps people quit smoking."
+        }
+      ]
+    },
+    {
+      "key": "cdc-gum",
+      "title": "How to Use Nicotine Gum",
+      "publisher": "US CDC",
+      "type": "factsheet",
+      "url": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/quit-smoking-medications/how-to-use-quit-smoking-medicines/how-to-use-nicotine-gum.html",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Gum can irritate the mouth or throat or cause hiccups, particularly when chewed quickly."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Nicotine dependence",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "fda-nicotine"
+    },
+    {
+      "name": "Mouth irritation or hiccups from gum",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "cdc-gum"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

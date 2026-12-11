@@ -1,0 +1,55 @@
+{
+  "isSupplementLabel": true,
+  "productName": "Pump Fuel X",
+  "brand": "Northline",
+  "kind": "supplement",
+  "servingLabel": "1 scoop (14 g)",
+  "servingsPerContainer": 30,
+  "blendTotal": { "name": "Focus Blend", "amount": 1.5, "unit": "g" },
+  "items": [
+    { "name": "L-Citrulline DL-Malate 2:1", "amount": 8, "unit": "g", "doseUnknown": false, "catalogId": "citrulline" },
+    { "name": "Beta-Alanine (as CarnoSyn®)", "amount": 3.2, "unit": "g", "doseUnknown": false, "catalogId": "beta-alanine" },
+    { "name": "Caffeine Anhydrous", "amount": 250, "unit": "mg", "doseUnknown": false, "catalogId": "caffeine" },
+    { "name": "L-Theanine", "amount": 125, "unit": "mg", "doseUnknown": false, "catalogId": null },
+    { "name": "Vitamin D3 (as cholecalciferol)", "amount": 25, "unit": "µg", "doseUnknown": false, "catalogId": "vitamin-d3" },
+    { "name": "Magnesium (as magnesium citrate)", "amount": 50, "unit": "mg", "doseUnknown": false, "catalogId": null },
+    { "name": "L-Tyrosine", "amount": null, "unit": null, "doseUnknown": true, "catalogId": "l-tyrosine" },
+    { "name": "Alpha-GPC 50%", "amount": null, "unit": null, "doseUnknown": true, "catalogId": "alpha-gpc" },
+    { "name": "Beetroot extract", "amount": 500, "unit": "mg", "doseUnknown": false, "catalogId": null }
+  ],
+  "newIngredients": [
+    {
+      "id": "alpha-gpc",
+      "nameEn": "Alpha-GPC",
+      "nameRu": "Альфа-GPC",
+      "kind": "supplement",
+      "unit": "mg",
+      "refDose": 300,
+      "tmaxH": 1.5,
+      "halfLifeH": 4,
+      "ec50": 0.5,
+      "preWorkout": 0.5,
+      "sleepSensitive": false,
+      "upperPerDay": 1200,
+      "confidence": "low",
+      "note": "Plasma choline peaks ~1–2 h after 600–1000 mg."
+    },
+    {
+      "id": "bad-one",
+      "nameEn": "Impossible kinetics",
+      "nameRu": "Невозможная кинетика",
+      "kind": "supplement",
+      "unit": "mg",
+      "refDose": 100,
+      "tmaxH": 10,
+      "halfLifeH": 1,
+      "ec50": 0.5,
+      "preWorkout": 0,
+      "sleepSensitive": false,
+      "upperPerDay": null,
+      "confidence": "low",
+      "note": "Fixture: tmax incompatible with half-life — must be rejected."
+    }
+  ],
+  "notes": "Дозы в Focus Blend не указаны по отдельности."
+}

@@ -1,0 +1,142 @@
+# XcodeGen spec — on a Mac: `brew install xcodegen && cd ios-app && xcodegen generate && open Dosewave.xcodeproj`
+# Needs Xcode 26+ (iOS 26 SDK) for the Health medications import; older Xcode skips that file (#if compiler(>=6.2)).
+# Device builds sign with the owner's team below (automatic signing, `-allowProvisioningUpdates`).
+name: Dosewave
+options:
+  bundleIdPrefix: app.dosewave
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: 385M3J89UQ
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "2"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    # English source strings; ru and lt translations in Shared/Localizable.xcstrings (scripts/l10n.mjs).
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+targets:
+  Dosewave:
+    type: application
+    platform: iOS
+    sources:
+      - path: Dosewave
+        excludes: [Resources/effect-guide.json, Resources/ingredients.json, Resources/products.sample.json, PrivacyInfo.xcprivacy]
+      - path: Dosewave/PrivacyInfo.xcprivacy
+        buildPhase: resources
+      - path: Shared
+      - path: ../catalog
+        excludes: [ai]
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.dosewave.ios
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_ENTITLEMENTS: Dosewave/Dosewave.entitlements
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) DEBUG ENGINE_CHECK"
+    info:
+      path: Dosewave/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDisplayName: Halfwave
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, ru, lt]
+        LSRequiresIPhoneOS: true
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        # Permission texts in English; ru and lt in Dosewave/InfoPlist.xcstrings.
+        NSHealthShareUsageDescription: "Halfwave can read workouts, active energy and heart rate to account for training. You can also import caffeine and selected medication entries into your journal."
+        NSHealthUpdateUsageDescription: "Halfwave can write recorded caffeine, vitamins D and C, magnesium, zinc and iron to Health."
+        NSSupportsLiveActivities: true
+        ITSAppUsesNonExemptEncryption: false
+    entitlements:
+      path: Dosewave/Dosewave.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+        com.apple.security.application-groups: [group.app.dosewave]
+    dependencies:
+      - target: DosewaveWidgets
+      - sdk: HealthKit.framework
+  DosewaveWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: DosewaveWidgets
+        excludes: [PrivacyInfo.xcprivacy]
+      - path: DosewaveWidgets/PrivacyInfo.xcprivacy
+        buildPhase: resources
+      - path: Dosewave/Presentation/PresentationBuild.swift
+      - path: Dosewave/Presentation/SharedSnapshot.swift
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.dosewave.ios.widgets
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_ENTITLEMENTS: DosewaveWidgets/DosewaveWidgets.entitlements
+    info:
+      path: DosewaveWidgets/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDisplayName: Halfwave
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, ru, lt]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: DosewaveWidgets/DosewaveWidgets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.app.dosewave]
+  DosewaveUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: DosewaveUITests
+    dependencies:
+      - target: Dosewave
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+  DosewaveTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: DosewaveTests
+      - path: EngineCheck/Fixtures
+        buildPhase: resources
+      - path: EngineCheck/Tests
+      - path: ../catalog/ingredients.json
+        buildPhase: resources
+      - path: ../catalog/products.sample.json
+        buildPhase: resources
+      - path: ../catalog/effect-guide.json
+        buildPhase: resources
+      - path: ../catalog/sources
+        buildPhase: resources
+      # Reference vectors produced by engine/scripts/make-vectors.mjs (+ the label fixture).
+      - path: ../engine/vectors
+        buildPhase: resources
+    dependencies:
+      - target: Dosewave
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Dosewave:
+    build:
+      targets:
+        Dosewave: all
+        DosewaveTests: [test]
+        DosewaveUITests: [test]
+    test:
+      targets: [DosewaveTests, DosewaveUITests]

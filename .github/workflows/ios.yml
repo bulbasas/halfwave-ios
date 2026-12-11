@@ -1,0 +1,104 @@
+name: ios
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    container: swift:6.2-noble
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: swift test
+        working-directory: ios-app/EngineCheck
+      - run: node ios-app/scripts/l10n.mjs --check
+      - run: node ios-app/scripts/release-check.mjs
+      - run: node ios-app/scripts/static-check.mjs
+
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: ios-app
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - run: brew install xcodegen xcbeautify
+      - run: xcodegen generate
+      - name: Build unsigned Release with the embedded widget
+        run: |
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Release \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build \
+            | tee release.log | xcbeautify --renderer github-actions
+          app=build/Build/Products/Release-iphonesimulator/Dosewave.app
+          test -f "$app/PrivacyInfo.xcprivacy"
+          test -f "$app/PlugIns/DosewaveWidgets.appex/PrivacyInfo.xcprivacy"
+      - name: Select an available iPhone
+        run: |
+          xcrun simctl list devices available --json | python3 -c '
+          import json, sys
+          runtimes = json.load(sys.stdin)["devices"]
+          phones = [(tuple(map(int, runtime.split(".iOS-")[1].split("-"))), device["udid"])
+                    for runtime, devices in runtimes.items() if ".iOS-" in runtime
+                    for device in devices if device["name"].startswith("iPhone")]
+          print("SIMULATOR_ID=" + max(phones)[1])
+          ' >> "$GITHUB_ENV"
+      - name: Build for testing
+        id: build_for_testing
+        run: |
+          # Simulator signing supplies the app-group entitlement used at journal startup.
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
+            -destination "id=$SIMULATOR_ID" -derivedDataPath build build-for-testing \
+            | tee build.log | xcbeautify --renderer github-actions
+      - name: Run unit and UI tests
+        run: |
+          xcrun simctl bootstatus "$SIMULATOR_ID" -b
+          xcrun simctl ui "$SIMULATOR_ID" appearance light
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
+            -destination "id=$SIMULATOR_ID" -derivedDataPath build -parallel-testing-enabled NO \
+            -resultBundlePath build/tests.xcresult test-without-building \
+            | tee test.log | xcbeautify --renderer github-actions
+      - name: Verify first coffee in dark appearance
+        if: ${{ !cancelled() && steps.build_for_testing.outcome == 'success' }}
+        run: |
+          xcrun simctl ui "$SIMULATOR_ID" appearance dark
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
+            -destination "id=$SIMULATOR_ID" -derivedDataPath build -parallel-testing-enabled NO \
+            -only-testing:DosewaveUITests/SmokeUITests/testFirstEntryQuickLogUndoAndHistory \
+            -resultBundlePath build/dark.xcresult test-without-building \
+            | tee dark.log | xcbeautify --renderer github-actions
+      - name: Build the opt-in scanner and test with an in-memory transport
+        if: ${{ !cancelled() && steps.build_for_testing.outcome == 'success' }}
+        run: |
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
+            -destination "id=$SIMULATOR_ID" -derivedDataPath build/scan -parallel-testing-enabled NO \
+            -only-testing:DosewaveTests/PrivateLabelScanTests \
+            'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DEBUG ENGINE_CHECK LABEL_SCAN' \
+            -resultBundlePath build/scan.xcresult test \
+            | tee scan.log | xcbeautify --renderer github-actions
+      - name: Keep logs and XCTest attachments
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-logs
+          path: |
+            ios-app/*.log
+            ios-app/build/*.xcresult
+          retention-days: 7

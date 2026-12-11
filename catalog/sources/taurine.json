@@ -1,0 +1,117 @@
+{
+  "id": "taurine",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "oral-taurine",
+      "title": "Pharmacokinetics of oral taurine in healthy volunteers",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22331997/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "In eight fasting men given 4 g, plasma taurine peaked near 1.5 h and the elimination half-life was about one hour."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "1 h"
+        }
+      ]
+    },
+    {
+      "key": "taurine-running",
+      "title": "The effect of acute taurine ingestion on 3-km running performance in trained middle-distance runners",
+      "publisher": "PubMed",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22855206/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "A small crossover study compared a 3 km run two hours after 1 g taurine with placebo."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "fitted",
+      "sources": [
+        "oral-taurine"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "oral-taurine"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "effects.availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "effects.availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-taurine"
+      ]
+    }
+  },
+  "sideEffects": [],
+  "contradictions": [],
+  "notes": "A 0.25 h editorial lag plus 1.25 h to peak approximates the observed 1.5 h within the engine's absorption-rate bound.",
+  "longQuotes": []
+}

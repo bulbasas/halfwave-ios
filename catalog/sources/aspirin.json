@@ -1,0 +1,195 @@
+{
+  "id": "aspirin",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "aspirin-tablets",
+      "title": "Dissolution and pharmacokinetics of a novel micronized aspirin formulation",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22057729/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Standard and fast-release 500 mg tablets produced distinct aspirin and salicylate concentration profiles."
+        }
+      ]
+    },
+    {
+      "key": "aspirin-label",
+      "title": "Aspirin tablet – OTC Drug Facts",
+      "publisher": "DailyMed",
+      "type": "smpc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e1484d3-5be1-40da-a3bf-fb19f7d27d45",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Analgesic indication, stomach discomfort and gastrointestinal bleeding warnings for oral aspirin."
+        }
+      ]
+    },
+    {
+      "key": "bayer-500-label",
+      "title": "Bayer Aspirin Extra Strength 500 mg caplets – Drug Facts",
+      "publisher": "DailyMed",
+      "type": "smpc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ae64cdb-4ea0-23af-e054-00144ff88e88",
+      "supports": [
+        {
+          "path": null,
+          "topic": "limits",
+          "param": "limits",
+          "value": "The US 500 mg caplet label limits a single intake to two caplets and a 24-hour period to eight, with at least four hours between intakes."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "4000 mg"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "1000 mg"
+        },
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "4 h"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "fitted",
+      "sources": [
+        "aspirin-tablets"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "aspirin-tablets"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-tablets"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-tablets"
+      ]
+    },
+    "effects.pain-relief.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-label",
+        "aspirin-tablets"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-label",
+        "aspirin-tablets"
+      ]
+    },
+    "effects.pain-relief.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-label",
+        "aspirin-tablets"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-label",
+        "aspirin-tablets"
+      ]
+    },
+    "effects.dyspepsia.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-label"
+      ]
+    },
+    "effects.dyspepsia.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-label"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "bayer-500-label"
+      ]
+    },
+    "limits.maxSingle": {
+      "class": "measured",
+      "sources": [
+        "bayer-500-label"
+      ]
+    },
+    "limits.minIntervalH": {
+      "class": "measured",
+      "sources": [
+        "bayer-500-label"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-tablets"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "aspirin-tablets"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Stomach irritation",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "aspirin-label"
+    },
+    {
+      "name": "Gastrointestinal bleeding",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "aspirin-label"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

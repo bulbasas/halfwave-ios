@@ -1,0 +1,42 @@
+{
+  "id": "ashwagandha",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "nccih-ashwagandha",
+      "title": "Ashwagandha",
+      "publisher": "NIH NCCIH",
+      "type": "factsheet",
+      "url": "https://www.nccih.nih.gov/health/ashwagandha",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Some preparations may help stress or sleep. Drowsiness, digestive symptoms and rare cases of liver injury are reported."
+        }
+      ]
+    }
+  ],
+  "citations": {},
+  "sideEffects": [
+    {
+      "name": "Drowsiness or stomach upset",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "nccih-ashwagandha"
+    },
+    {
+      "name": "Rare liver injury",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "nccih-ashwagandha"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

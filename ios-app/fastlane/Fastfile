@@ -1,0 +1,69 @@
+# What .github/workflows/ios-testflight.yml runs: `cd ios-app && fastlane beta`. It builds the app with its widgets, signs both with the
+# distribution certificate of the team and sends the build to TestFlight.
+# Needs, from the GitHub environment "testflight": APPLE_TEAM_ID; ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (an App Store Connect API key, role App
+# Manager is enough); DIST_P12_PATH, DIST_P12_PASSWORD, DIST_CERT_ID (the certificate "Apple Distribution" with its private key, and its id).
+# WHAT_TO_TEST is optional.
+min_fastlane_version("2.228.0")
+opt_out_usage
+skip_docs
+default_platform(:ios)
+
+APP = "app.dosewave.ios"
+GROUP = "group.app.dosewave"
+TARGETS = { "Dosewave" => APP, "DosewaveWidgets" => "#{APP}.widgets" }
+
+platform :ios do
+  lane :beta do
+    setup_ci # a keychain of its own that lives as long as the runner
+    team = ENV.fetch("APPLE_TEAM_ID")
+    key = app_store_connect_api_key(key_id: ENV.fetch("ASC_KEY_ID"), issuer_id: ENV.fetch("ASC_ISSUER_ID"), key_content: ENV.fetch("ASC_KEY_P8"))
+    import_certificate(
+      certificate_path: ENV.fetch("DIST_P12_PATH"),
+      certificate_password: ENV.fetch("DIST_P12_PASSWORD"),
+      keychain_name: ENV["MATCH_KEYCHAIN_NAME"],
+      keychain_password: ENV["MATCH_KEYCHAIN_PASSWORD"],
+    )
+    # The App Store profile of the app and of the widgets: downloaded, made the first time, made again when the App ID has changed.
+    profiles = TARGETS.values.to_h do |id|
+      get_provisioning_profile(api_key: key, app_identifier: id, cert_id: ENV.fetch("DIST_CERT_ID"))
+      [id, lane_context[SharedValues::SIGH_NAME]]
+    end
+
+    sh("xcodegen", "generate", "--spec", "../project.yml")
+    TARGETS.each do |target, id|
+      update_code_signing_settings(
+        path: "Dosewave.xcodeproj", targets: [target], team_id: team, bundle_identifier: id,
+        use_automatic_signing: false, code_sign_identity: "Apple Distribution", profile_name: profiles[id],
+      )
+    end
+    # Every upload needs a build number of its own: the time in UTC.
+    build = Time.now.utc.strftime("%Y%m%d%H%M")
+    build_app(
+      project: "Dosewave.xcodeproj", scheme: "Dosewave", configuration: "Release",
+      output_directory: "build/testflight", output_name: "Halfwave.ipa",
+      xcargs: "CURRENT_PROJECT_VERSION=#{build}",
+      export_method: "app-store",
+      export_options: { signingStyle: "manual", provisioningProfiles: profiles, manageAppVersionAndBuildNumber: false },
+    )
+    # Without its rights the app installs and then has no Health or empty widgets.
+    sh("bash", "-c", <<~CHECK)
+      set -euo pipefail
+      cd .. # sh runs in the folder fastlane, the other actions in ios-app
+      rm -rf build/signed && mkdir -p build/signed && unzip -q build/testflight/Halfwave.ipa -d build/signed
+      app=build/signed/Payload/Dosewave.app
+      for f in "$app" "$app/PlugIns/DosewaveWidgets.appex"; do test -f "$f/PrivacyInfo.xcprivacy"; done
+      rights=$(codesign -d --entitlements - --xml "$app")
+      for r in com.apple.developer.healthkit #{GROUP}; do
+        [[ $rights == *$r* ]] || { echo "the app is signed without $r"; exit 1; }
+      done
+      [[ $(codesign -d --entitlements - --xml "$app/PlugIns/DosewaveWidgets.appex") == *#{GROUP}* ]] || { echo "the widgets have no App Group"; exit 1; }
+    CHECK
+    notes = ENV["WHAT_TO_TEST"].to_s.strip
+    # Waits until Apple has processed the build: after that the internal testers get it by themselves.
+    upload_to_testflight(
+      api_key: key, app_identifier: APP, ipa: "build/testflight/Halfwave.ipa",
+      changelog: notes.empty? ? nil : notes, distribute_external: false,
+      wait_processing_timeout_duration: 1800,
+    )
+  end
+end

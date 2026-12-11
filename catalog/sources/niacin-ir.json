@@ -1,0 +1,156 @@
+{
+  "id": "niacin-ir",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-niacin-ir",
+      "title": "Niacin – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Nicotinic acid provides vitamin B3. Supplemental acid can cause flushing, often from 30–50 mg."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "35 mg"
+        }
+      ]
+    },
+    {
+      "key": "ir-flush-trial",
+      "title": "The safety of over-the-counter niacin",
+      "publisher": "PubMed",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14614780/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Flushing after a single fasted 500 mg immediate-release dose typically began within half an hour and lasted around an hour."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "ods-niacin-ir"
+      ]
+    },
+    "effects.b3-availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-niacin-ir"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-niacin-ir"
+      ]
+    },
+    "effects.b3-availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-niacin-ir"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-niacin-ir"
+      ]
+    },
+    "effects.flush.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial",
+        "ods-niacin-ir"
+      ]
+    },
+    "effects.flush.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial",
+        "ods-niacin-ir"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ir-flush-trial"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Skin warmth and flushing",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ir-flush-trial"
+    },
+    {
+      "name": "Liver injury at high doses",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-niacin-ir"
+    }
+  ],
+  "contradictions": [],
+  "notes": "The short pulse is an approximation for rapid-release nicotinic acid. The 500 mg flush challenge anchors the time scale only. Its event rate does not apply to vitamin-sized portions.",
+  "longQuotes": []
+}

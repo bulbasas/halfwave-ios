@@ -1,0 +1,453 @@
+{
+  "id": "iron",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "nih-ods-iron-hp-2025",
+      "title": "Iron – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "year": 2025,
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+      "doi": null,
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "45 mg/day (US UL, adults)",
+          "quote": "The Tolerable Upper Intake Level for iron is 45 mg for adults"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "UL basis = GI effects of supplemental iron salts",
+          "quote": "The FNB has established ULs for iron from food and supplements based on the amounts of iron that are associated with gastrointestinal effects"
+        },
+        {
+          "path": "rda",
+          "topic": "rda",
+          "param": "rda",
+          "value": "19–50 y: men 8 mg, women 18 mg (Table 1 row: age, male, female, pregnancy, lactation)",
+          "quote": "19–50 years 8 mg 18 mg 27 mg 9 mg"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "typical supplement amounts: 18 mg (multis for women) or 65 mg (iron-only)",
+          "quote": "Iron-only supplements usually deliver more than the DV, with many providing 65 mg iron (360% of the DV)."
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "18 mg = 100 % DV in women's multivitamins",
+          "quote": "Multivitamin/mineral supplements with iron, especially those designed for women, typically provide 18 mg iron, which is 100% of the Daily Value (DV)."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "GI effects (nausea, constipation) from ≥45 mg/day supplemental iron",
+          "quote": "High doses of supplemental iron (45 mg/day or more) may cause gastrointestinal side effects, such as nausea and constipation"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "GI symptom list for high-dose supplements",
+          "quote": "High-dose iron supplements can also cause gastrointestinal effects, including gastric upset, constipation, nausea, abdominal pain, vomiting, and diarrhea"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "taking with food reduces GI adverse effects",
+          "quote": "Taking iron supplements with food can help minimize these adverse effects."
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "calcium reduces iron bioavailability (qualitative)",
+          "quote": "calcium might reduce the bioavailability of both nonheme and heme iron"
+        }
+      ]
+    },
+    {
+      "key": "efsa-2024-iron-ul",
+      "title": "Scientific opinion on the tolerable upper intake level for iron",
+      "publisher": "EFSA NDA Panel (EFSA Journal)",
+      "year": 2024,
+      "type": "regulator",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11167337/",
+      "doi": "10.2903/j.efsa.2024.8819",
+      "supports": [
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "EU: no UL set",
+          "quote": "It is established that systemic iron overload leads to organ toxicity, but no UL could be established."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "EU safe level of intake 40 mg/day total iron, adults",
+          "quote": "a safe level of intake for iron of 40 mg/day for adults (including pregnant and lactating women) was established"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.black-stools",
+          "value": "no black stools at 20–25 mg/day supplemental (+15 mg/day diet)",
+          "quote": "Based on interventions in which black stools did not occur at supplemental iron intakes of 20–25 mg/day (added to a background intake of 15 mg/day)"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "GI effects mainly when high doses taken fasting",
+          "quote": "IOM noted that adverse GI effects manifested mainly in individuals consuming high doses of supplemental iron in a fasting state."
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "US IOM LOAEL 60 mg/day supplemental iron salts",
+          "quote": "A lowest observed adverse effect level (LOAEL) for supplemental iron of 60 mg/day (from iron salts) was identified"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "50 % moderate–severe GI effects with ferrous sulfate before breakfast (Brock 1985, 56 days)",
+          "quote": "supplements were consumed in the morning before breakfast, 50% of individuals consuming ferrous sulfate experienced moderate to severe adverse GI effects"
+        }
+      ]
+    },
+    {
+      "key": "emc-ferrous-sulfate-200-wockhardt-smpc-2026",
+      "title": "Ferrous Sulfate 200mg Coated Tablets – Summary of Product Characteristics (UK)",
+      "publisher": "Wockhardt UK Ltd, via electronic medicines compendium (emc)",
+      "year": 2026,
+      "type": "smpc",
+      "url": "https://www.medicines.org.uk/emc/product/3130/smpc",
+      "doi": null,
+      "supports": [
+        {
+          "path": "unitConversions",
+          "topic": "unitConversions",
+          "param": "unitConversions",
+          "value": "200 mg ferrous sulfate = 65 mg elemental iron",
+          "quote": "Ferrous Sulfate 200mg equivalent to 65mg of ferrous iron, Fe(II)."
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "label: 1 tablet (65 mg Fe) daily prophylaxis, 2–3× daily therapeutic",
+          "quote": "Prophylaxis - One tablet daily Therapeutic - One tablet 2-3 times daily"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "abdominal pain, nausea, vomiting — usually dose related; also constipation, diarrhoea, dark stools",
+          "quote": "abdominal pain, nausea and vomiting ( these are usually dose related) , constipation, diarrhoea and dark stools"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "label allows taking with meals depending on GI tolerance",
+          "quote": "Tablets should be taken before meals or during meals, depending on gastrointestinal tolerance."
+        },
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "tea, eggs, milk impair absorption (qualitative)",
+          "quote": "Absorption of iron is impaired by tea, eggs or milk."
+        },
+        {
+          "path": "modifiers",
+          "topic": "modifiers",
+          "param": "modifiers",
+          "value": "separate from calcium/magnesium/antacids by ≥2 h",
+          "quote": "Administration of iron preparations with such compounds should be separated by at least 2 hours."
+        }
+      ]
+    },
+    {
+      "key": "von-siebenthal-2023-iron-food",
+      "title": "Effect of dietary factors and time of day on iron absorption from oral iron supplements in iron deficient women",
+      "publisher": "American Journal of Hematology (von Siebenthal HK et al.)",
+      "year": 2023,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37357807/",
+      "doi": "10.1002/ajh.26987",
+      "supports": [
+        {
+          "path": "plasma.food.fMultiplier",
+          "topic": "pharmacokinetics",
+          "param": "plasma.food.fMultiplier",
+          "value": "coffee −54 %, breakfast with coffee −66 % fractional absorption (100 mg Fe dose)",
+          "quote": "coffee decreased FIA by 54% (p = .004); coffee with breakfast decreased FIA by 66% (p < .001)"
+        },
+        {
+          "path": "modifiers",
+          "topic": "modifiers",
+          "param": "modifiers",
+          "value": "vitamin C 80 mg +30 % absorption; 500 mg no further gain",
+          "quote": "80 mg AA increased FIA by 30% (p < .001) but 500 mg AA did not further increase FIA"
+        },
+        {
+          "path": "modifiers",
+          "topic": "modifiers",
+          "param": "modifiers",
+          "value": "afternoon dose: higher hepcidin, ~37 % lower absorption",
+          "quote": "Serum hepcidin was higher (p < .001) and FIA was 37% lower (p = .059) in the afternoon compared to the morning."
+        }
+      ]
+    },
+    {
+      "key": "moretti-2015-iron-hepcidin",
+      "title": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women",
+      "publisher": "Blood (Moretti D et al.)",
+      "year": 2015,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+      "doi": "10.1182/blood-2015-05-642223",
+      "supports": [
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "hepcidin still raised and absorption −35–45 % 24 h after ≥60 mg",
+          "quote": "24 hours after doses ≥60 mg, serum hepcidin was increased (P < .01) and fractional iron absorption was decreased by 35% to 45%"
+        },
+        {
+          "path": "limits.minIntervalH",
+          "topic": "limits",
+          "param": "limits.minIntervalH",
+          "value": "authors: hepcidin duration supports alternate-day supplementation",
+          "quote": "The duration of the hepcidin response supports alternate day supplementation"
+        },
+        {
+          "path": "effect.ec50",
+          "topic": "effect",
+          "param": "effect.ec50",
+          "value": "absorption saturates: 6× dose → 3× iron absorbed",
+          "quote": "A sixfold increase in iron dose (40-240 mg) resulted in only a threefold increase in iron absorbed (6.7-18.1 mg)."
+        }
+      ]
+    },
+    {
+      "key": "tolkien-2015-ferrous-sulfate-gi",
+      "title": "Ferrous sulfate supplementation causes significant gastrointestinal side-effects in adults: a systematic review and meta-analysis",
+      "publisher": "PLoS One (Tolkien Z et al.)",
+      "year": 2015,
+      "type": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25700159/",
+      "doi": "10.1371/journal.pone.0117383",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "OR 2.32 for GI side effects vs placebo",
+          "quote": "Ferrous sulfate supplementation significantly increased risk of GI side-effects versus placebo with an odds ratio (OR) of 2.32"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.gastrointestinal",
+          "value": "no dose relationship found by meta-regression",
+          "quote": "Meta-regression did not provide significant evidence of an association between the study OR and the iron dose."
+        }
+      ]
+    },
+    {
+      "key": "leary-2016-ferrous-sulfate-pk",
+      "title": "Pharmacokinetics of Ferrous Sulphate (Tardyferon®) after Single Oral Dose Administration in Women with Iron Deficiency Anaemia",
+      "publisher": "Drug Research (Leary A et al.)",
+      "year": 2016,
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25989284/",
+      "doi": "10.1055/s-0035-1549934",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "median serum-iron Tmax 4 h (prolonged-release 160 mg FeSO4, fasting, IDA patients)",
+          "quote": "The median time to maximum serum concentrations (Tmax) occurred 4 h post-dosing."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "serum iron still 47.5 % of Cmax at 12 h (prolonged release)",
+          "quote": "C8h and C12h represented on average 78.6% and 47.5% of the Cmax, respectively."
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "serum iron elevated up to 12 h",
+          "quote": "Serum profiles showed elevated levels of iron up to 12 h after drug intake."
+        }
+      ]
+    },
+    {
+      "key": "medlineplus-iron",
+      "title": "Taking iron supplements",
+      "publisher": "MedlinePlus",
+      "type": "factsheet",
+      "url": "https://medlineplus.gov/ency/article/007478.htm",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Dark stools are common during iron use. Tarry black stools warrant assessment."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "nih-ods-iron-hp-2025",
+        "emc-ferrous-sulfate-200-wockhardt-smpc-2026"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "leary-2016-ferrous-sulfate-pk"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "leary-2016-ferrous-sulfate-pk"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-iron-hp-2025",
+        "emc-ferrous-sulfate-200-wockhardt-smpc-2026",
+        "von-siebenthal-2023-iron-food"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "moretti-2015-iron-hepcidin"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "moretti-2015-iron-hepcidin"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-iron-hp-2025",
+        "efsa-2024-iron-ul"
+      ]
+    },
+    "rda": {
+      "class": "measured",
+      "sources": [
+        "nih-ods-iron-hp-2025"
+      ]
+    },
+    "effects.gi-upset.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "tolkien-2015-ferrous-sulfate-gi",
+        "nih-ods-iron-hp-2025"
+      ]
+    },
+    "effects.gi-upset.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "tolkien-2015-ferrous-sulfate-gi",
+        "nih-ods-iron-hp-2025"
+      ]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "leary-2016-ferrous-sulfate-pk"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "leary-2016-ferrous-sulfate-pk"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "GI upset (nausea, abdominal pain, vomiting, constipation, diarrhoea)",
+      "doseFrom": "≥45 mg/day supplemental iron (ODS); US IOM LOAEL 60 mg/day from iron salts (cited by EFSA); SmPC: usually dose related, though the Tolkien meta-regression found no dose relationship",
+      "frequency": "OR 2.32 vs placebo for ferrous sulfate (Tolkien); 50 % moderate–severe when taken before breakfast in one 56-day trial (cited by EFSA)",
+      "onset": null,
+      "duration": null,
+      "modifiers": "worse when taken fasting (IOM via EFSA); taking with food reduces it (ODS) but food also lowers absorption (von Siebenthal)",
+      "sourceKey": "nih-ods-iron-hp-2025"
+    },
+    {
+      "name": "dark / black stools",
+      "doseFrom": "above ~20–25 mg/day supplemental (EFSA: none at 20–25 mg/day plus 15 mg/day from diet)",
+      "onset": null,
+      "duration": null,
+      "sourceKey": "efsa-2024-iron-ul"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "limits.upperPerDay",
+      "catalog": 45,
+      "source": "EU: EFSA 2024 set no UL; instead a 'safe level of intake' of 40 mg/day total iron (diet + supplements) for adults. US UL 45 mg/day (ODS) matches the catalog. EU vs US difference.",
+      "sourceKey": "efsa-2024-iron-ul",
+      "path": "limits.upperPerDay"
+    },
+    {
+      "param": "plasma.food.fMultiplier",
+      "catalog": 0.6,
+      "source": "Breakfast with coffee cut fractional absorption by 66 % (≈0.34), coffee alone by 54 % (≈0.46), 100 mg Fe dose, iron-depleted women. The catalog's 0.6 (−40 %) understates the food/coffee effect.",
+      "sourceKey": "von-siebenthal-2023-iron-food",
+      "path": "plasma.food.fMultiplier"
+    }
+  ],
+  "notes": "Serum-iron PK is weak: the only single-dose serum curve found (Leary 2016) uses a PROLONGED-RELEASE tablet in iron-deficient women (Tmax 4 h, 47.5 % of Cmax at 12 h), so no immediate-release half-life is sourced; catalog tmaxH 3 / halfLifeH 6 are not contradicted but are not directly supported either. Absorption is regulated by hepcidin: hepcidin stays up and absorption is down 35–45 % 24 h after ≥60 mg (Moretti 2015), and afternoon doses absorb ~37 % less (von Siebenthal 2023). This supports modelling a ~24–48 h 'absorption refractory' period (catalog minIntervalH is null). RDA 18 mg applies only to women 19–50; men and women 51+ have an RDA of 8 mg. refDose 30 mg is not a typical product amount per ODS (18 mg or 65 mg) or the SmPC (65 mg per tablet). No source gives an onset or duration for GI symptoms. Dropped: Stoffel 2017 Lancet Haematol (opened, but it says the same as Moretti 2015 on hepcidin and dosing schedule); oral-iron-absorption-test abstracts (Hacibekiroglu 2013, Joosten 1997: they sample only 2–3 h, with no time-course numbers); ODS Iron fact sheet first tried via curl/WebFetch (403 Cloudflare), then opened in a real browser. Also dropped: Kabat-Koperska 2003 oral iron absorption test (opened; no usable abstract).",
+  "longQuotes": []
+}

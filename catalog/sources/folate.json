@@ -1,0 +1,143 @@
+{
+  "id": "folate",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-folate",
+      "title": "Folate – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "Adequate folate supports cell division. Excess supplemental folic acid may obscure recognition of vitamin B12 deficiency."
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "1000 µg"
+        }
+      ]
+    },
+    {
+      "key": "folate-tablets",
+      "title": "Absorption of folic acid from a softgel capsule compared to a standard tablet",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22579722/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "A crossover study measured serum folate over eight hours after oral folic acid in tablets and softgels. The tablet peaked at 1.7 h and the softgel at 3.9 h. This profile uses the tablet."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "1.7 h"
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "folate-tablets"
+      ],
+      "conditions": "Tablet taken with breakfast; used as a proxy when fasting."
+    },
+    "plasma.halfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "measured",
+      "sources": [
+        "ods-folate"
+      ]
+    },
+    "effects.availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets",
+        "ods-folate"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets",
+        "ods-folate"
+      ]
+    },
+    "effects.availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets",
+        "ods-folate"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets",
+        "ods-folate"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "folate-tablets"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Hidden signs of B12 deficiency",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-folate"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

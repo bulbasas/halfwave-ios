@@ -1,0 +1,395 @@
+{
+  "id": "citrulline",
+  "schema": 1,
+  "fetchedAt": "2026-10-24",
+  "sources": [
+    {
+      "key": "moinard-2008-citrudose",
+      "title": "Dose-ranging effects of citrulline administration on plasma amino acids and hormonal patterns in healthy subjects: the Citrudose pharmacokinetic study",
+      "publisher": "British Journal of Nutrition 99(4):855–862 (Moinard et al.)",
+      "year": 2008,
+      "type": "pk-study",
+      "url": "https://www.cambridge.org/core/product/914C4C4EA85887DC2935740ACF8E36DE/core-reader",
+      "doi": "10.1017/s0007114507841110",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~0.7 h (42 min) for 2–10 g pure L-citrulline",
+          "quote": "tmax remained constant at an average of 42 min for the 2, 5 and 10 g loads"
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~0.93 h (56 min) at 15 g",
+          "quote": "shifted to an average 56 min for the 15 g load"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "dose-dependent t½ (numbers only in Table 1 image, not verified)",
+          "quote": "Apparent elimination half-life (t1/2) increased linearly with increasing doses (P < 0·001) for the load range 2–15 g"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "washout: back to baseline within 3–5 h (Discussion: 5–8 h)",
+          "quote": "then decreased to baseline levels within 3–5 h"
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "saturation from 15 g; 10 g suggested as most appropriate (pure citrulline)",
+          "quote": "a 10 g dose should be the most appropriate for use in clinical practice."
+        },
+        {
+          "path": "limits.maxSingle",
+          "topic": "limits",
+          "param": "limits.maxSingle",
+          "value": "no side effects at single loads up to 15 g",
+          "quote": "None of the volunteers suffered nausea or diarrhoea or any other side effect, whatever the dose."
+        }
+      ]
+    },
+    {
+      "key": "schwedhelm-2008-citrulline-pkpd",
+      "title": "Pharmacokinetic and pharmacodynamic properties of oral L-citrulline and L-arginine: impact on nitric oxide metabolism",
+      "publisher": "British Journal of Clinical Pharmacology (Schwedhelm et al.)",
+      "year": 2008,
+      "type": "pk-study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2291275/",
+      "doi": "10.1111/j.1365-2125.2007.02990.x",
+      "supports": [
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "citrulline Tmax 0.7 h at 3 g bid (Table 2b: Cmax, Tmax, Cmin, AUC)",
+          "quote": "Citrulline 3000 bid 864 ± 45*† 0.7 ± 0.1 9 ± 2 1486 ± 78*†"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "arginine lag: plasma arginine Tmax after citrulline 1.4–2.3 h (Table 2a)",
+          "quote": "Citrulline 3000 bid 149 ± 42*† 1.4 ± 0.1 45 ± 5*† 898 ± 67*†"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "half-life could not be calculated",
+          "quote": "Even for corrected data, calculation of half-life was still not possible."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "dose-dependent rise in plasma arginine (0.75–3 g bid)",
+          "quote": "L-Citrulline dose-dependently increased AUC and C(max) of plasma L-arginine concentration"
+        },
+        {
+          "path": "limits.upperPerDay",
+          "topic": "limits",
+          "param": "limits.upperPerDay",
+          "value": "tolerability (up to 3 g bid for 1 week): well tolerated, no related side effects",
+          "quote": "In our healthy study population, l-citrulline supplementation was well tolerated and no related side-effects were observed."
+        }
+      ]
+    },
+    {
+      "key": "gough-2021-cm-review",
+      "title": "A critical review of citrulline malate supplementation and exercise performance",
+      "publisher": "European Journal of Applied Physiology (Gough et al.)",
+      "year": 2021,
+      "type": "review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571142/",
+      "doi": "10.1007/s00421-021-04774-6",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "8 g CM at 2:1 should give 5.3 g citrulline",
+          "quote": "a 2:1 ratio of citrulline:malate has been used"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "products often under-dosed: real ratio ~1.6:1 down to 1.1:1",
+          "quote": "most nutritional companies/suppliers only provided a CM ratio of approximately 1.6:1, with some as low as 1.1:1"
+        },
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "so 8 g CM may deliver 4.2 g instead of 5.3 g citrulline",
+          "quote": "individuals are only ingesting 4.2 g instead of 5.3 g"
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "~1 h after CM",
+          "quote": "peak concentration of citrulline occurred at approximately 1 h"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "timing: take 1 h before exercise",
+          "quote": "the best recommendation at the moment would be 1 h prior to exercise"
+        },
+        {
+          "path": "plasma.halfLifeH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.halfLifeH",
+          "value": "rapid decline 15–30 min after the peak",
+          "quote": "this rapidly declined 15–30 min after the initial peak regardless of the dose ingested"
+        },
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "sideEffect.giDiscomfort",
+          "value": "GI discomfort no different from placebo",
+          "quote": "no differences in GI discomfort between CM supplementation and placebo"
+        }
+      ]
+    },
+    {
+      "key": "varvik-2021-cm-meta",
+      "title": "Acute Effect of Citrulline Malate on Repetition Performance During Strength Training: A Systematic Review and Meta-Analysis",
+      "publisher": "International Journal of Sport Nutrition and Exercise Metabolism (Vårvik et al.)",
+      "year": 2021,
+      "type": "meta-analysis",
+      "url": "https://doi.org/10.1123/ijsnem.2020-0295",
+      "doi": "10.1123/ijsnem.2020-0295",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "6–8 g CM, 40–60 min pre-exercise",
+          "quote": "Supplementing with 6-8 g of CitMal 40-60 min before exercise"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "+3 reps (6.4 %) vs placebo — small effect",
+          "quote": "increased repetitions by 3 ± 5 (6.4 ± 7.9%) compared with placebo (p = .022)"
+        }
+      ]
+    },
+    {
+      "key": "trexler-2019-citrulline-meta",
+      "title": "Acute Effects of Citrulline Supplementation on High-Intensity Strength and Power Performance: A Systematic Review and Meta-Analysis",
+      "publisher": "Sports Medicine (Trexler et al.)",
+      "year": 2019,
+      "type": "meta-analysis",
+      "url": "https://doi.org/10.1007/s40279-019-01091-z",
+      "doi": "10.1007/s40279-019-01091-z",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "pooled SMD 0.20 (95 % CI 0.01–0.39)",
+          "quote": "a small pooled standardized mean difference (SMD; Hedges' G) of 0.20 (95% confidence interval 0.01-0.39)."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "inclusion required ≥ 3 g citrulline and ≥ 30 min before testing",
+          "quote": "provided a citrulline dose of less than 3 g"
+        }
+      ]
+    },
+    {
+      "key": "rhim-2020-citrulline-meta",
+      "title": "Effect of citrulline on post-exercise rating of perceived exertion, muscle soreness, and blood lactate levels: A systematic review and meta-analysis",
+      "publisher": "Journal of Sport and Health Science (Rhim et al.)",
+      "year": 2020,
+      "type": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33308806/",
+      "doi": "10.1016/j.jshs.2020.02.003",
+      "supports": [
+        {
+          "path": "refDose",
+          "topic": "dose",
+          "param": "refDose",
+          "value": "8 g CM most frequent dose; given ≤ 2 h pre-exercise",
+          "quote": "The most frequent dosage used in the studies was 8 g of citrulline malate."
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "time course: lower soreness at 24 h (p = 0.04), not at 48 h (p = 0.25)",
+          "quote": "muscle soreness 24-h and 48-h after post-exercise (n = 7, p = 0.04; n = 6, p = 0.25, respectively)"
+        },
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect range",
+          "value": "time course: no soreness effect at 72 h",
+          "quote": "did not significantly reduce muscle soreness 72-h post-exercise (n = 4, p = 0.62)"
+        }
+      ]
+    },
+    {
+      "key": "ods-exercise",
+      "title": "Dietary Supplements for Exercise and Athletic Performance",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Some participants reported stomach discomfort after citrulline malate."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "refDose": {
+      "class": "editorial",
+      "sources": [
+        "gough-2021-cm-review",
+        "varvik-2021-cm-meta",
+        "rhim-2020-citrulline-meta"
+      ]
+    },
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "moinard-2008-citrudose",
+        "schwedhelm-2008-citrulline-pkpd",
+        "gough-2021-cm-review"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "measured",
+      "sources": [
+        "moinard-2008-citrudose",
+        "schwedhelm-2008-citrulline-pkpd",
+        "gough-2021-cm-review"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "schwedhelm-2008-citrulline-pkpd",
+        "gough-2021-cm-review",
+        "varvik-2021-cm-meta",
+        "trexler-2019-citrulline-meta",
+        "rhim-2020-citrulline-meta"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "schwedhelm-2008-citrulline-pkpd",
+        "gough-2021-cm-review",
+        "varvik-2021-cm-meta",
+        "trexler-2019-citrulline-meta",
+        "rhim-2020-citrulline-meta"
+      ]
+    },
+    "limits.upperPerDay": {
+      "class": "editorial",
+      "sources": []
+    },
+    "limits.maxSingle": {
+      "class": "editorial",
+      "sources": []
+    },
+    "effects.stomach-discomfort.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-exercise"
+      ]
+    },
+    "effects.stomach-discomfort.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-exercise"
+      ]
+    },
+    "effects.response.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "moinard-2008-citrudose",
+        "schwedhelm-2008-citrulline-pkpd"
+      ]
+    },
+    "effects.response.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "moinard-2008-citrudose",
+        "schwedhelm-2008-citrulline-pkpd"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Stomach discomfort",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-exercise"
+    }
+  ],
+  "contradictions": [
+    {
+      "param": "refDose",
+      "catalog": "6 g of 'L-citrulline malate' (unit g, CM)",
+      "source": "The PK sources (Moinard, Schwedhelm) dose pure L-citrulline, while the effect sources dose CM. 8 g CM at 2:1 is 5.3 g citrulline, and real products are often 1.6:1–1.1:1. The wiki must say which compound each number refers to. 6 g CM ≈ 4 g citrulline at 2:1.",
+      "sourceKey": "gough-2021-cm-review",
+      "path": "refDose"
+    },
+    {
+      "param": "plasma.tmaxH",
+      "catalog": 1,
+      "source": "0.7 h (42 min) for 2–10 g pure citrulline (Moinard); 0.7–0.8 h (Schwedhelm). Gough's review says ~1 h after CM, so the gap is minor.",
+      "sourceKey": "moinard-2008-citrudose",
+      "path": "plasma.tmaxH"
+    },
+    {
+      "param": "plasma.halfLifeH",
+      "catalog": 1.1,
+      "source": "No fetched page states a numeric t½. Moinard: t½ rises linearly with dose (2–15 g), values only in a table image. Schwedhelm: t½ could not be calculated. A fixed 1.1 h cannot be verified, and the dose dependence is not modelled.",
+      "sourceKey": "moinard-2008-citrudose",
+      "path": "plasma.halfLifeH"
+    }
+  ],
+  "notes": "Limits: catalog 15 g/day and 10 g single are labelled 'common practice'. Moinard found no side effects at single loads up to 15 g of pure citrulline (≈ 22 g CM at 2:1) and suggests 10 g citrulline as the useful ceiling because of saturation. So the catalog limits (in CM grams) are conservative and not contradicted, but they have no regulator source; none exists. Effect: two meta-analyses find small effects (SMD 0.20; +6.4 % reps). Gough 2021 calls efficacy 'ambiguous'. The catalog note 'arginine/NO effect lags a bit and lasts longer' is supported: plasma arginine Tmax after citrulline is 1.4–2.3 h vs 0.7 h for citrulline (Schwedhelm). Washout: Moinard says baseline in 3–5 h (Discussion says 5–8 h). Gough describes a rapid decline 15–30 min after the peak. No side effects with a time course: none at ≤15 g (Moinard), and GI discomfort no different from placebo (Gough), so sideEffects is empty. Dropped: Europe PMC full-text XML for PMC2291230/PMC2291275 (HTTP 500); PMC2291230 (wrong PMCID / reCAPTCHA); Cambridge article HTML (tables are images only); PMC8398474 Nutrients 2021 review (no PK numbers in the part read); Gonzalez & Trexler 2020 JSCR review (abstract too general to support a parameter).",
+  "longQuotes": []
+}

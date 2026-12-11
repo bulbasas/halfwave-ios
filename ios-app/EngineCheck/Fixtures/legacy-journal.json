@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "id": "demo-preworkout",
+      "name": "Преворкаут",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 скуп (12 г)",
+      "symbol": "bolt.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 200,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "citrulline",
+          "amount": 6,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "beta-alanine",
+          "amount": 3.2,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "l-theanine",
+          "amount": 100,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "l-tyrosine",
+          "amount": 1000,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-pump",
+      "name": "Памп без кофеина",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 скуп (15 г)",
+      "symbol": "flame.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "citrulline",
+          "amount": 8,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "beta-alanine",
+          "amount": 3.2,
+          "unit": "g",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "l-tyrosine",
+          "amount": 1500,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-creatine",
+      "name": "Креатин",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 мерная ложка (5 г)",
+      "symbol": "drop.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "creatine",
+          "amount": 5,
+          "unit": "g",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-espresso",
+      "name": "Двойной эспрессо",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 чашка",
+      "symbol": "cup.and.saucer.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "caffeine",
+          "amount": 120,
+          "unit": "mg",
+          "doseUnknown": false,
+          "beverage": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "demo-multivitamin",
+      "name": "Мультивитамин",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 таблетка",
+      "symbol": "pills.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "vitamin-d3",
+          "amount": 25,
+          "unit": "µg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "vitamin-c",
+          "amount": 250,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "magnesium",
+          "amount": 100,
+          "unit": "mg",
+          "doseUnknown": false
+        },
+        {
+          "ingredientId": "zinc",
+          "amount": 10,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-d3",
+      "name": "Витамин D3 2000 МЕ",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 капсула",
+      "symbol": "sun.max.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "vitamin-d3",
+          "amount": 2000,
+          "unit": "IU",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-ibuprofen",
+      "name": "Ибупрофен 400",
+      "brand": null,
+      "kind": "medicine",
+      "serving": "1 таблетка",
+      "symbol": "cross.case.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "ibuprofen",
+          "amount": 400,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-melatonin",
+      "name": "Мелатонин 1 мг",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 таблетка",
+      "symbol": "moon.zzz.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "melatonin",
+          "amount": 1,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "demo-beet-shot",
+      "name": "Свекольный шот",
+      "brand": null,
+      "kind": "supplement",
+      "serving": "1 шот (70 мл)",
+      "symbol": "drop.fill",
+      "blendTotal": null,
+      "items": [
+        {
+          "ingredientId": "nitrate",
+          "amount": 400,
+          "unit": "mg",
+          "doseUnknown": false
+        }
+      ]
+    },
+    {
+      "id": "health-legacy",
+      "name": "Private nickname",
+      "kind": "medicine",
+      "serving": "1 tablet",
+      "items": [
+        {
+          "ingredientId": "ibuprofen",
+          "amount": 200,
+          "unit": "mg"
+        }
+      ]
+    }
+  ],
+  "intakes": [
+    {
+      "id": "manual",
+      "t": 480000.25,
+      "productId": "demo-espresso",
+      "servings": 0.5,
+      "source": "app",
+      "healthSampleIds": [
+        "written-sample"
+      ]
+    },
+    {
+      "id": "from-health",
+      "t": 480001,
+      "ingredientId": "caffeine",
+      "unit": "mg",
+      "amount": 23,
+      "source": "health",
+      "externalId": "hk-caffeine"
+    },
+    {
+      "id": "from-medications",
+      "t": 480002,
+      "productId": "health-legacy",
+      "servings": 1,
+      "source": "healthMedication",
+      "externalId": "hk-med"
+    }
+  ],
+  "settings": {
+    "medicationMap": {
+      "private nickname": "health-legacy"
+    },
+    "sleepFitDismissed": 0.37
+  },
+  "feedback": [
+    {
+      "id": "note",
+      "t": 480001.5,
+      "ingredientId": "caffeine",
+      "rating": "ok"
+    }
+  ],
+  "overrides": {
+    "caffeine": {
+      "sleepThreshold": 0.31,
+      "plasma.halfLifeH": 5.1
+    }
+  },
+  "ignoredExternalIds": [
+    "ignored-health"
+  ]
+}

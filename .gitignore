@@ -1,0 +1,32 @@
+# Keys and local settings never belong here
+.env
+.env.*
+*.local.*
+*.local
+*.p8
+*.p12
+*.cer
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+keystore.properties
+local.properties
+google-services.json
+*.dump
+.mcp.json
+.claude/
+# Tools
+node_modules/
+*.log
+.DS_Store
+.idea/
+
+# Xcode
+*.xcodeproj
+build/
+.build/
+DerivedData/
+xcuserdata/

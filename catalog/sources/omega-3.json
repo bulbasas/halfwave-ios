@@ -1,0 +1,155 @@
+{
+  "id": "omega-3",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "ods-omega-3",
+      "title": "Omega-3 Fatty Acids – Health Professional Fact Sheet",
+      "publisher": "NIH Office of Dietary Supplements",
+      "type": "factsheet",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "EPA and DHA in supplements can cause an unpleasant taste, heartburn or nausea."
+        }
+      ]
+    },
+    {
+      "key": "katan-membranes",
+      "title": "Kinetics of the incorporation of dietary fatty acids into serum cholesteryl esters, erythrocyte membranes, and adipose tissue",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9374124/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "EPA accumulated in red-cell membranes over months with an incorporation half-time of about four weeks. DHA behaved differently."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "store.washoutHalfLifeDays": {
+      "class": "fitted",
+      "sources": [
+        "katan-membranes"
+      ]
+    },
+    "store.absorptionHalfLifeH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "katan-membranes"
+      ]
+    },
+    "effects.membrane-incorporation.curve.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "katan-membranes"
+      ]
+    },
+    "effect.from": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "katan-membranes"
+      ]
+    },
+    "effects.membrane-incorporation.curve.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "katan-membranes"
+      ]
+    },
+    "effect.to": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "katan-membranes"
+      ]
+    },
+    "effects.aftertaste.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "effects.aftertaste.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "ods-omega-3"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Unpleasant aftertaste",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-omega-3"
+    },
+    {
+      "name": "Atrial fibrillation with prolonged high intake",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "ods-omega-3"
+    }
+  ],
+  "contradictions": [],
+  "notes": "The linear intake index borrows its time scale from red-cell EPA incorporation. Washout symmetry and smoothing are approximations. The separate short pulse marks oral digestive exposure only.",
+  "longQuotes": []
+}

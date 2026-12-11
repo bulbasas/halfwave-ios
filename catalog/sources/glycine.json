@@ -1,0 +1,154 @@
+{
+  "id": "glycine",
+  "schema": 1,
+  "fetchedAt": "2026-11-18",
+  "sources": [
+    {
+      "key": "oral-glycine",
+      "title": "Therapeutic trial with glycine in myoclonus",
+      "publisher": "PubMed",
+      "type": "pk-study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3057352/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "A 1 g oral dose produced a plasma peak at 30 minutes and concentrations approached baseline after 90 minutes."
+        },
+        {
+          "path": "plasma.tmaxH",
+          "topic": "pharmacokinetics",
+          "param": "plasma.tmaxH",
+          "value": "0.5 h"
+        }
+      ]
+    },
+    {
+      "key": "glycine-sleep",
+      "title": "The effects of glycine on subjective daytime performance in partially sleep-restricted healthy volunteers",
+      "publisher": "PubMed",
+      "type": "rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22529837/",
+      "supports": [
+        {
+          "path": null,
+          "topic": "effect",
+          "param": "effect",
+          "value": "In a small study, bedtime glycine during sleep restriction reduced next-day fatigue."
+        }
+      ]
+    },
+    {
+      "key": "glycine-tolerance",
+      "title": "Assessment of Acute Adverse Events of Glycine Ingestion at a High Dose in Human Volunteers",
+      "publisher": "Seikatsu Eisei",
+      "type": "pk-study",
+      "url": "https://www.jstage.jst.go.jp/article/seikatsueisei/50/1/50_1_27/_article/-char/en",
+      "supports": [
+        {
+          "path": null,
+          "topic": "side-effects",
+          "param": "side-effects",
+          "value": "Digestive symptoms were reported after 9 g of glycine."
+        }
+      ]
+    }
+  ],
+  "citations": {
+    "plasma.tmaxH": {
+      "class": "measured",
+      "sources": [
+        "oral-glycine"
+      ]
+    },
+    "plasma.halfLifeH": {
+      "class": "fitted",
+      "sources": [
+        "oral-glycine"
+      ]
+    },
+    "plasma.lagH": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "refDose": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "effects.availability.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "effect.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "effects.availability.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "effect.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "effects.gi-upset.curve.ec50": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "glycine-tolerance"
+      ]
+    },
+    "effects.gi-upset.curve.hill": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "glycine-tolerance"
+      ]
+    },
+    "plasma.food.tmaxMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    },
+    "plasma.food.fMultiplier": {
+      "class": "editorial",
+      "sources": [],
+      "basis": [
+        "oral-glycine"
+      ]
+    }
+  },
+  "sideEffects": [
+    {
+      "name": "Digestive discomfort",
+      "doseFrom": null,
+      "onset": null,
+      "duration": null,
+      "sourceKey": "glycine-tolerance"
+    }
+  ],
+  "contradictions": [],
+  "notes": "",
+  "longQuotes": []
+}

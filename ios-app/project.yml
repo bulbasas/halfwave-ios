@@ -25,7 +25,7 @@ targets:
     platform: iOS
     sources:
       - path: Dosewave
-        excludes: [Resources/effect-guide.json, Resources/ingredients.json, Resources/products.sample.json, PrivacyInfo.xcprivacy]
+        excludes: [Resources/effect-guide.json, Resources/ingredients.json, Resources/products.sample.json, Resources/publication.lock.json, PrivacyInfo.xcprivacy]
       - path: Dosewave/PrivacyInfo.xcprivacy
         buildPhase: resources
       - path: Shared
@@ -120,6 +120,8 @@ targets:
       - path: ../catalog/products.sample.json
         buildPhase: resources
       - path: ../catalog/effect-guide.json
+        buildPhase: resources
+      - path: ../catalog/publication.lock.json
         buildPhase: resources
       - path: ../catalog/sources
         buildPhase: resources

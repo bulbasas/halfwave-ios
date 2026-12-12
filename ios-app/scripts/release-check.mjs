@@ -32,7 +32,7 @@ for (const file of ['Dosewave', 'Shared', 'DosewaveWidgets'].flatMap(dir => file
 }
 assert.deepEqual(callSites, ['Button("Refresh library") { Task { await model.refreshLibrary(force: true) } }']);
 assert.deepEqual(transports, [['Dosewave/App/AppModel.swift', 'send'], ['Dosewave/App/AppModel.swift', 'fetch']]);
-for (const name of ['effect-guide', 'ingredients', 'products.sample']) {
+for (const name of ['effect-guide', 'ingredients', 'products.sample', 'publication.lock']) {
   assert.deepEqual(readFileSync(join(root, 'Dosewave/Resources/' + name + '.json')),
     readFileSync(join(root, '../catalog/' + name + '.json')), 'Update the SwiftPM resource for ' + name);
 }

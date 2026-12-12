@@ -97,8 +97,12 @@ struct SettingsView: View {
                     Link("Support", destination: AppLanguage.current.url(for: .support))
                     Link("Delete web account", destination: AppLanguage.deleteWebAccount)
                 } footer: {
-                    Text("Halfwave draws approximate curves from population averages. It is not a medical device and does not replace a doctor. Take medicines strictly as the label or your prescription says.")
-                        .font(.subheadline).foregroundStyle(Theme.muted)
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Halfwave draws approximate curves from population averages. It is not a medical device and does not replace a doctor. Take medicines strictly as the label or your prescription says.")
+                        // Same version and hash as the wiki footer, so "which catalog do I have" can be checked.
+                        if let line = model.library.catalogLine { Text(line).accessibilityIdentifier("settings.catalog") }
+                    }
+                    .font(.subheadline).foregroundStyle(Theme.muted)
                 }
                 .listRowBackground(Theme.bg2)
             }

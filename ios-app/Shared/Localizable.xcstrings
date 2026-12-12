@@ -625,6 +625,23 @@
         }
       }
     },
+    "Catalogue %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каталог %@"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Katalogas %@"
+          }
+        }
+      }
+    },
     "Check the composition against the label.": {
       "extractionState": "manual",
       "localizations": {
@@ -4663,6 +4680,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tipas nežinomas"
+          }
+        }
+      }
+    },
+    "Update the app to get the newest catalogue.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновите приложение, чтобы получить новый каталог."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atnaujinkite programėlę, kad gautumėte naujausią katalogą."
           }
         }
       }

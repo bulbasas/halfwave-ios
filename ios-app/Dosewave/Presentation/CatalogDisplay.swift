@@ -43,3 +43,14 @@ extension Product {
     var displayName: String { names?.display ?? name }
     var displayServing: String { servings?.display ?? serving }
 }
+
+extension Library {
+    /// "v2 · 1f8f8ff8": the catalog this device computes with, as the wiki footer and the web app show it.
+    var catalogLabel: String? {
+        guard let version else { return nil }
+        return "v\(version)" + (catalogHash.map { " · " + String($0.prefix(8)) } ?? "")
+    }
+
+    /// "Catalogue v2 · 1f8f8ff8" in the interface language (docs/catalog-source.md).
+    var catalogLine: String? { catalogLabel.map { JournalFormat.text("Catalogue %@", $0) } }
+}

@@ -27,10 +27,38 @@ struct Library {
     var effectGuide: EffectGuide?
     var version: Int?
     var generatedAt: String?
+    /// SHA-256 of the catalog publication this library carries (docs/catalog-source.md); the wiki footer shows the same.
+    var catalogHash: String?
+}
+
+/// The catalog publication contract shared with engine/src/publication.js (docs/catalog-source.md).
+enum CatalogPublication {
+    /// The highest `minModel` this build computes correctly. Raise it only together with the Swift port of a new model
+    /// level (engine MODEL_LEVEL); engine/test/publication.test.js keeps the bundled catalog within it.
+    static let modelLevel = 1
+
+    static func isHash(_ value: String) -> Bool {
+        value.utf8.count == 64 && value.utf8.allSatisfy { (48...57).contains($0) || (97...102).contains($0) }
+    }
+
+    /// True for a schema 2 response whose catalogue needs a newer model than this build computes.
+    static func needsNewerApp(_ data: Data) -> Bool {
+        struct Probe: Decodable { var schema: Int?; var minModel: Int? }
+        guard let probe = try? JSONDecoder().decode(Probe.self, from: data), probe.schema == 2 else { return false }
+        return (probe.minModel ?? 1) > modelLevel
+    }
+}
+
+/// catalog/publication.lock.json: version and content hash of the catalog bundled with this build.
+struct CatalogIdentity: Decodable, Equatable {
+    var version: Int
+    var hash: String
+    var publishedAt: String?
+    var minModel: Int?
 }
 
 extension Library: Decodable {
-    private enum Keys: String, CodingKey { case generatedAt, schema, ingredients, products, pendingIngredients, effectGuide, catalogVersion, effectGuideVersion, referenceIngredients }
+    private enum Keys: String, CodingKey { case generatedAt, schema, ingredients, products, pendingIngredients, effectGuide, catalogVersion, effectGuideVersion, referenceIngredients, minModel, catalogHash }
 
     /// A versioned publication is installed atomically.
     init(from decoder: Decoder) throws {
@@ -38,6 +66,12 @@ extension Library: Decodable {
         generatedAt = try c.decodeIfPresent(String.self, forKey: .generatedAt)
         let schema = try c.decodeIfPresent(Int.self, forKey: .schema) ?? 1
         if schema == 2 {
+            // A catalog that needs a newer model is never adopted: the cached or bundled one stays.
+            let minModel = try c.decodeIfPresent(Int.self, forKey: .minModel) ?? 1
+            guard minModel >= 1, minModel <= CatalogPublication.modelLevel else {
+                throw DecodingError.dataCorruptedError(forKey: .minModel, in: c, debugDescription: "The catalog needs a newer app")
+            }
+            catalogHash = try c.decodeIfPresent(String.self, forKey: .catalogHash).flatMap { CatalogPublication.isHash($0) ? $0 : nil }
             let guide = try c.decode(EffectGuide.self, forKey: .effectGuide)
             let revision = try c.decode(Int.self, forKey: .catalogVersion)
             let guideRevision = try c.decode(Int.self, forKey: .effectGuideVersion)
@@ -137,11 +171,14 @@ extension Library {
 }
 
 extension Library {
-    enum FetchError: Error { case unavailable }
+    enum FetchError: Error { case unavailable, newerModel }
 
     static func fetch(request: (Int) async throws -> (Int, Data)) async throws -> (Library, Data) {
         for schema in [2, 1] {
             let (status, bytes) = try await request(schema)
+            // A catalogue this build cannot compute ends the refresh: the schema 1 rows of that same catalogue would
+            // otherwise join the installed one.
+            if status == 200, schema == 2, CatalogPublication.needsNewerApp(bytes) { throw FetchError.newerModel }
             if status == 200, let library = try? JSONDecoder().decode(Library.self, from: bytes),
                (library.version != nil) == (schema == 2) { return (library, bytes) }
             guard schema == 2, [200, 400, 404, 406, 422].contains(status) else { throw FetchError.unavailable }
@@ -177,6 +214,10 @@ struct PublicationCache {
         let current = base()
         if let revision = decoded.version {
             guard revision >= (current.version ?? 0) else { return load() }
+            // One version is one content (docs/catalog-source.md): another catalogue under the installed version is a
+            // mistaken deploy, so the installed one stays. The same hash with new scans is an ordinary refresh.
+            if revision == current.version, let installed = current.catalogHash, let offered = decoded.catalogHash,
+               installed != offered { return load() }
             try data.write(to: publicationURL, options: .atomic)
             do { try FileManager.default.removeItem(at: url) }
             catch let error as CocoaError where error.code == .fileNoSuchFile { }

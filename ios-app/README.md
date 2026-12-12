@@ -2,7 +2,7 @@
 
 The XcodeGen project builds the iOS 17+ app, its WidgetKit/ActivityKit extension, unit tests and UI tests. The Foundation package in `EngineCheck` replays the shared engine vectors and exercises journal storage, recovery, import, notifications and presentation.
 
-Xcode bundles the offline library directly from `catalog/`. After changing `ingredients.json`, `products.sample.json` or `effect-guide.json`, copy the updated file to `ios-app/Dosewave/Resources/` for SwiftPM. Both builds use the same loader. EngineCheck compares the decoded IDs with the repository and `release-check.mjs` checks the copies byte for byte.
+Xcode bundles the offline library directly from `catalog/`. After changing `ingredients.json`, `products.sample.json` or `effect-guide.json`, raise the catalogue version and run `node engine/scripts/publication.mjs --lock`: it writes `catalog/publication.lock.json` and copies the four files to `ios-app/Dosewave/Resources/` for SwiftPM (docs/catalog-source.md). Both builds use the same loader. EngineCheck compares the decoded IDs with the repository and `release-check.mjs` checks the copies byte for byte.
 
 ## First build on a Mac
 

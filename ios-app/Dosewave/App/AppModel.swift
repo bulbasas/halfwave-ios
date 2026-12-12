@@ -123,8 +123,14 @@ final class AppModel {
         if let running = libraryFetch { return await running.value }
         if !force, let last = libraryUpdatedAt, Date().timeIntervalSince(last) < 6 * 3600 { return }
         let task = Task {
-            guard let (_, data) = try? await LibraryClient.fetch(using: libraryTransport),
-                  let fresh = try? libraryCache.install(data) else {
+            let fresh: Library
+            do {
+                let (_, data) = try await LibraryClient.fetch(using: libraryTransport)
+                fresh = try libraryCache.install(data)
+            } catch Library.FetchError.newerModel {
+                saveError = String(localized: "Update the app to get the newest catalogue.")
+                return
+            } catch {
                 saveError = String(localized: "The library is unavailable right now. Try again later.")
                 return
             }

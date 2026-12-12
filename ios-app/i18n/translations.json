@@ -137,6 +137,10 @@
   "ru": "Капсула",
   "lt": "Kapsulė"
  },
+ "Catalogue %@": {
+  "ru": "Каталог %@",
+  "lt": "Katalogas %@"
+ },
  "Check the composition against the label.": {
   "ru": "Сверьте состав с этикеткой.",
   "lt": "Patikrinkite sudėtį pagal etiketę."
@@ -952,6 +956,10 @@
  "The library is unavailable right now. Try again later.": {
   "ru": "Библиотека временно недоступна. Попробуйте позже.",
   "lt": "Biblioteka šiuo metu nepasiekiama. Bandykite vėliau."
+ },
+ "Update the app to get the newest catalogue.": {
+  "ru": "Обновите приложение, чтобы получить новый каталог.",
+  "lt": "Atnaujinkite programėlę, kad gautumėte naujausią katalogą."
  },
  "The photo is too large.": {
   "ru": "Фото слишком большое.",

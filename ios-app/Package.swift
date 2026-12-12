@@ -9,6 +9,7 @@ let package = Package(
     targets: [.target(name: "Dosewave", path: "Dosewave",
                       exclude: ["App", "Health", "Notifications", "Resources/Assets.xcassets", "UI", "InfoPlist.xcstrings", "PrivacyInfo.xcprivacy"],
                       sources: ["Engine", "Presentation"], resources: [.copy("Resources/effect-guide.json"),
-                        .copy("Resources/ingredients.json"), .copy("Resources/products.sample.json")],
+                        .copy("Resources/ingredients.json"), .copy("Resources/products.sample.json"),
+                        .copy("Resources/publication.lock.json")],
                       swiftSettings: [.define("ENGINE_CHECK")])]
 )

@@ -425,7 +425,7 @@ final class JournalSyncTests: XCTestCase {
         XCTAssertEqual(phone.journal, journal)
         XCTAssertTrue(server.pushes.isEmpty)
 
-        let combined = await phone.engine(server).run(token: "t", combine: true)
+        let combined = await phone.engine(server).run(token: "t", choice: .combine)
         XCTAssertEqual(combined, .synced)
         XCTAssertEqual(Set(phone.journal.intakes.map(\.id)), ["i-phone", "i-web"])
         XCTAssertNotNil(server.rows["intake/i-phone"])
@@ -478,6 +478,247 @@ final class JournalSyncTests: XCTestCase {
         let deleted = await phone.engine(server).run(token: "t")
         XCTAssertEqual(deleted, .deleted)
         XCTAssertNil(phone.saved)
+    }
+
+    @MainActor func testTheWebsClearMarkersStay() async throws {
+        let server = Server()
+        server.put("product", "p-1", try JSONValue(encoding: coffee))
+        server.put("intake", "i-1", try json(#"""
+            {"id":"i-1","t":490001,"productId":"p-1","servings":1,"source":"app","productOriginAtLog":"manual",
+             "productOriginConfirmed":true,"items":null,"displayNameAtLog":null,"servingLabelAtLog":null}
+            """#))
+        let phone = Phone()
+        _ = await phone.engine(server).run(token: "t")
+        // "Composition unknown": no doses here either, and never frozen from the product.
+        let pulled = try XCTUnwrap(phone.journal.intakes.first)
+        XCTAssertEqual(pulled.items, [])
+        XCTAssertTrue(IntakeReader([], phone.journal.products).read(pulled).isEmpty)
+        XCTAssertEqual(phone.saved?.unfrozen, ["i-1"])
+
+        let stronger = try json(#"[{"ingredientId":"caffeine","amount":120,"unit":"mg"}]"#)
+        server.edit("product/p-1") { $0["items"] = stronger }
+        let rev = server.rows["intake/i-1"]?.rev
+        _ = await phone.engine(server).run(token: "t")
+        _ = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(phone.journal.products.first?.items.first?.amount, 120)
+        XCTAssertEqual(phone.journal.intakes.first?.items, [])
+        XCTAssertEqual(server.rows["intake/i-1"]?.rev, rev)
+        XCTAssertTrue(server.pushes.isEmpty)
+
+        // Only the time is edited here: the editor fills name and serving from the product, the clears stay.
+        let data = JournalData(state: phone.journal, ingredients: [], catalog: [], guide: nil)
+        var draft = EntryDraft(editing: try XCTUnwrap(phone.journal.intakes.first), data: data)
+        draft.date = draft.date.addingTimeInterval(-1800)
+        phone.journal.intakes[0] = try XCTUnwrap(draft.entry(now: Date()))
+        _ = await phone.engine(server).run(token: "t")
+        var sent = try XCTUnwrap(server.rows["intake/i-1"]).data
+        XCTAssertEqual(sent["t"], .number(490_000.5))
+        for field in SyncMapping.snapshotFields { XCTAssertEqual(sent[field], JSONValue.null, field) }
+
+        // A composition entered here is sent.
+        phone.journal.intakes[0].items = [ProductItem(ingredientId: "caffeine", amount: 60, unit: "mg")]
+        _ = await phone.engine(server).run(token: "t")
+        sent = try XCTUnwrap(server.rows["intake/i-1"]).data
+        XCTAssertEqual(sent["items"], try json(#"[{"ingredientId":"caffeine","amount":60,"unit":"mg"}]"#))
+        XCTAssertEqual(sent["displayNameAtLog"], JSONValue.null)
+    }
+
+    @MainActor func testDoubtedSnapshotsFollowTheProduct() async throws {
+        let server = Server()
+        server.put("product", "p-1", try JSONValue(encoding: coffee))
+        server.put("intake", "i-2", try json(#"""
+            {"id":"i-2","t":490002,"productId":"p-1","servings":1,"source":"app","productOriginAtLog":"manual",
+             "productOriginAssumed":true,"productVersionUncertain":true}
+            """#))
+        server.put("intake", "i-3", try json(#"""
+            {"id":"i-3","t":490003,"productId":"p-1","servings":1,"source":"app","productOriginAtLog":"manual",
+             "productOriginConfirmed":true}
+            """#))
+        server.put("intake", "i-4", try json(#"""
+            {"id":"i-4","t":490004,"productId":"p-1","servings":1,"source":"app","productOriginAtLog":"manual",
+             "productOriginConfirmed":true,"displayNameAtLog":"Old espresso"}
+            """#))
+        let phone = Phone()
+        _ = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(phone.saved?.intakes, ["i-2", "i-3", "i-4"])
+        // What AppModel's product edits leave to the product too.
+        XCTAssertEqual(phone.saved?.unfrozen, ["i-2", "i-4"])
+
+        let stronger = try json(#"[{"ingredientId":"caffeine","amount":120,"unit":"mg"}]"#)
+        server.edit("product/p-1") { $0["items"] = stronger }
+        _ = await phone.engine(server).run(token: "t")
+        _ = await phone.engine(server).run(token: "t")
+        // As on the web: a doubted version and an entry logged under another name follow the product.
+        let intakes = Dictionary(uniqueKeysWithValues: phone.journal.intakes.map { ($0.id, $0) })
+        XCTAssertNil(intakes["i-2"]?.items)
+        XCTAssertNil(intakes["i-4"]?.items)
+        XCTAssertEqual(intakes["i-4"]?.displayNameAtLog, "Old espresso")
+        XCTAssertEqual(intakes["i-3"]?.items, coffee.items)
+        XCTAssertNil(server.rows["intake/i-2"]?.data["items"])
+        XCTAssertNil(server.rows["intake/i-4"]?.data["items"])
+        XCTAssertEqual(server.rows["intake/i-3"]?.data["items"], try JSONValue(encoding: coffee.items))
+        XCTAssertEqual(server.pushes.flatMap { batch in batch.compactMap { $0["id"] } }, [.string("i-3")])
+    }
+
+    @MainActor func testLocalMigrationsLeaveSyncedIntakesAlone() async throws {
+        var journal = AppState()
+        journal.products = [coffee]
+        var synced = intake("i-1", 490_001)
+        synced.kindAtLog = .supplement
+        journal.intakes = [synced]
+        let server = Server()
+        let phone = Phone(journal)
+        _ = await phone.engine(server).run(token: "t")
+
+        // This iPhone links the product to a Health medication; an entry is logged; the app starts again.
+        phone.journal.settings.medicationMap["morning pill"] = "p-1"
+        var added = intake("i-2", 490_002)
+        added.kindAtLog = .supplement
+        phone.journal.intakes.append(added)
+        var unsynced = phone.journal
+        unsynced.preserveOrigins(ingredients: [])
+        XCTAssertEqual(unsynced.intakes.map(\.kindAtLog), [.medicine, .medicine])
+        phone.journal.preserveOrigins(ingredients: [], keeping: try XCTUnwrap(phone.saved).intakes)
+        XCTAssertEqual(phone.journal.intakes.map(\.kindAtLog), [.supplement, .medicine])
+
+        _ = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(server.pushes.last?.compactMap { $0["id"] }, [.string("i-2")])
+        XCTAssertEqual(server.rows["intake/i-1"]?.data["kindAtLog"], .string("supplement"))
+    }
+
+    @MainActor func testAReplacementThatDidNotHappenKeepsTheAgreement() async throws {
+        var journal = AppState()
+        journal.products = [coffee]
+        journal.intakes = [intake("i-1", 490_001), intake("i-2", 490_002)]
+        let server = Server()
+        let phone = Phone(journal)
+        let engine = phone.engine(server)
+        _ = await engine.run(token: "t")
+
+        // A deletion and an edit not sent yet, then a file import whose save fails.
+        phone.journal.intakes.removeAll { $0.id == "i-1" }
+        phone.journal.intakes[0].servings = 2
+        let agreed = engine.forgetJournal()
+        XCTAssertNil(phone.saved?.records["intake/i-2"]?.agreed)
+        engine.keep(agreed)
+        let outcome = await engine.run(token: "t")
+        XCTAssertEqual(outcome, .synced)
+        XCTAssertEqual(server.rows["intake/i-1"]?.deleted, true)
+        XCTAssertEqual(server.rows["intake/i-2"]?.data["servings"], .number(2))
+
+        // The same while signed out: the stored agreement is put back.
+        phone.journal.intakes.removeAll()
+        let stored = try XCTUnwrap(JournalSync.forgetJournal(in: phone.store))
+        XCTAssertNil(phone.saved?.records["intake/i-2"]?.agreed)
+        XCTAssertTrue(phone.store.save(stored))
+        _ = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(server.rows["intake/i-2"]?.deleted, true)
+    }
+
+    @MainActor func testAnotherAccountIsAlwaysAskedAndCanReplaceTheJournal() async throws {
+        var journal = AppState()
+        journal.products = [coffee]
+        journal.manualWorkouts = [Workout(startH: 490_010, durationH: 0.5)]
+        var fromHealth = Intake(id: "i-hk", t: 490_002, ingredientId: "caffeine", amount: 50)
+        fromHealth.source = .health
+        fromHealth.externalId = "hk-1"
+        journal.intakes = [fromHealth]
+        let first = Server()
+        let phone = Phone(journal)
+        _ = await phone.engine(first).run(token: "t")
+        XCTAssertEqual(first.pushes.count, 1)
+
+        // Another account: asked, though this iPhone shares no intakes.
+        let second = Server()
+        second.put("intake", "i-9", try json(#"{"id":"i-9","t":490009,"ingredientId":"caffeine","amount":50,"source":"app"}"#))
+        let asked = await phone.engine(second, account: "a-2").run(token: "t")
+        XCTAssertEqual(asked, .needsChoice)
+        XCTAssertEqual(phone.journal, journal)
+
+        let replaced = await phone.engine(second, account: "a-2").run(token: "t", choice: .replace)
+        XCTAssertEqual(replaced, .synced)
+        XCTAssertEqual(Set(phone.journal.intakes.map(\.id)), ["i-hk", "i-9"])
+        XCTAssertTrue(phone.journal.products.isEmpty)
+        XCTAssertTrue(phone.journal.manualWorkouts.isEmpty)
+        XCTAssertEqual(phone.saved?.conflicts, [])
+        XCTAssertTrue(second.pushes.isEmpty)
+        XCTAssertFalse(first.rows.values.contains { $0.deleted })
+
+        // Back to the first account: asked again, and replaced without a change in either account.
+        let back = await phone.engine(first).run(token: "t")
+        XCTAssertEqual(back, .needsChoice)
+        let again = await phone.engine(first).run(token: "t", choice: .replace)
+        XCTAssertEqual(again, .synced)
+        XCTAssertEqual(Set(phone.journal.intakes.map(\.id)), ["i-hk"])
+        XCTAssertEqual(phone.journal.products, [coffee])
+        XCTAssertEqual(phone.journal.manualWorkouts, [Workout(startH: 490_010, durationH: 0.5)])
+        XCTAssertEqual(first.pushes.count, 1)
+        XCTAssertTrue(second.pushes.isEmpty)
+        XCTAssertFalse(second.rows.values.contains { $0.deleted })
+    }
+
+    @MainActor func testEditsOfDifferentFieldsOnBothSidesAreCombined() async throws {
+        var journal = AppState()
+        journal.products = [coffee]
+        journal.intakes = [intake("i-1", 490_001)]
+        let server = Server()
+        let phone = Phone(journal)
+        _ = await phone.engine(server).run(token: "t")
+
+        // Offline here the time changes, on the web the amount.
+        server.edit("intake/i-1") { $0["servings"] = .number(3) }
+        phone.journal.intakes[0].t = 490_000.5
+        let engine = phone.engine(server)
+        let outcome = await engine.run(token: "t")
+        XCTAssertEqual(outcome, .synced)
+        XCTAssertEqual(phone.journal.intakes.first?.t, 490_000.5)
+        XCTAssertEqual(phone.journal.intakes.first?.servings, 3)
+        XCTAssertEqual(server.rows["intake/i-1"]?.data["t"], .number(490_000.5))
+        XCTAssertEqual(server.rows["intake/i-1"]?.data["servings"], .number(3))
+        XCTAssertEqual(server.rows["intake/i-1"]?.data["productOriginAtLog"], .string("manual"))
+        XCTAssertEqual(engine.conflictsInLastRun, 0)
+        XCTAssertEqual(phone.saved?.conflicts, [])
+        XCTAssertEqual(phone.saved?.outbox, [])
+    }
+
+    @MainActor func testItemsMergeByIngredientAndDecoderDefaultsStayHere() async throws {
+        let server = Server()
+        server.put("product", "p-1", try JSONValue(encoding: coffee))
+        server.put("intake", "i-1", try json(#"""
+            {"id":"i-1","t":490001,"productId":"p-1","servings":1,"source":"app","productOriginAtLog":"manual",
+             "productOriginConfirmed":true,"items":[{"ingredientId":"caffeine","amount":80,"unit":"mg","future":"x"}]}
+            """#))
+        server.put("custom_ingredient", "c-1", try json(#"""
+            {"id":"c-1","name":{"en":"Tea"},"kind":"supplement","unit":"mg","color":"#888888","custom":true,"webOnly":1}
+            """#))
+        let phone = Phone()
+        _ = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(phone.journal.customIngredients.first?.journalOnly, true)
+
+        // As the entry editor saves an amount: every item also gets doseUnknown.
+        phone.journal.intakes[0].items?[0].amount = 60
+        phone.journal.intakes[0].items?[0].doseUnknown = false
+        phone.journal.customIngredients[0].name.en = "Green tea"
+        _ = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(server.rows["intake/i-1"]?.data["items"],
+                       try json(#"[{"ingredientId":"caffeine","amount":60,"unit":"mg","doseUnknown":false,"future":"x"}]"#))
+        let ingredient = try XCTUnwrap(server.rows["custom_ingredient/c-1"]).data
+        XCTAssertEqual(ingredient["name"], try json(#"{"en":"Green tea"}"#))
+        XCTAssertEqual(ingredient["webOnly"], .number(1))
+        for field in ["journalOnly", "refDose", "effect", "aliases", "roles", "limits"] { XCTAssertNil(ingredient[field], field) }
+    }
+
+    @MainActor func testAJournalSyncCannotReadIsLeftAsItIs() async throws {
+        let server = Server()
+        server.put("product", "p-1", try JSONValue(encoding: coffee))
+        var journal = AppState()
+        journal.intakes = [intake("i-1", 490_001, servings: .infinity)]
+        let phone = Phone(journal)
+        let outcome = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(outcome, .failed)
+        XCTAssertEqual(phone.journal, journal)
+        XCTAssertNil(phone.saved)
+        XCTAssertTrue(server.pushes.isEmpty)
     }
 }
 #endif

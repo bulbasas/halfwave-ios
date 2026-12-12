@@ -40,10 +40,20 @@ struct AccountSection: View {
             Text("Syncing…").foregroundStyle(.secondary)
         case .synced(let date):
             LabeledContent("Last synced", value: date.formatted(date: .abbreviated, time: .shortened))
-        case .choice:
-            Text("This iPhone and your account both have journal entries. Combine them? Entries that differ keep the account version.")
-                .font(.subheadline)
-            Button("Combine") { Task { await service.syncNow(combine: true) } }
+        case .choice(let otherAccount):
+            if otherAccount {
+                Text("This iPhone's journal was last synced with another account. Combine it with this account, or replace it with this account's journal?")
+                    .font(.subheadline)
+            } else {
+                Text("This iPhone and your account both have journal entries. Combine them? Entries that differ keep the account version.")
+                    .font(.subheadline)
+            }
+            Button("Combine") { Task { await service.syncNow(choice: .combine) } }
+            if otherAccount {
+                Button("Replace the journal on this iPhone with the account's", role: .destructive) {
+                    Task { await service.syncNow(choice: .replace) }
+                }
+            }
         case .failed(let reason):
             Text(reason).font(.subheadline).foregroundStyle(Theme.amber)
         }

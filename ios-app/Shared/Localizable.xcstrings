@@ -3480,6 +3480,22 @@
         }
       }
     },
+    "Replace the journal on this iPhone with the account's": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заменить журнал на этом iPhone журналом из аккаунта"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakeisti šio „iPhone“ žurnalą paskyros žurnalu"
+          }
+        }
+      }
+    },
     "Restore previous saved version": {
       "extractionState": "manual",
       "localizations": {
@@ -4450,6 +4466,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Žurnalo įrašų yra ir šiame „iPhone“, ir jūsų paskyroje. Sujungti juos? Jei įrašai skiriasi, paliekama paskyros versija."
+          }
+        }
+      }
+    },
+    "This iPhone's journal was last synced with another account. Combine it with this account, or replace it with this account's journal?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнал на этом iPhone в последний раз синхронизировался с другим аккаунтом. Объединить его с этим аккаунтом или заменить журналом из этого аккаунта?"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šio „iPhone“ žurnalas paskutinį kartą buvo sinchronizuotas su kita paskyra. Sujungti jį su šia paskyra ar pakeisti šios paskyros žurnalu?"
           }
         }
       }

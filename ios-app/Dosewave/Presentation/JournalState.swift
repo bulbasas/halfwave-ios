@@ -178,8 +178,9 @@ extension AppState {
         intakes.removeAll { ids.contains($0.id) }
     }
 
-    /// Legacy snapshots kept the amounts but did not always keep the product's classification.
-    mutating func preserveOrigins(ingredients: [Ingredient]) {
+    /// Legacy snapshots kept the amounts but did not always keep the product's classification. `synced`: intakes the
+    /// account has a copy of, left as the account has them (sync would send the change; the web keeps its own kind).
+    mutating func preserveOrigins(ingredients: [Ingredient], keeping synced: Set<String> = []) {
         let byID = Dictionary(products.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         let policy = MedicinePolicy(ingredients, products: products, medicationProducts: Set(settings.medicationMap.values))
         for i in intakes.indices {
@@ -190,7 +191,7 @@ extension AppState {
                 intakes[i].kindAtLog = .medicine
                 continue
             }
-            guard let id = intakes[i].productId, let product = byID[id] else { continue }
+            guard !synced.contains(intakes[i].id), let id = intakes[i].productId, let product = byID[id] else { continue }
             let kind = policy.recordedKind(of: product)
             if intakes[i].kindAtLog == nil || kind == .medicine { intakes[i].kindAtLog = kind }
         }

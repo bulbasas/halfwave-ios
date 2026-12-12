@@ -3,6 +3,8 @@
 # Needs, from the GitHub environment "testflight": APPLE_TEAM_ID; ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (an App Store Connect API key, role App
 # Manager is enough); DIST_P12_PATH, DIST_P12_PASSWORD, DIST_CERT_ID (the certificate "Apple Distribution" with its private key, and its id).
 # WHAT_TO_TEST is optional.
+# ACCOUNTS=1 makes the build with accounts and sync (flag ACCOUNT_SYNC, right Sign in with Apple) as version ACCOUNTS_VERSION:
+# for the owner's own testing, never the one sent to App Review while accounts are not announced there.
 min_fastlane_version("2.228.0")
 opt_out_usage
 skip_docs
@@ -30,6 +32,12 @@ platform :ios do
     end
 
     sh("xcodegen", "generate", "--spec", "../project.yml")
+    accounts = ENV["ACCOUNTS"] == "1"
+    if accounts
+      # The right exists only in this build: the App ID must have Sign in with Apple switched on, or the profile refuses it.
+      sh("/usr/libexec/PlistBuddy", "-c", "Add :com.apple.developer.applesignin array", "-c",
+         "Add :com.apple.developer.applesignin:0 string Default", "../Dosewave/Dosewave.entitlements")
+    end
     TARGETS.each do |target, id|
       update_code_signing_settings(
         path: "Dosewave.xcodeproj", targets: [target], team_id: team, bundle_identifier: id,
@@ -41,7 +49,8 @@ platform :ios do
     build_app(
       project: "Dosewave.xcodeproj", scheme: "Dosewave", configuration: "Release",
       output_directory: "build/testflight", output_name: "Halfwave.ipa",
-      xcargs: "CURRENT_PROJECT_VERSION=#{build}",
+      xcargs: "CURRENT_PROJECT_VERSION=#{build}" + (accounts ?
+        " MARKETING_VERSION=#{ENV.fetch("ACCOUNTS_VERSION")} 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) ACCOUNT_SYNC'" : ""),
       export_method: "app-store",
       export_options: { signingStyle: "manual", provisioningProfiles: profiles, manageAppVersionAndBuildNumber: false },
     )
@@ -56,6 +65,11 @@ platform :ios do
       for r in com.apple.developer.healthkit #{GROUP}; do
         [[ $rights == *$r* ]] || { echo "the app is signed without $r"; exit 1; }
       done
+      # The account code and its right are in the build with accounts and in no other.
+      has_code=no; grep -q "api/auth/exchange" "$app/Dosewave" && has_code=yes
+      has_right=no; [[ $rights == *com.apple.developer.applesignin* ]] && has_right=yes
+      [[ $has_code == #{accounts ? "yes" : "no"} && $has_right == #{accounts ? "yes" : "no"} ]] ||
+        { echo "accounts: code $has_code, right $has_right, expected #{accounts ? "yes" : "no"}"; exit 1; }
       [[ $(codesign -d --entitlements - --xml "$app/PlugIns/DosewaveWidgets.appex") == *#{GROUP}* ]] || { echo "the widgets have no App Group"; exit 1; }
     CHECK
     notes = ENV["WHAT_TO_TEST"].to_s.strip

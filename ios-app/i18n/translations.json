@@ -1208,5 +1208,13 @@
  "Combine": {
   "ru": "Объединить",
   "lt": "Sujungti"
+ },
+ "This iPhone's journal was last synced with another account. Combine it with this account, or replace it with this account's journal?": {
+  "ru": "Журнал на этом iPhone в последний раз синхронизировался с другим аккаунтом. Объединить его с этим аккаунтом или заменить журналом из этого аккаунта?",
+  "lt": "Šio „iPhone“ žurnalas paskutinį kartą buvo sinchronizuotas su kita paskyra. Sujungti jį su šia paskyra ar pakeisti šios paskyros žurnalu?"
+ },
+ "Replace the journal on this iPhone with the account's": {
+  "ru": "Заменить журнал на этом iPhone журналом из аккаунта",
+  "lt": "Pakeisti šio „iPhone“ žurnalą paskyros žurnalu"
  }
 }

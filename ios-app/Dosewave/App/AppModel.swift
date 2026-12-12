@@ -45,6 +45,10 @@ final class AppModel {
             where url == Persistence.file || url == storage.backup || url.lastPathComponent.hasPrefix("dosewave-state.unreadable-") {
                 try? fm.removeItem(at: url)
             }
+            #if ACCOUNT_SYNC
+            // With a session still in the Keychain, the old agreement would turn the fresh journal into deletions.
+            AccountService.eraseSync()
+            #endif
             LibraryCache.reset()
         }
         #endif
@@ -70,7 +74,8 @@ final class AppModel {
         }
         recovery = nil
         restored.migrateLegacyLabels(from: BundledData.sampleProducts())
-        restored.preserveOrigins(ingredients: library.ingredients + BundledDataPolicy.ingredients + restored.customIngredients)
+        restored.preserveOrigins(ingredients: library.ingredients + BundledDataPolicy.ingredients + restored.customIngredients,
+                                 keeping: Self.syncedIntakes)
         state = restored
         recomputeIngredients()
         syncProductTranslations()
@@ -81,20 +86,32 @@ final class AppModel {
 
     func startNewJournal() {
         #if ACCOUNT_SYNC
-        AccountService.journalWillBeReplaced()
+        let agreed = AccountService.journalWillBeReplaced()
         #endif
         do { install(.ready(try storage.startNew())) }
-        catch { retryLoad(); saveError = String(localized: "Could not restore the journal.") }
+        catch {
+            #if ACCOUNT_SYNC
+            AccountService.journalKept(agreed)
+            #endif
+            retryLoad()
+            saveError = String(localized: "Could not restore the journal.")
+        }
     }
 
     func retryLoad() { install(storage.load()) }
 
     func recover(previous: Bool) {
         #if ACCOUNT_SYNC
-        AccountService.journalWillBeReplaced()
+        let agreed = AccountService.journalWillBeReplaced()
         #endif
         do { install(.ready(try storage.recover(previous: previous))) }
-        catch { retryLoad(); saveError = String(localized: "Could not restore the journal.") }
+        catch {
+            #if ACCOUNT_SYNC
+            AccountService.journalKept(agreed)
+            #endif
+            retryLoad()
+            saveError = String(localized: "Could not restore the journal.")
+        }
     }
 
     // MARK: - Library
@@ -260,15 +277,20 @@ final class AppModel {
     }
 
     func restore(_ restored: AppState) {
-        #if ACCOUNT_SYNC
-        AccountService.journalWillBeReplaced()
-        #endif
         var next = restored
         // Pending Health operations belong to the installation that queued them.
         next.nutrientWrites = [:]
         next.migrateLegacyLabels(from: BundledData.sampleProducts())
-        next.preserveOrigins(ingredients: catalog + BundledDataPolicy.ingredients + next.customIngredients)
-        if commit(next) {
+        next.preserveOrigins(ingredients: catalog + BundledDataPolicy.ingredients + next.customIngredients, keeping: Self.syncedIntakes)
+        #if ACCOUNT_SYNC
+        // Sync combines a replaced journal with the account; one that stays as it is keeps what sync agreed.
+        let agreed = next == state ? nil : AccountService.journalWillBeReplaced()
+        let saved = commit(next)
+        if !saved { AccountService.journalKept(agreed) }
+        #else
+        let saved = commit(next)
+        #endif
+        if saved {
             invalidateHealth()
             afterChange()
             undoIDs.removeAll()
@@ -363,8 +385,10 @@ final class AppModel {
         }
     }
 
-    private static func preserveComposition(_ product: Product, in state: inout AppState) {
-        for i in state.intakes.indices where state.intakes[i].productId == product.id && state.intakes[i].items == nil {
+    /// `kept`: synced intakes whose composition the account leaves to the product (JournalSync.swift).
+    private static func preserveComposition(_ product: Product, in state: inout AppState, keeping kept: Set<String>) {
+        for i in state.intakes.indices where state.intakes[i].productId == product.id && state.intakes[i].items == nil
+            && !kept.contains(state.intakes[i].id) {
             if state.intakes[i].drink == nil {
                 state.intakes[i].freeze(product, name: product.displayName, serving: product.displayServing)
             } else {
@@ -373,21 +397,41 @@ final class AppModel {
         }
     }
 
+    /// Intakes the account has a copy of: local migrations leave them as the account has them. None without accounts.
+    private static var syncedIntakes: Set<String> {
+        #if ACCOUNT_SYNC
+        return AccountService.syncedIntakes()
+        #else
+        return []
+        #endif
+    }
+
+    /// Synced intakes a product edit here does not freeze. None without accounts.
+    private static var unfrozenIntakes: Set<String> {
+        #if ACCOUNT_SYNC
+        return AccountService.unfrozenIntakes()
+        #else
+        return []
+        #endif
+    }
+
     func upsertProduct(_ p: Product, pending: [PendingIngredient] = []) {
+        let kept = Self.unfrozenIntakes
         update { s in
             let ids = Set(p.items.map(\.ingredientId))
             for ingredient in pending where ids.contains(ingredient.id) { s.pendingNames[ingredient.id] = ingredient.name }
             if let i = s.products.firstIndex(where: { $0.id == p.id }) {
                 let previous = s.products[i]
-                Self.preserveComposition(previous, in: &s)
+                Self.preserveComposition(previous, in: &s, keeping: kept)
                 s.products[i] = p
             } else { s.products.append(p) }
         }
     }
 
     func deleteProduct(_ id: String) {
+        let kept = Self.unfrozenIntakes
         update { s in
-            if let p = s.products.first(where: { $0.id == id }) { Self.preserveComposition(p, in: &s) }
+            if let p = s.products.first(where: { $0.id == id }) { Self.preserveComposition(p, in: &s, keeping: kept) }
             s.products.removeAll { $0.id == id }
             // A Health medication mapped to it becomes unmapped again (automatic matching may pick it up anew).
             let removedKeys = s.settings.medicationMap.filter { $0.value == id }.map(\.key)

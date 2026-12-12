@@ -9,6 +9,13 @@ on:
       notes:
         description: "What to test (testers see it)"
         default: ""
+      accounts:
+        description: "Build with accounts and sync (owner's testing only, not for App Review)"
+        type: boolean
+        default: false
+      accounts_version:
+        description: "Version of the build with accounts (kept apart from the App Store version)"
+        default: "1.1"
   push:
     tags: ["ios-v*"]
 
@@ -72,6 +79,8 @@ jobs:
           DIST_P12_PASSWORD: ${{ secrets.DIST_P12_PASSWORD }}
           DIST_P12_PATH: ${{ runner.temp }}/asc/dist.p12
           WHAT_TO_TEST: ${{ inputs.notes }}
+          ACCOUNTS: ${{ inputs.accounts && '1' || '0' }}
+          ACCOUNTS_VERSION: ${{ inputs.accounts_version }}
           FASTLANE_SKIP_UPDATE_CHECK: "1"
           LC_ALL: en_US.UTF-8
         run: |

@@ -11,7 +11,9 @@ import UIKit
 @MainActor @Observable
 final class AccountService {
     enum SyncStatus: Equatable {
-        case off, syncing, synced(Date), choice
+        case off, syncing, synced(Date)
+        /// The first-sign-in question; `otherAccount`: this iPhone's journal was last synced with another account.
+        case choice(otherAccount: Bool)
         case failed(String)
     }
 
@@ -123,13 +125,13 @@ final class AccountService {
         }
     }
 
-    /// Syncs now: after sign-in, on foreground and after changes. `combine` answers the first-sign-in question.
-    func syncNow(combine: Bool = false) async {
+    /// Syncs now: after sign-in, on foreground and after changes. `choice` answers the first-sign-in question.
+    func syncNow(choice: JournalSync.Choice? = nil) async {
         guard let model, session != nil else { return }
         if syncing { again = true; return }
         syncing = true
         defer { syncing = false }
-        var combine = combine
+        var choice = choice
         repeat {
             again = false
             if account == nil { await refresh() }
@@ -138,23 +140,40 @@ final class AccountService {
             guard model.recovery == nil else { return }
             let engine = syncEngine(for: account.id, model: model)
             sync = .syncing
-            let outcome = await engine.run(token: current.token, combine: combine)
-            combine = false
+            let outcome = await engine.run(token: current.token, choice: choice)
+            choice = nil
             guard session == current, self.engine === engine else { return }
             show(outcome, of: engine)
         } while again
     }
 
     /// AppModel calls this before it replaces the journal (file import, new journal, backup copy): sync then combines
-    /// the new journal with the account instead of deleting what it lacks.
-    static func journalWillBeReplaced() {
+    /// the new journal with the account instead of deleting what it lacks. The answer goes to `journalKept` when the
+    /// journal is not replaced after all.
+    static func journalWillBeReplaced() -> SyncState? {
         guard let service = SyncFile.service, let engine = service.engine else {
-            JournalSync.forgetJournal(in: SyncFile.store)
-            return
+            return JournalSync.forgetJournal(in: SyncFile.store)
         }
-        engine.forgetJournal()
         if service.syncing { service.again = true }
+        return engine.forgetJournal()
     }
+
+    /// The journal was not replaced after all (its save failed): what sync had agreed holds again.
+    static func journalKept(_ previous: SyncState?) {
+        guard let previous else { return }
+        if let engine = SyncFile.service?.engine { engine.keep(previous) } else { _ = SyncFile.store.save(previous) }
+    }
+
+    /// What AppModel's local migrations leave alone: intakes the account has a copy of.
+    static func syncedIntakes() -> Set<String> { storedSync()?.intakes ?? [] }
+
+    /// What AppModel's product edits do not freeze: intakes whose composition the account leaves to the product.
+    static func unfrozenIntakes() -> Set<String> { storedSync()?.unfrozen ?? [] }
+
+    /// UI tests start from a fresh install: what sync agreed goes with the journal they delete.
+    static func eraseSync() { SyncFile.store.erase() }
+
+    private static func storedSync() -> SyncState? { SyncFile.service?.engine?.state ?? SyncFile.store.load() }
 
     private func syncEngine(for id: String, model: AppModel) -> JournalSync {
         if let engine, engine.account == id { return engine }
@@ -175,7 +194,7 @@ final class AccountService {
     private func show(_ outcome: JournalSync.Outcome, of engine: JournalSync) {
         switch outcome {
         case .synced: sync = .synced(engine.state.lastSync ?? Date())
-        case .needsChoice: sync = .choice
+        case .needsChoice: sync = .choice(otherAccount: engine.state.askFirst)
         case .offline: sync = .failed(String(localized: "Not synced: no connection."))
         case .rateLimited: sync = .failed(String(localized: "Too many changes today. Sync continues tomorrow."))
         case .failed: sync = .failed(String(localized: "Not synced. Try again later."))

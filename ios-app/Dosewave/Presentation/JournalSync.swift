@@ -37,18 +37,29 @@ import FoundationNetworking
 //
 // A RUN: [no epoch: download every page, then one commit] → [after an epoch change: the reconcile pull] → push
 // (≤ 200 mutations and ≤ 1 MiB a request, what a record refers to first; 413 halves the request, a single mutation
-// is then held) → pull from the cursor. 401, 403 account_deleted (or 410), 429 and offline stop the run; nothing local
-// is lost. The app runs it after sign-in, on foreground and 2 s after a local change.
+// is then held) → pull from the cursor [→ push and pull once more when changes were combined]. 401, 403
+// account_deleted (or 410), 429, offline and a journal that cannot be encoded stop the run; nothing local is lost. The
+// app runs it after sign-in, on foreground and 2 s after a local change.
 //
 // MERGE AND CONFLICTS, as the web app:
-//   - An update sends the server copy with the fields this app knows replaced, so unknown fields survive. An intake
-//     field cleared here is sent as null (the server keeps omitted extension fields of the same intake); after a
-//     product or ingredient change the intake is sent whole, as the server then stores it.
-//   - Conflict (another device changed the record first): the account version wins; the local version is kept in
-//     `conflicts`. A conflict whose record equals the local one is adopted. A conflict with record null (the server
-//     lost the record) is sent again as new. Rejected: held until the record changes here again.
-//   - A pulled record replaces the local one; a local change not sent yet loses against it (kept in `conflicts`).
-//     While a change of the record is in flight, the pulled copy waits for its result.
+//   - An update sends the server copy with the fields this app knows replaced, so unknown fields survive, also inside
+//     the elements of a list of the same ingredients (`items`). A field the server lacks is written only when it
+//     changed here, so decoder defaults stay here. An intake field cleared here is sent as null (the server keeps
+//     omitted extension fields of the same intake); after a product or ingredient change the intake is sent whole, as
+//     the server then stores it.
+//   - The web's clear marker stays: a product intake with `items: null` ("composition unknown") reads here as an empty
+//     composition (no doses, never frozen), and a null `items`, `displayNameAtLog` or `servingLabelAtLog` is not
+//     filled in from the product by an edit here. A composition entered here is sent.
+//   - A pulled product change freezes the intakes that have no composition with the old one, as editing a product
+//     here does, except synced intakes the web would not fill either (appstate.ts canFillSnapshot, by the account's
+//     copies): `items` null, `productVersionUncertain`, origin "unknown", or a saved name that is not the product's
+//     (`SyncState.unfrozen`, which AppModel's product edits skip too).
+//   - Conflict (another device changed the record first, or a pulled record meets a change here not sent yet): when
+//     both sides changed different top-level fields of the version agreed before, they are combined and the result is
+//     sent in the same run. Otherwise the account version wins; the local version is kept in `conflicts`. A conflict
+//     whose record equals the local one is adopted. A conflict with record null (the server lost the record) is sent
+//     again as new. Rejected: held until the record changes here again. While a change of the record is in flight, a
+//     pulled copy waits for its result.
 //   - 409 epoch_changed (the server restored a backup): start again from 0 with the old revs remembered. A restored
 //     copy not newer than what this iPhone had agreed with is replaced by the local version; records the server lost
 //     are sent again as new (base_rev null); nothing is deleted for being missing.
@@ -56,7 +67,10 @@ import FoundationNetworking
 //     copy): no deletions are derived. Records on both sides that differ keep the account version (the local one goes
 //     to `conflicts`), records only here are uploaded, records only in the account are downloaded. On first sign-in
 //     the person is asked first when both this iPhone and the account have intakes, like the web's "move guest
-//     records" panel.
+//     records" panel. A journal last synced with another account is always asked about when it has shared records:
+//     combine, or replace them with the account's (what goes is neither sent nor deleted in either account).
+//   - A replacement that does not happen after all (the save fails, or the journal stays the same) puts the agreement
+//     from before back. Local migrations (AppState.preserveOrigins) leave intakes the account has a copy of alone.
 //
 // NOT IN V1: settings and observations, reminders, pending names, Health data, choosing "mine" for a conflict,
 // atomic groups (operation_id), sync in the background.
@@ -231,6 +245,26 @@ struct SyncState: Codable, Equatable {
             }
         }
     }
+
+    private static let intakePrefix = SyncKind.intake.rawValue + "/"
+
+    /// Intakes the account has a copy of: local migrations leave them as the account has them.
+    var intakes: Set<String> {
+        Set(records.keys.filter { $0.hasPrefix(Self.intakePrefix) }.map { String($0.dropFirst(Self.intakePrefix.count)) })
+    }
+
+    /// Synced intakes whose composition is never frozen here (`SyncMapping.unfreezable`, with the account's product).
+    var unfrozen: Set<String> {
+        Set(records.compactMap { record -> String? in
+            guard record.key.hasPrefix(Self.intakePrefix), !record.value.deleted else { return nil }
+            var product: JSONValue?
+            if case .string(let id)? = record.value.data["productId"] {
+                product = records[SyncKind.product.rawValue + "/" + id].flatMap { $0.deleted ? nil : $0.data }
+            }
+            guard SyncMapping.unfreezable(record.value.data, product: product) else { return nil }
+            return String(record.key.dropFirst(Self.intakePrefix.count))
+        })
+    }
 }
 
 /// Where the sync state lives: a file next to the journal in the app, memory in tests.
@@ -293,6 +327,8 @@ enum SyncMapping {
     /// Intake fields the server replaces by value; it keeps the others when they are omitted.
     static let legacyIntakeFields: Set<String> = ["id", "t", "productId", "ingredientId", "servings", "food", "amount", "unit",
                                                   "source", "externalId"]
+    /// Intake fields whose null is the web's persistent clear marker (docs: intake field mask).
+    static let snapshotFields = ["items", "displayNameAtLog", "servingLabelAtLog"]
     static let maxMutations = 200
     static let maxBytes = 1_048_576
 
@@ -379,7 +415,9 @@ enum SyncMapping {
         case .intake:
             // The web marks intakes logged with a Health product: they stay out, as Health intakes do here.
             guard data["healthProductAtLog"] != JSONValue.bool(true), data["productOriginAtLog"] != JSONValue.string("health"),
-                  let value = data.decode(Intake.self), value.id == id, shares(value), valid(value) else { return nil }
+                  var value = data.decode(Intake.self), value.id == id, shares(value), valid(value) else { return nil }
+            // "Composition unknown" on the web (model.ts forEngine): no doses, and not the product's composition.
+            if data["items"] == JSONValue.null, value.productId != nil { value.items = [] }
             return try? JSONValue(encoding: projected(value))
         case .feedback:
             guard let value = data.decode(FeedbackEvent.self), value.id == id else { return nil }
@@ -397,16 +435,17 @@ enum SyncMapping {
     }
 
     /// Puts a readable record into the journal (nil removes it). Returns the intakes whose composition was frozen
-    /// because their product changed, as editing a product here does.
+    /// because their product changed, as editing a product here does; `unfrozen` intakes are left to the product.
     @discardableResult
-    static func apply(_ kind: SyncKind, id: String, _ value: JSONValue?, to journal: inout AppState) -> [String] {
+    static func apply(_ kind: SyncKind, id: String, _ value: JSONValue?, to journal: inout AppState,
+                      unfrozen: Set<String> = []) -> [String] {
         switch kind {
         case .customIngredient:
             put(value, into: &journal.customIngredients) { $0.id == id }
         case .product:
             guard value == nil || value?.decode(Product.self) != nil else { return [] }
             var frozen: [String] = []
-            if let old = journal.products.first(where: { $0.id == id }) { frozen = freeze(old, in: &journal) }
+            if let old = journal.products.first(where: { $0.id == id }) { frozen = freeze(old, in: &journal, unfrozen: unfrozen) }
             put(value, into: &journal.products) { $0.id == id }
             return frozen
         case .ingredientOverride:
@@ -457,10 +496,12 @@ enum SyncMapping {
         if let i = list.firstIndex(where: match) { list[i] = new } else { list.append(new) }
     }
 
-    /// Past intakes keep the composition they were logged with when their product changes (AppModel does the same).
-    private static func freeze(_ product: Product, in journal: inout AppState) -> [String] {
+    /// Past intakes keep the composition they were logged with when their product changes (AppModel does the same),
+    /// unless the web would not fill it in either (`unfrozen`).
+    private static func freeze(_ product: Product, in journal: inout AppState, unfrozen: Set<String>) -> [String] {
         var frozen: [String] = []
-        for i in journal.intakes.indices where journal.intakes[i].productId == product.id && journal.intakes[i].items == nil {
+        for i in journal.intakes.indices where journal.intakes[i].productId == product.id && journal.intakes[i].items == nil
+            && !unfrozen.contains(journal.intakes[i].id) {
             if journal.intakes[i].drink == nil {
                 journal.intakes[i].freeze(product, name: product.displayName, serving: product.displayServing)
             } else {
@@ -471,16 +512,60 @@ enum SyncMapping {
         return frozen
     }
 
+    /// The account's copy of an intake marks its composition unknown (items null), doubts the product version or its
+    /// origin, or was logged under a name that is not the account's `product` (health.ts matchesSavedName), so the web
+    /// never fills it from the product (appstate.ts canFillSnapshot): it is not frozen here either.
+    static func unfreezable(_ data: JSONValue, product: JSONValue?) -> Bool {
+        if data["items"] == JSONValue.null || data["productVersionUncertain"] == JSONValue.bool(true)
+            || data["productOriginAtLog"] == JSONValue.string("unknown") { return true }
+        guard case .string(let logged)? = data["displayNameAtLog"], !folded(logged).isEmpty, let product else { return false }
+        let names: [JSONValue?] = [product["name"], product["names"]?["en"], product["names"]?["ru"], product["names"]?["lt"]]
+        return !names.contains { name in
+            guard case .string(let saved)? = name else { return false }
+            return folded(saved) == folded(logged)
+        }
+    }
+
+    private static func folded(_ name: String) -> String { name.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }
+
     /// Three-way: `raw` is the server copy, `base` the same copy as this app reads it, `mine` the local record.
     /// Fields this app does not know stay as the server has them; the fields it knows follow `mine`.
     static func merge(_ raw: JSONValue, base: JSONValue, mine: JSONValue) -> JSONValue {
         if mine == base { return raw }
+        if case .array(let rs) = raw, case .array(let bs) = base, case .array(let ms) = mine, rs.count == ms.count,
+           bs.count == ms.count, ms.indices.allSatisfy({ sameItem(rs[$0], bs[$0], ms[$0]) }) {
+            // The same ingredients in the same order (`items`): element by element, so their unknown fields survive.
+            return .array(ms.indices.map { merge(rs[$0], base: bs[$0], mine: ms[$0]) })
+        }
         guard case .object(let r) = raw, case .object(let b) = base, case .object(let m) = mine else { return mine }
         var out = r
         for (key, value) in m {
-            if let rv = r[key], let bv = b[key] { out[key] = merge(rv, base: bv, mine: value) } else { out[key] = value }
+            if let rv = r[key], let bv = b[key] {
+                out[key] = merge(rv, base: bv, mine: value)
+            } else if b[key] != value {
+                // Not on the server: written only when changed here, so decoder defaults are not uploaded.
+                out[key] = value
+            }
         }
         for key in b.keys where m[key] == nil { out[key] = nil }
+        return .object(out)
+    }
+
+    private static func sameItem(_ raw: JSONValue, _ base: JSONValue, _ mine: JSONValue) -> Bool {
+        guard case .string(let id)? = raw["ingredientId"] else { return false }
+        return base["ingredientId"] == JSONValue.string(id) && mine["ingredientId"] == JSONValue.string(id)
+    }
+
+    /// Both sides changed a record since `base`, the version agreed before (all three as this app reads them): the
+    /// account version with the fields changed here, when no top-level field changed differently on both sides.
+    /// nil = they overlap, or an intake changed its identity.
+    static func combine(_ kind: SyncKind, base: JSONValue, mine: JSONValue, theirs: JSONValue) -> JSONValue? {
+        guard case .object(let b) = base, case .object(let m) = mine, case .object(var out) = theirs else { return nil }
+        if kind == .intake, !sameIntake(base, mine) || !sameIntake(base, theirs) { return nil }
+        for key in Set(b.keys).union(m.keys) where m[key] != b[key] {
+            guard out[key] == b[key] || out[key] == m[key] else { return nil }
+            out[key] = m[key]
+        }
         return .object(out)
     }
 
@@ -499,6 +584,10 @@ enum SyncMapping {
                   case .object(let now) = mine else { return merged }
             if sameIntake(server.data, merged) {
                 for field in was.keys where now[field] == nil && !legacyIntakeFields.contains(field) { out[field] = JSONValue.null }
+                // The web's clear marker stays where this iPhone had nothing: what it has there came from the product.
+                for field in snapshotFields where server.data[field] == JSONValue.null && was[field] == nil {
+                    out[field] = JSONValue.null
+                }
             } else {
                 attest(&out)
             }
@@ -616,11 +705,17 @@ final class JournalSync {
 
     enum Outcome: Equatable { case synced, needsChoice, offline, signedOut, deleted, rateLimited, failed }
 
+    /// The answer to `needsChoice`: combine this iPhone's journal with the account, or (a journal last synced with
+    /// another account) replace what it shares with the account's.
+    enum Choice { case combine, replace }
+
     let account: String
     private(set) var state: SyncState
     /// Local versions replaced by account versions in the last run.
     private(set) var conflictsInLastRun = 0
     var held: Int { state.outbox.filter { $0.held != nil }.count }
+    /// Changes here combined with newer account versions in this run: sent before it ends.
+    private var merges = 0
 
     private let store: SyncStore
     private let host: Host
@@ -640,18 +735,19 @@ final class JournalSync {
         if let saved, saved.account == account { state = saved } else { state = SyncState(account: account, askFirst: saved != nil) }
     }
 
-    /// One sync. `combine` is the answer to `needsChoice`: combine this iPhone's journal with the account.
-    func run(token: String, combine: Bool = false) async -> Outcome {
+    /// One sync. `choice` is the answer to `needsChoice`.
+    func run(token: String, choice: Choice? = nil) async -> Outcome {
         guard !running, !closed else { return .failed }
         running = true
         defer { running = false }
         conflictsInLastRun = 0
+        merges = 0
         let started = generation
         do {
             for attempt in 1...3 {
                 do {
                     if state.epoch == nil {
-                        let downloaded = try await downloadAll(token: token, combine: combine, started: started)
+                        let downloaded = try await downloadAll(token: token, choice: choice, started: started)
                         if !downloaded { return .needsChoice }
                     }
                     if state.previous != nil { try await pull(token: token, started: started) }
@@ -659,6 +755,12 @@ final class JournalSync {
                     var limited = false
                     do { try await push(token: token, started: started) } catch SyncFailure.rateLimited { limited = true }
                     try await pull(token: token, started: started)
+                    if merges > 0, !limited {
+                        // Changes combined with newer account versions go out now, not at the next run.
+                        merges = 0
+                        do { try await push(token: token, started: started) } catch SyncFailure.rateLimited { limited = true }
+                        try await pull(token: token, started: started)
+                    }
                     var done = state
                     done.lastSync = Date()
                     try save(done)
@@ -681,18 +783,33 @@ final class JournalSync {
         }
     }
 
-    /// The journal was replaced (file import, new journal, backup copy): the next run combines instead of deleting.
-    func forgetJournal() {
+    /// The journal is about to be replaced (file import, new journal, backup copy): the next run combines instead of
+    /// deleting. Forgotten before the replacement, so an app that stops in between never derives deletions. Returns the
+    /// agreement from before, for `keep`.
+    @discardableResult
+    func forgetJournal() -> SyncState {
+        let previous = state
         generation += 1
         state.forgetJournal()
         if !closed, !store.save(state) { store.erase() }
+        return previous
     }
 
-    /// The same for a stored state while no engine runs (signed out).
-    static func forgetJournal(in store: SyncStore) {
-        guard var saved = store.load() else { return }
-        saved.forgetJournal()
-        if !store.save(saved) { store.erase() }
+    /// The journal was not replaced after all: the agreement from before `forgetJournal` holds again. Not saved = the
+    /// forgotten one stays, which is safe.
+    func keep(_ previous: SyncState) {
+        guard previous.account == account, !closed, store.save(previous) else { return }
+        state = previous
+    }
+
+    /// The same for a stored state while no engine runs (signed out). Returns the state from before.
+    @discardableResult
+    static func forgetJournal(in store: SyncStore) -> SyncState? {
+        guard let saved = store.load() else { return nil }
+        var forgotten = saved
+        forgotten.forgetJournal()
+        if !store.save(forgotten) { store.erase() }
+        return saved
     }
 
     /// Signed out or deleted: a run in flight keeps nothing more.
@@ -704,7 +821,7 @@ final class JournalSync {
     // MARK: - Steps
 
     /// The first download: every page, then one commit, so the journal is combined with the whole account at once.
-    private func downloadAll(token: String, combine: Bool, started: Int) async throws -> Bool {
+    private func downloadAll(token: String, choice: Choice?, started: Int) async throws -> Bool {
         var epoch: String?
         var since = 0
         var records: [SyncRecord] = []
@@ -723,16 +840,37 @@ final class JournalSync {
         }
         guard let journal = host.journal() else { throw SyncFailure.journal }
         var work = Work(state, journal)
-        if !combine, work.sharesIntakes() {
+        if choice == nil {
+            let mine = try work.records()
+            let intake = SyncKind.intake.rawValue + "/"
             let accountIntakes = records.contains {
                 $0.kind == SyncKind.intake.rawValue && !$0.deleted && SyncMapping.known(.intake, id: $0.id, $0.data) != nil
             }
-            if accountIntakes || state.askFirst { return false }
+            // Another account's journal is never combined unasked; a first sign-in asks when both sides have intakes.
+            let ask = state.askFirst ? !mine.isEmpty : (accountIntakes && mine.keys.contains { $0.hasPrefix(intake) })
+            if ask { return false }
         }
         work.state.epoch = epoch
         work.state.cursor = since
         work.state.askFirst = false
-        for record in records { Self.take(record, in: &work) }
+        if choice == .replace {
+            // The account's journal replaces what this iPhone shares: what the account lacks goes, and is sent nowhere.
+            let live = Set(records.filter { !$0.deleted }.compactMap { record -> String? in
+                SyncKind(rawValue: record.kind).map { SyncMapping.key($0, record.id) }
+            })
+            let mine = try work.records()
+            for key in mine.keys where !live.contains(key) {
+                guard let ref = SyncMapping.split(key) else { continue }
+                try work.apply(ref.kind, id: ref.id, nil)
+            }
+        }
+        let conflicts = work.state.conflicts
+        for record in records { try Self.take(record, in: &work) }
+        if choice == .replace {
+            // Chosen, not lost: nothing to report.
+            work.state.conflicts = conflicts
+            work.conflicts = 0
+        }
         try commit(work, over: journal)
         return true
     }
@@ -746,7 +884,7 @@ final class JournalSync {
             guard page.epoch == epoch else { throw SyncFailure.epochChanged(page.epoch) }
             guard let journal = host.journal() else { throw SyncFailure.journal }
             var work = Work(state, journal)
-            for record in page.records { Self.take(record, in: &work) }
+            for record in page.records { try Self.take(record, in: &work) }
             work.state.cursor = max(since, page.next)
             // Records the restored server no longer has are sent again as new by the next push.
             if !page.more { work.state.previous = nil }
@@ -815,7 +953,7 @@ final class JournalSync {
                 work.state.outbox.remove(at: i)
                 if let server, server.rev > rev {
                     // Changed again on the server after this change: the newer version comes here.
-                    Self.take(Self.record(ref, server), kind: ref.kind, in: &work, before: sent.local)
+                    try Self.take(Self.record(ref, server), kind: ref.kind, in: &work, before: sent.local)
                 } else {
                     work.state.records[sent.key] = SyncState.Shadow(rev: rev, deleted: sent.data == nil,
                                                                     data: SyncMapping.stored(sent, kind: ref.kind, over: server),
@@ -825,7 +963,7 @@ final class JournalSync {
                 if let record = result.record {
                     guard record.kind == ref.kind.rawValue, record.id == ref.id else { continue }
                     work.state.outbox.remove(at: i)
-                    Self.take(record, kind: ref.kind, in: &work, before: Self.agreement(server))
+                    try Self.take(record, kind: ref.kind, in: &work, before: Self.agreement(server), base: server)
                 } else {
                     // The server lost the record: the next push sends it as new.
                     work.state.outbox.remove(at: i)
@@ -835,7 +973,7 @@ final class JournalSync {
                 if let server, server.agreed == nil {
                     // A newer server version is waiting for this result: it wins.
                     work.state.outbox.remove(at: i)
-                    Self.take(Self.record(ref, server), kind: ref.kind, in: &work, before: nil)
+                    try Self.take(Self.record(ref, server), kind: ref.kind, in: &work, before: nil)
                 } else {
                     work.state.outbox[i].held = result.error ?? "invalid"
                     work.state.outbox[i].sent = false
@@ -856,7 +994,7 @@ final class JournalSync {
         let queued = Set(state.outbox.map(\.key))
         for key in open where !queued.contains(key) {
             guard let server = work.state.records[key], let ref = SyncMapping.split(key) else { continue }
-            Self.take(Self.record(ref, server), kind: ref.kind, in: &work, before: nil)
+            try Self.take(Self.record(ref, server), kind: ref.kind, in: &work, before: nil)
         }
         try commit(work, over: journal)
     }
@@ -880,7 +1018,7 @@ final class JournalSync {
     // MARK: - Records
 
     /// A pulled record.
-    private static func take(_ record: SyncRecord, in work: inout Work) {
+    private static func take(_ record: SyncRecord, in work: inout Work) throws {
         guard let kind = SyncKind(rawValue: record.kind) else { return } // unknown kinds stay on the server only
         let key = SyncMapping.key(kind, record.id)
         if let server = work.state.records[key], server.rev >= record.rev { return } // an echo of this iPhone's push
@@ -901,14 +1039,17 @@ final class JournalSync {
             }
             work.state.outbox.remove(at: i)
         }
-        take(record, kind: kind, in: &work, before: agreement(prior))
+        try take(record, kind: kind, in: &work, before: agreement(prior), base: prior)
     }
 
     /// Puts a server record in place. `before` is what this iPhone had agreed with (nil = not known): a local version
-    /// that differs from it was changed here, and is kept in `conflicts` when the account version replaces it.
-    private static func take(_ record: SyncRecord, kind: SyncKind, in work: inout Work, before: String?) {
+    /// that differs from it was changed here. Combined with the account version when `base`, the server copy agreed
+    /// as `before`, shows that the two changed different fields (the next push sends it); otherwise kept in
+    /// `conflicts` when the account version replaces it.
+    private static func take(_ record: SyncRecord, kind: SyncKind, in work: inout Work, before: String?,
+                             base: SyncState.Shadow? = nil) throws {
         let key = SyncMapping.key(kind, record.id)
-        let mine = work.local(key)
+        let mine = try work.local(key)
         let now = mine?.fingerprint ?? "-"
         let known = record.deleted ? nil : SyncMapping.known(kind, id: record.id, record.data)
         guard record.deleted || known != nil else {
@@ -920,10 +1061,23 @@ final class JournalSync {
         let target = SyncMapping.target(kind, known)
         if now != target {
             let changedHere = before.map { now != $0 } ?? (now != "-")
-            if changedHere { work.lose(key, mine) }
-            work.apply(kind, id: record.id, known)
+            if changedHere, let both = combined(kind, id: record.id, base: base, agreed: before, mine: mine, theirs: known) {
+                try work.apply(kind, id: record.id, both)
+                if both != known { work.merged += 1 }
+            } else {
+                if changedHere { work.lose(key, mine) }
+                try work.apply(kind, id: record.id, known)
+            }
         }
         work.state.records[key] = shadow(record, agreed: target)
+    }
+
+    /// A change here and one in the account, combined; nil unless `base` is exactly the version agreed here.
+    private static func combined(_ kind: SyncKind, id: String, base: SyncState.Shadow?, agreed: String?, mine: JSONValue?,
+                                 theirs: JSONValue?) -> JSONValue? {
+        guard let base, !base.deleted, base.opaque != true, let agreed, let mine, let theirs,
+              let ancestor = SyncMapping.known(kind, id: id, base.data), ancestor.fingerprint == agreed else { return nil }
+        return SyncMapping.combine(kind, base: ancestor, mine: mine, theirs: theirs)
     }
 
     private static func shadow(_ record: SyncRecord, agreed: String?) -> SyncState.Shadow {
@@ -948,6 +1102,7 @@ final class JournalSync {
         }
         try save(work.state)
         conflictsInLastRun += work.conflicts
+        merges += work.merged
     }
 
     private func save(_ next: SyncState) throws {
@@ -1000,6 +1155,8 @@ private struct Work {
     var state: SyncState
     var journal: AppState
     var conflicts = 0
+    /// Local changes combined with a newer account version: the next push sends them.
+    var merged = 0
     private var snapshot: [String: JSONValue]?
 
     init(_ state: SyncState, _ journal: AppState) {
@@ -1007,15 +1164,18 @@ private struct Work {
         self.journal = journal
     }
 
-    /// The local record with this key, as `SyncMapping.records(of:)` gives it.
-    mutating func local(_ key: String) -> JSONValue? {
-        if snapshot == nil { snapshot = (try? SyncMapping.records(of: journal)) ?? [:] }
-        return snapshot?[key]
+    /// The shared records of the journal, as `SyncMapping.records(of:)` gives them. A journal that cannot be read
+    /// stops the step: every record would look deleted here.
+    mutating func records() throws -> [String: JSONValue] {
+        if let snapshot { return snapshot }
+        let made = try SyncMapping.records(of: journal)
+        snapshot = made
+        return made
     }
 
-    mutating func sharesIntakes() -> Bool {
-        _ = local("")
-        return snapshot?.keys.contains { $0.hasPrefix(SyncKind.intake.rawValue + "/") } ?? false
+    /// The local record with this key.
+    mutating func local(_ key: String) throws -> JSONValue? {
+        try records()[key]
     }
 
     /// The local version lost against the account version: kept, newest last.
@@ -1025,12 +1185,12 @@ private struct Work {
         conflicts += 1
     }
 
-    mutating func apply(_ kind: SyncKind, id: String, _ value: JSONValue?) {
-        _ = local("")
-        let frozen = SyncMapping.apply(kind, id: id, value, to: &journal)
+    mutating func apply(_ kind: SyncKind, id: String, _ value: JSONValue?) throws {
+        _ = try records()
+        let frozen = SyncMapping.apply(kind, id: id, value, to: &journal, unfrozen: kind == .product ? state.unfrozen : [])
         snapshot?[SyncMapping.key(kind, id)] = SyncMapping.target(kind, value) == "-" ? nil : value
         for intake in journal.intakes where frozen.contains(intake.id) && SyncMapping.shares(intake) {
-            snapshot?[SyncMapping.key(.intake, intake.id)] = try? JSONValue(encoding: SyncMapping.projected(intake))
+            snapshot?[SyncMapping.key(.intake, intake.id)] = try JSONValue(encoding: SyncMapping.projected(intake))
         }
     }
 }

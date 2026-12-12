@@ -1,0 +1,63 @@
+# App Store screenshots without a Mac of your own: Actions > ios-screenshots > Run workflow. Runs the screen tests of
+# DosewaveUITests on a 6.9" iPhone simulator and keeps the pictures as the artifact "screenshots" (PNG, 1320×2868).
+name: ios-screenshots
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  screenshots:
+    runs-on: macos-26
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: ios-app
+        shell: bash -eo pipefail {0}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - run: bash scripts/ci-xcodegen.sh
+      - run: xcodegen generate
+      - name: Choose a 6.9-inch iPhone
+        run: |
+          xcrun simctl list devices available --json | python3 -c '
+          import json, sys
+          runtimes = json.load(sys.stdin)["devices"]
+          phones = [(tuple(map(int, runtime.split(".iOS-")[1].split("-"))), device["name"], device["udid"])
+                    for runtime, devices in runtimes.items() if ".iOS-" in runtime
+                    for device in devices if device["name"].startswith("iPhone") and device["name"].endswith("Pro Max")]
+          version, name, udid = max(phones)
+          print(name, version, file=sys.stderr)
+          print("SIMULATOR_ID=" + udid)
+          ' >> "$GITHUB_ENV"
+      - name: Take the screens in English, Russian and Lithuanian
+        run: |
+          xcrun simctl boot "$SIMULATOR_ID" || true
+          xcrun simctl bootstatus "$SIMULATOR_ID" -b
+          xcrun simctl ui "$SIMULATOR_ID" appearance light
+          xcrun simctl status_bar "$SIMULATOR_ID" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
+            -destination "id=$SIMULATOR_ID" -derivedDataPath build -parallel-testing-enabled NO \
+            -only-testing:DosewaveUITests/SmokeUITests/testScreensEN \
+            -only-testing:DosewaveUITests/SmokeUITests/testScreensRU \
+            -only-testing:DosewaveUITests/SmokeUITests/testScreensLT \
+            -resultBundlePath build/screens.xcresult test | tail -40
+      - name: Export the pictures
+        if: ${{ !cancelled() }}
+        run: |
+          mkdir -p build/screenshots
+          xcrun xcresulttool export attachments --path build/screens.xcresult --output-path build/screenshots
+          ls -la build/screenshots | head -60
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: screenshots
+          path: ios-app/build/screenshots
+          retention-days: 14

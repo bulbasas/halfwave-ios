@@ -54,7 +54,39 @@ struct EffectPlot: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(lines.map { $0.chartDescription(reference: reference) }.joined(separator: ". ")))
         .accessibilityIdentifier(lines.first?.side == true ? "curve.side" : "curve.benefit")
-        Text(axis).font(.caption).foregroundStyle(.secondary)
+        AxisLabels(axis: axis)
+    }
+}
+
+/// The times under a plot, spread over its width so that each stands under its own moment (the first at the left edge,
+/// the last at the right one). One text without ticks, such as "Local day", stays as it is.
+private struct AxisLabels: View {
+    var axis: String
+
+    var body: some View {
+        let ticks = axis.components(separatedBy: "     ")
+        Group {
+            if ticks.count == 5 {
+                ViewThatFits(in: .horizontal) {
+                    row(ticks)
+                    row([ticks[0], ticks[2], ticks[4]])
+                }
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(Text(ticks.joined(separator: ", ")))
+            } else {
+                Text(axis)
+            }
+        }
+        .font(.caption).foregroundStyle(.secondary)
+    }
+
+    private func row(_ ticks: [String]) -> some View {
+        HStack(spacing: 0) {
+            ForEach(Array(ticks.enumerated()), id: \.offset) { index, tick in
+                if index > 0 { Spacer(minLength: 6) }
+                Text(tick).lineLimit(1).fixedSize()
+            }
+        }
     }
 }
 

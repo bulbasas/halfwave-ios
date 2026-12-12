@@ -76,7 +76,7 @@ const scopes = [];
 for (const line of spec.split('\n').filter(s => s.trim())) {
   const indent = line.search(/\S/);
   while (scopes.length && scopes.at(-1).indent >= indent) scopes.pop();
-  if (!scopes.some(s => s.name === 'Debug') && /\b(?:MEDICINE_GUIDANCE|ENGINE_CHECK|LABEL_SCAN|SWIFT_PACKAGE|DEBUG)\b/.test(line)) {
+  if (!scopes.some(s => s.name === 'Debug') && /\b(?:MEDICINE_GUIDANCE|ENGINE_CHECK|LABEL_SCAN|ACCOUNT_SYNC|SWIFT_PACKAGE|DEBUG)\b/.test(line)) {
     errors.push('Unexpected public build flag: ' + line.trim());
   }
   if (/^\s*\w+:$/.test(line)) scopes.push({ indent, name: line.trim().slice(0, -1) });

@@ -240,6 +240,22 @@
         }
       }
     },
+    "Account": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аккаунт"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paskyra"
+          }
+        }
+      }
+    },
     "Active ingredient amount": {
       "extractionState": "manual",
       "localizations": {
@@ -825,6 +841,22 @@
         }
       }
     },
+    "Continue with Google": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войти через Google"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tęsti su „Google“"
+          }
+        }
+      }
+    },
     "Could not clear the previous widget snapshot.": {
       "extractionState": "manual",
       "localizations": {
@@ -1059,6 +1091,22 @@
         }
       }
     },
+    "Delete account": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить аккаунт"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ištrinti paskyrą"
+          }
+        }
+      }
+    },
     "Delete entry?": {
       "extractionState": "manual",
       "localizations": {
@@ -1076,6 +1124,22 @@
         }
       }
     },
+    "Delete the account and every record on the server? This cannot be undone.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить аккаунт и все записи на сервере? Это нельзя отменить."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ištrinti paskyrą ir visus įrašus serveryje? Šio veiksmo atšaukti negalima."
+          }
+        }
+      }
+    },
     "Delete web account": {
       "localizations": {
         "ru": {
@@ -1088,6 +1152,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ištrinti žiniatinklio programos paskyrą"
+          }
+        }
+      }
+    },
+    "Deleting the account removes what is stored on the server. The journal on this iPhone stays.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удаление аккаунта стирает то, что хранится на сервере. Журнал на этом iPhone остаётся."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ištrynus paskyrą pašalinami serveryje saugomi duomenys. Žurnalas šiame „iPhone“ lieka."
           }
         }
       }
@@ -2485,6 +2565,22 @@
         }
       }
     },
+    "No connection. Try again later.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет соединения. Попробуйте позже."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nėra ryšio. Bandykite vėliau."
+          }
+        }
+      }
+    },
     "No entries logged": {
       "extractionState": "manual",
       "localizations": {
@@ -2797,6 +2893,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Atidaryti nuostatas"
+          }
+        }
+      }
+    },
+    "Optional. Your journal stays on this iPhone either way.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Необязательно. Журнал в любом случае остаётся на этом iPhone."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neprivaloma. Žurnalas bet kuriuo atveju lieka šiame „iPhone“."
           }
         }
       }
@@ -3622,6 +3734,70 @@
         }
       }
     },
+    "Sign in with Apple": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войти через Apple"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prisijungti su „Apple“"
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выйти"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atsijungti"
+          }
+        }
+      }
+    },
+    "Sign-in did not complete. Try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войти не удалось. Попробуйте ещё раз."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prisijungti nepavyko. Bandykite dar kartą."
+          }
+        }
+      }
+    },
+    "Signed in": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вход выполнен"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prisijungta"
+          }
+        }
+      }
+    },
     "Single dose · %@": {
       "extractionState": "manual",
       "localizations": {
@@ -4080,6 +4256,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pagal įrašus nesilaikoma pakuotės lapelyje nurodyto intervalo arba paros ribos."
+          }
+        }
+      }
+    },
+    "This account was deleted.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот аккаунт удалён."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ši paskyra ištrinta."
           }
         }
       }

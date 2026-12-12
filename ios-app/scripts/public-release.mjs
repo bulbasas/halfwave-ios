@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 
 // These are the public iOS Release conditions, including the iOS 26 SDK branch.
-const flags = { DEBUG: false, MEDICINE_GUIDANCE: false, ENGINE_CHECK: false, LABEL_SCAN: false,
+const flags = { DEBUG: false, MEDICINE_GUIDANCE: false, ENGINE_CHECK: false, LABEL_SCAN: false, ACCOUNT_SYNC: false,
   SWIFT_PACKAGE: false, 'os(iOS)': true, 'canImport(FoundationNetworking)': false, 'compiler(>=6.2)': true };
 function condition(expr) {
   return expr.split('||').map(or => or.split('&&').map(term => {

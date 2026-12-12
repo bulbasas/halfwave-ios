@@ -93,6 +93,15 @@ jobs:
             'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DEBUG ENGINE_CHECK LABEL_SCAN' \
             -resultBundlePath build/scan.xcresult test \
             | tee scan.log | xcbeautify --renderer github-actions
+      - name: Build with accounts switched on and test the account client
+        if: ${{ !cancelled() && steps.build_for_testing.outcome == 'success' }}
+        run: |
+          xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
+            -destination "id=$SIMULATOR_ID" -derivedDataPath build/account -parallel-testing-enabled NO \
+            -only-testing:DosewaveTests/AccountClientTests \
+            'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DEBUG ENGINE_CHECK ACCOUNT_SYNC' \
+            -resultBundlePath build/account.xcresult test \
+            | tee account.log | xcbeautify --renderer github-actions
       - name: Keep logs and XCTest attachments
         if: always()
         uses: actions/upload-artifact@v4

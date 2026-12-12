@@ -13,6 +13,8 @@ enum AppLanguage: String, CaseIterable, Sendable {
 
     static let wiki = URL(string: "https://halfwave.impulsera.app")!
     static let deleteWebAccount = URL(string: "https://app.halfwave.impulsera.app/delete-account")!
+    /// The API of the web app; the iPhone app signs in to the same accounts (only in builds with ACCOUNT_SYNC).
+    static let accountAPI = URL(string: "https://app.halfwave.impulsera.app")!
 
     var wikiRoot: URL {
         self == .en ? Self.wiki : Self.wiki.appendingPathComponent(rawValue)

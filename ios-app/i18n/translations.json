@@ -1120,5 +1120,53 @@
  "Halfwave does not read from or write to Health. Entries imported earlier stay until you erase them.": {
   "ru": "Halfwave не читает «Здоровье» и не пишет в него. Импортированные раньше записи остаются, пока вы их не сотрёте.",
   "lt": "„Halfwave“ neskaito „Sveikatos“ ir į ją nerašo. Anksčiau importuoti įrašai lieka, kol juos ištrinsite."
+ },
+ "Signed in": {
+  "ru": "Вход выполнен",
+  "lt": "Prisijungta"
+ },
+ "Sign out": {
+  "ru": "Выйти",
+  "lt": "Atsijungti"
+ },
+ "Delete account": {
+  "ru": "Удалить аккаунт",
+  "lt": "Ištrinti paskyrą"
+ },
+ "Delete the account and every record on the server? This cannot be undone.": {
+  "ru": "Удалить аккаунт и все записи на сервере? Это нельзя отменить.",
+  "lt": "Ištrinti paskyrą ir visus įrašus serveryje? Šio veiksmo atšaukti negalima."
+ },
+ "Sign in with Apple": {
+  "ru": "Войти через Apple",
+  "lt": "Prisijungti su „Apple“"
+ },
+ "Continue with Google": {
+  "ru": "Войти через Google",
+  "lt": "Tęsti su „Google“"
+ },
+ "Account": {
+  "ru": "Аккаунт",
+  "lt": "Paskyra"
+ },
+ "Deleting the account removes what is stored on the server. The journal on this iPhone stays.": {
+  "ru": "Удаление аккаунта стирает то, что хранится на сервере. Журнал на этом iPhone остаётся.",
+  "lt": "Ištrynus paskyrą pašalinami serveryje saugomi duomenys. Žurnalas šiame „iPhone“ lieka."
+ },
+ "Optional. Your journal stays on this iPhone either way.": {
+  "ru": "Необязательно. Журнал в любом случае остаётся на этом iPhone.",
+  "lt": "Neprivaloma. Žurnalas bet kuriuo atveju lieka šiame „iPhone“."
+ },
+ "No connection. Try again later.": {
+  "ru": "Нет соединения. Попробуйте позже.",
+  "lt": "Nėra ryšio. Bandykite vėliau."
+ },
+ "This account was deleted.": {
+  "ru": "Этот аккаунт удалён.",
+  "lt": "Ši paskyra ištrinta."
+ },
+ "Sign-in did not complete. Try again.": {
+  "ru": "Войти не удалось. Попробуйте ещё раз.",
+  "lt": "Prisijungti nepavyko. Bandykite dar kartą."
  }
 }

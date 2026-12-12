@@ -15,6 +15,10 @@ struct SettingsView: View {
             Form {
                 medicationsSection
 
+                #if ACCOUNT_SYNC
+                AccountSection()
+                #endif
+
                 Section {
                     Toggle("Use Apple Health", isOn: model.binding(\.settings.usesHealth))
                         .onChange(of: model.state.settings.usesHealth) { _, on in

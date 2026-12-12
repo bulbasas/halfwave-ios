@@ -1,4 +1,4 @@
-# Puts the iPhone app into TestFlight: by hand (Actions > ios-testflight > Run workflow) or by a tag ios-v<version>, e.g. ios-v0.1.0.
+# Puts the iPhone app into TestFlight: by hand (Actions > ios-testflight > Run workflow) or by a tag ios-v<version>, e.g. ios-v1.0.
 # The secrets lie in the environment "testflight" and not in the repository; only main and the tags ios-v* may use it. A fork has neither
 # the environment nor the secrets. The job that has them takes no cache and leaves no artifacts: a log may name the key.
 name: ios-testflight

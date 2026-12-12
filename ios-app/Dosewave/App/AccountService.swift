@@ -257,9 +257,9 @@ final class AccountService {
     }
 
     private static func random() -> String {
-        var bytes = [UInt8](repeating: 0, count: 32)
-        _ = SecRandomCopyBytes(kSecRandomDefault, bytes.count, &bytes)
-        return base64URL(Data(bytes))
+        // The system generator is cryptographically secure on Apple platforms and cannot fail.
+        var generator = SystemRandomNumberGenerator()
+        return base64URL(Data((0..<32).map { _ in UInt8.random(in: .min ... .max, using: &generator) }))
     }
 
     private static func sha256(_ text: String) -> String {

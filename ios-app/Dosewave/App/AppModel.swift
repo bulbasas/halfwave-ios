@@ -628,7 +628,8 @@ final class AppModel {
     }
 
     private func resumeHealthWrites() {
-        guard !state.nutrientWrites.isEmpty, recovery == nil else { return }
+        // With Apple Health switched off nothing touches Health, removals included: the queue waits for the switch.
+        guard !state.nutrientWrites.isEmpty, recovery == nil, state.settings.usesHealth else { return }
         let generation = healthGeneration.journal
         let previous = healthWrite
         healthWrite = Task {
@@ -636,7 +637,7 @@ final class AppModel {
             for id in state.nutrientWrites.keys.sorted() {
                 guard generation == healthGeneration.journal, !Task.isCancelled else { return }
                 guard let pending = state.nutrientWrites[id], pending.version < Int.max - 2,
-                      pending.amounts.isEmpty || state.settings.writeNutrientsToHealth else { continue }
+                      state.settings.usesHealth, pending.amounts.isEmpty || state.settings.writeNutrientsToHealth else { continue }
                 var job = pending
                 do {
                     if let ids = job.legacySampleIds, !ids.isEmpty {
@@ -654,7 +655,7 @@ final class AppModel {
                     }
                     guard commit(attempt) else { return }
                     let refs = try await job.reconcile(isCurrent: {
-                        generation == self.healthGeneration.journal && self.state.nutrientWrites[id] == job &&
+                        generation == self.healthGeneration.journal && self.state.nutrientWrites[id] == job && self.state.settings.usesHealth &&
                             (job.amounts.isEmpty || self.state.settings.writeNutrientsToHealth)
                     }, save: {
                         try await self.health.writeNutrients(id: id, job: job)

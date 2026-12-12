@@ -775,6 +775,22 @@
         }
       }
     },
+    "Combine": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Объединить"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujungti"
+          }
+        }
+      }
+    },
     "Compare with": {
       "extractionState": "manual",
       "localizations": {
@@ -2165,6 +2181,22 @@
         }
       }
     },
+    "Last synced": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последняя синхронизация"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paskutinį kartą sinchronizuota"
+          }
+        }
+      }
+    },
     "Leaf": {
       "extractionState": "manual",
       "localizations": {
@@ -2742,6 +2774,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nesame tikri – patikrinkite"
+          }
+        }
+      }
+    },
+    "Not synced. Try again later.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не синхронизировано. Попробуйте позже."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesinchronizuota. Bandykite vėliau."
+          }
+        }
+      }
+    },
+    "Not synced: no connection.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не синхронизировано: нет соединения."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesinchronizuota: nėra ryšio."
           }
         }
       }
@@ -3881,6 +3945,38 @@
         }
       }
     },
+    "Some changes could not be synced.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некоторые изменения не удалось синхронизировать."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kai kurių pakeitimų nepavyko sinchronizuoti."
+          }
+        }
+      }
+    },
+    "Some changes from this iPhone were replaced by newer versions from another device.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некоторые изменения с этого iPhone заменены более новыми версиями с другого устройства."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kai kuriuos šio „iPhone“ pakeitimus pakeitė naujesnės versijos iš kito įrenginio."
+          }
+        }
+      }
+    },
     "Some ingredient amounts are unknown.": {
       "extractionState": "manual",
       "localizations": {
@@ -4059,6 +4155,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pagalba"
+          }
+        }
+      }
+    },
+    "Syncing…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Синхронизация…"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinchronizuojama…"
           }
         }
       }
@@ -4243,6 +4355,22 @@
         }
       }
     },
+    "The session ended. Sign in again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сеанс завершён. Войдите снова."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesija baigėsi. Prisijunkite iš naujo."
+          }
+        }
+      }
+    },
     "The timing or daily total falls outside the product label limits.": {
       "extractionState": "manual",
       "localizations": {
@@ -4310,6 +4438,22 @@
         }
       }
     },
+    "This iPhone and your account both have journal entries. Combine them? Entries that differ keep the account version.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "И на этом iPhone, и в аккаунте есть записи журнала. Объединить их? Если записи различаются, останется версия из аккаунта."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žurnalo įrašų yra ir šiame „iPhone“, ir jūsų paskyroje. Sujungti juos? Jei įrašai skiriasi, paliekama paskyros versija."
+          }
+        }
+      }
+    },
     "This scan differs from your saved product.": {
       "extractionState": "manual",
       "localizations": {
@@ -4355,6 +4499,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Šiandien"
+          }
+        }
+      }
+    },
+    "Too many changes today. Sync continues tomorrow.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сегодня слишком много изменений. Синхронизация продолжится завтра."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šiandien per daug pakeitimų. Sinchronizavimas tęsis rytoj."
           }
         }
       }

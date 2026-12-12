@@ -1168,5 +1168,45 @@
  "Sign-in did not complete. Try again.": {
   "ru": "Войти не удалось. Попробуйте ещё раз.",
   "lt": "Prisijungti nepavyko. Bandykite dar kartą."
+ },
+ "The session ended. Sign in again.": {
+  "ru": "Сеанс завершён. Войдите снова.",
+  "lt": "Sesija baigėsi. Prisijunkite iš naujo."
+ },
+ "Not synced. Try again later.": {
+  "ru": "Не синхронизировано. Попробуйте позже.",
+  "lt": "Nesinchronizuota. Bandykite vėliau."
+ },
+ "Not synced: no connection.": {
+  "ru": "Не синхронизировано: нет соединения.",
+  "lt": "Nesinchronizuota: nėra ryšio."
+ },
+ "Too many changes today. Sync continues tomorrow.": {
+  "ru": "Сегодня слишком много изменений. Синхронизация продолжится завтра.",
+  "lt": "Šiandien per daug pakeitimų. Sinchronizavimas tęsis rytoj."
+ },
+ "Some changes could not be synced.": {
+  "ru": "Некоторые изменения не удалось синхронизировать.",
+  "lt": "Kai kurių pakeitimų nepavyko sinchronizuoti."
+ },
+ "Some changes from this iPhone were replaced by newer versions from another device.": {
+  "ru": "Некоторые изменения с этого iPhone заменены более новыми версиями с другого устройства.",
+  "lt": "Kai kuriuos šio „iPhone“ pakeitimus pakeitė naujesnės versijos iš kito įrenginio."
+ },
+ "Syncing…": {
+  "ru": "Синхронизация…",
+  "lt": "Sinchronizuojama…"
+ },
+ "Last synced": {
+  "ru": "Последняя синхронизация",
+  "lt": "Paskutinį kartą sinchronizuota"
+ },
+ "This iPhone and your account both have journal entries. Combine them? Entries that differ keep the account version.": {
+  "ru": "И на этом iPhone, и в аккаунте есть записи журнала. Объединить их? Если записи различаются, останется версия из аккаунта.",
+  "lt": "Žurnalo įrašų yra ir šiame „iPhone“, ir jūsų paskyroje. Sujungti juos? Jei įrašai skiriasi, paliekama paskyros versija."
+ },
+ "Combine": {
+  "ru": "Объединить",
+  "lt": "Sujungti"
  }
 }

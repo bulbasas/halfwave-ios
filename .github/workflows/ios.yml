@@ -98,7 +98,7 @@ jobs:
         run: |
           xcodebuild -project Dosewave.xcodeproj -scheme Dosewave -configuration Debug \
             -destination "id=$SIMULATOR_ID" -derivedDataPath build/account -parallel-testing-enabled NO \
-            -only-testing:DosewaveTests/AccountClientTests \
+            -only-testing:DosewaveTests/AccountClientTests -only-testing:DosewaveTests/JournalSyncTests \
             'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DEBUG ENGINE_CHECK ACCOUNT_SYNC' \
             -resultBundlePath build/account.xcresult test \
             | tee account.log | xcbeautify --renderer github-actions

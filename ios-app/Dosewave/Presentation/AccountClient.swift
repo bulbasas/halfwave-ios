@@ -54,9 +54,20 @@ enum AccountClient {
         try session(await send("api/auth/exchange", "POST", body: ["code": code, "verifier": verifier], base: base, transport: transport))
     }
 
-    /// Sign in with Apple: the authorization code of the credential and the raw nonce whose SHA-256 was given to Apple.
-    static func apple(code: String, nonce: String, base: URL, transport: Transport) async throws -> Session {
-        try session(await send("api/auth/apple/native", "POST", body: ["code": code, "nonce": nonce], base: base, transport: transport))
+    /// The Sign in with Apple nonce: Apple gets the SHA-256 of `raw`, the server gets `raw` back with the code.
+    /// The whole nonce contract lives here (`appleNonce` and `apple`): if the server starts issuing nonces, only these change.
+    struct AppleNonce: Equatable {
+        let raw: String
+    }
+
+    /// Today the app makes the nonce itself (`local`, a fresh random value); `base` and `transport` are for a server-issued one.
+    static func appleNonce(local: String, base: URL, transport: Transport) async throws -> AppleNonce {
+        AppleNonce(raw: local)
+    }
+
+    /// Sign in with Apple: the authorization code of the credential and the nonce whose SHA-256 was given to Apple.
+    static func apple(code: String, nonce: AppleNonce, base: URL, transport: Transport) async throws -> Session {
+        try session(await send("api/auth/apple/native", "POST", body: ["code": code, "nonce": nonce.raw], base: base, transport: transport))
     }
 
     static func account(_ session: Session, base: URL, transport: Transport) async throws -> Account {

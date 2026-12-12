@@ -131,6 +131,9 @@ struct AppState: Codable, Equatable {
         !settings.onboarded && products.isEmpty && !intakes.contains { $0.deleted != true }
     }
 
+    /// Gregorian years 1 through 9999, in hours since 1970: a journal with an intake outside does not open.
+    static let validHours = -17_259_888.0..<70_389_528.0
+
     init() {}
 
     init(from decoder: Decoder) throws {
@@ -147,8 +150,7 @@ struct AppState: Codable, Equatable {
         overrides = try c.decodeIfPresent([String: Patch].self, forKey: .overrides) ?? [:]
         customIngredients = try c.decodeIfPresent([Ingredient].self, forKey: .customIngredients) ?? []
         initialLevels = try c.decodeIfPresent([String: InitialLevel].self, forKey: .initialLevels) ?? [:]
-        // Gregorian years 1 through 9999, in hours since 1970.
-        let validHours = -17_259_888.0..<70_389_528.0
+        let validHours = Self.validHours
         guard intakes.allSatisfy({ validHours.contains($0.t) && validHours.contains($0.startH) &&
             ($0.drink?.endH.map(validHours.contains) ?? true) }),
               initialLevels.values.allSatisfy({ validHours.contains($0.asOfH) }) else {
@@ -259,6 +261,10 @@ extension AppState {
         clean.settings.importHealthCaffeine = false
         clean.settings.importHealthMedications = false
         clean.settings.writeNutrientsToHealth = false
+        // Choices kept while Health is switched off would turn the imports back on with the switch.
+        if clean.settings.healthPaused != nil {
+            clean.settings.healthPaused = HealthChoices(workouts: false, caffeine: false, nutrients: false, medications: false)
+        }
         clean.settings.sleepFitDismissed = nil
         // Legacy calibration did not distinguish manual values from fits to imported doses or sleep.
         let fitted = ["sleepThreshold", "plasma.halfLifeH", "effect.ec50"]

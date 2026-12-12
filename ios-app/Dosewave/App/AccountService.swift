@@ -5,13 +5,22 @@ import Foundation
 import Security
 import UIKit
 
-/// The signed-in Halfwave account on this iPhone: the same accounts as the web app (docs/web-sync-api.md "Own sign-in").
-/// The session token lives in the Keychain of this device only. Compiled only with ACCOUNT_SYNC.
+/// The signed-in Halfwave account on this iPhone: the same accounts as the web app (docs/web-sync-api.md "Own sign-in"),
+/// and journal sync with it (Presentation/JournalSync.swift). The session token lives in the Keychain of this device only.
+/// Compiled only with ACCOUNT_SYNC.
 @MainActor @Observable
 final class AccountService {
+    enum SyncStatus: Equatable {
+        case off, syncing, synced(Date), choice
+        case failed(String)
+    }
+
     private(set) var account: AccountClient.Account?
     private(set) var busy = false
     var message: String?
+    private(set) var sync = SyncStatus.off
+    /// What the person should know about the last sync: changes held back or replaced.
+    private(set) var syncNotice: String?
 
     private let base = AppLanguage.accountAPI
     private let transport: AccountClient.Transport = { try await URLSession.shared.data(for: $0) }
@@ -19,47 +28,64 @@ final class AccountService {
     private var webSession: ASWebAuthenticationSession?
     private let presenter = Presenter()
 
+    @ObservationIgnored private var model: AppModel?
+    @ObservationIgnored private var engine: JournalSync?
+    @ObservationIgnored private var syncing = false
+    @ObservationIgnored private var again = false
+    @ObservationIgnored private var pause: Task<Void, Never>?
+    @ObservationIgnored private var ownRevision: UUID?
+
     var signedIn: Bool { session != nil }
 
     /// Learns whose session is stored. A session the server no longer accepts is forgotten; offline changes nothing.
+    /// The answer counts only while the same session is stored: a sign-in during the call must not be undone by it.
     func refresh() async {
-        guard let session else { account = nil; return }
-        do { account = try await AccountClient.account(session, base: base, transport: transport) }
-        catch AccountClient.Failure.signedOut, AccountClient.Failure.deleted { forget() }
+        guard let current = session else { account = nil; return }
+        do {
+            let who = try await AccountClient.account(current, base: base, transport: transport)
+            if session == current { account = who }
+        }
+        catch AccountClient.Failure.signedOut { if session == current { forget() } }
+        catch AccountClient.Failure.deleted { if session == current { forgetSync(); forget() } }
         catch {}
     }
 
     func signInWithApple() async {
         await run {
-            let nonce = Self.random()
+            let nonce = try await AccountClient.appleNonce(local: Self.random(), base: self.base, transport: self.transport)
             let request = ASAuthorizationAppleIDProvider().createRequest()
             request.requestedScopes = [.email]
-            request.nonce = Self.sha256(nonce)
+            request.nonce = Self.sha256(nonce.raw)
             let credential = try await AppleSignIn(presenter: self.presenter).credential(for: request)
             guard let data = credential.authorizationCode, let code = String(data: data, encoding: .utf8) else { throw AccountClient.Failure.refused }
             try await self.open(AccountClient.apple(code: code, nonce: nonce, base: self.base, transport: self.transport))
         }
+        await syncNow()
     }
 
     func signInWithGoogle() async {
         await run {
+            defer { self.webSession = nil }
             let verifier = Self.random()
             let start = AccountClient.googleStart(base: self.base, challenge: Self.base64URL(Data(SHA256.hash(data: Data(verifier.utf8)))))
             let callback: URL = try await withCheckedThrowingContinuation { continuation in
+                // A failed start may still call the handler: only the first answer resumes.
+                let once = ResumeOnce(continuation)
                 let web = ASWebAuthenticationSession(url: start, callbackURLScheme: AccountClient.callbackScheme) { url, error in
-                    if let url { continuation.resume(returning: url) } else { continuation.resume(throwing: error ?? AccountClient.Failure.refused) }
+                    if let url { once.resume(.success(url)) } else { once.resume(.failure(error ?? AccountClient.Failure.refused)) }
                 }
                 web.presentationContextProvider = self.presenter
                 web.prefersEphemeralWebBrowserSession = false
                 self.webSession = web
-                if !web.start() { continuation.resume(throwing: AccountClient.Failure.refused) }
+                if !web.start() { once.resume(.failure(AccountClient.Failure.refused)) }
             }
-            self.webSession = nil
             let code = try AccountClient.code(from: callback)
             try await self.open(AccountClient.exchange(code: code, verifier: verifier, base: self.base, transport: self.transport))
         }
+        await syncNow()
     }
 
+    /// Signs out. The journal and what sync remembered stay on this iPhone for the next sign-in.
     func signOut() async {
         guard let session else { return }
         forget()
@@ -71,8 +97,112 @@ final class AccountService {
         guard let session else { return }
         await run {
             try await AccountClient.deleteAccount(session, base: self.base, transport: self.transport)
+            self.forgetSync()
             self.forget()
         }
+    }
+
+    // MARK: - Journal sync
+
+    /// Connects sync to the journal, once, when the app starts.
+    func attach(_ model: AppModel) {
+        guard self.model == nil else { return }
+        self.model = model
+        SyncFile.service = self
+        Task { await syncNow() }
+    }
+
+    /// After a local change: one sync once the changes settle. A change sync made itself is not a reason.
+    func journalChanged() {
+        guard session != nil, let model, model.revision != ownRevision else { return }
+        pause?.cancel()
+        pause = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(2))
+            guard !Task.isCancelled else { return }
+            await self?.syncNow()
+        }
+    }
+
+    /// Syncs now: after sign-in, on foreground and after changes. `combine` answers the first-sign-in question.
+    func syncNow(combine: Bool = false) async {
+        guard let model, session != nil else { return }
+        if syncing { again = true; return }
+        syncing = true
+        defer { syncing = false }
+        var combine = combine
+        repeat {
+            again = false
+            if account == nil { await refresh() }
+            guard let current = session else { return }
+            guard let account else { sync = .failed(String(localized: "Not synced. Try again later.")); return }
+            guard model.recovery == nil else { return }
+            let engine = syncEngine(for: account.id, model: model)
+            sync = .syncing
+            let outcome = await engine.run(token: current.token, combine: combine)
+            combine = false
+            guard session == current, self.engine === engine else { return }
+            show(outcome, of: engine)
+        } while again
+    }
+
+    /// AppModel calls this before it replaces the journal (file import, new journal, backup copy): sync then combines
+    /// the new journal with the account instead of deleting what it lacks.
+    static func journalWillBeReplaced() {
+        guard let service = SyncFile.service, let engine = service.engine else {
+            JournalSync.forgetJournal(in: SyncFile.store)
+            return
+        }
+        engine.forgetJournal()
+        if service.syncing { service.again = true }
+    }
+
+    private func syncEngine(for id: String, model: AppModel) -> JournalSync {
+        if let engine, engine.account == id { return engine }
+        engine?.close()
+        let host = JournalSync.Host(journal: { [weak model] in
+            guard let model, model.recovery == nil else { return nil }
+            return model.state
+        }, replace: { [weak self, weak model] next in
+            guard let model, model.applySynced(next) else { return false }
+            self?.ownRevision = model.revision
+            return true
+        })
+        let made = JournalSync(account: id, store: SyncFile.store, host: host, base: base, transport: transport)
+        engine = made
+        return made
+    }
+
+    private func show(_ outcome: JournalSync.Outcome, of engine: JournalSync) {
+        switch outcome {
+        case .synced: sync = .synced(engine.state.lastSync ?? Date())
+        case .needsChoice: sync = .choice
+        case .offline: sync = .failed(String(localized: "Not synced: no connection."))
+        case .rateLimited: sync = .failed(String(localized: "Too many changes today. Sync continues tomorrow."))
+        case .failed: sync = .failed(String(localized: "Not synced. Try again later."))
+        case .signedOut:
+            forget()
+            message = String(localized: "The session ended. Sign in again.")
+            return
+        case .deleted:
+            forgetSync()
+            forget()
+            message = String(localized: "This account was deleted.")
+            return
+        }
+        if engine.held > 0 {
+            syncNotice = String(localized: "Some changes could not be synced.")
+        } else if engine.conflictsInLastRun > 0 {
+            syncNotice = String(localized: "Some changes from this iPhone were replaced by newer versions from another device.")
+        } else if outcome == .synced {
+            syncNotice = nil
+        }
+    }
+
+    /// The account is gone: what sync remembered of it goes too. The journal stays.
+    private func forgetSync() {
+        engine?.close()
+        engine = nil
+        SyncFile.store.erase()
     }
 
     private func open(_ new: AccountClient.Session) async throws {
@@ -86,6 +216,11 @@ final class AccountService {
         SessionKeychain.delete()
         session = nil
         account = nil
+        engine?.close()
+        engine = nil
+        pause?.cancel()
+        sync = .off
+        syncNotice = nil
     }
 
     private func run(_ work: @escaping () async throws -> Void) async {
@@ -97,7 +232,8 @@ final class AccountService {
         catch let error as ASAuthorizationError where error.code == .canceled {}
         catch let error as ASWebAuthenticationSessionError where error.code == .canceledLogin {}
         catch AccountClient.Failure.offline { message = String(localized: "No connection. Try again later.") }
-        catch AccountClient.Failure.deleted { forget(); message = String(localized: "This account was deleted.") }
+        catch AccountClient.Failure.deleted { forgetSync(); forget(); message = String(localized: "This account was deleted.") }
+        catch AccountClient.Failure.signedOut { forget(); message = String(localized: "The session ended. Sign in again.") }
         catch { message = String(localized: "Sign-in did not complete. Try again.") }
     }
 
@@ -114,6 +250,30 @@ final class AccountService {
     private static func base64URL(_ data: Data) -> String {
         data.base64EncodedString().replacingOccurrences(of: "+", with: "-").replacingOccurrences(of: "/", with: "_")
             .replacingOccurrences(of: "=", with: "")
+    }
+}
+
+/// Sync's file, and the service that runs sync, for AppModel's journal replacements.
+@MainActor
+private enum SyncFile {
+    /// Next to the journal and, like it, not backed up.
+    static let store = SyncStore.file(Persistence.file.deletingLastPathComponent().appendingPathComponent("dosewave-sync.json"))
+    static var service: AccountService?
+}
+
+/// Resumes a continuation at most once, whichever answer comes first.
+private final class ResumeOnce<T>: @unchecked Sendable {
+    private let lock = NSLock()
+    private var continuation: CheckedContinuation<T, Error>?
+
+    init(_ continuation: CheckedContinuation<T, Error>) { self.continuation = continuation }
+
+    func resume(_ result: Result<T, Error>) {
+        lock.lock()
+        let pending = continuation
+        continuation = nil
+        lock.unlock()
+        pending?.resume(with: result)
     }
 }
 

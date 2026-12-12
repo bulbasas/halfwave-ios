@@ -80,6 +80,9 @@ final class AppModel {
     var canStartNew: Bool { storage.canStartNew }
 
     func startNewJournal() {
+        #if ACCOUNT_SYNC
+        AccountService.journalWillBeReplaced()
+        #endif
         do { install(.ready(try storage.startNew())) }
         catch { retryLoad(); saveError = String(localized: "Could not restore the journal.") }
     }
@@ -87,6 +90,9 @@ final class AppModel {
     func retryLoad() { install(storage.load()) }
 
     func recover(previous: Bool) {
+        #if ACCOUNT_SYNC
+        AccountService.journalWillBeReplaced()
+        #endif
         do { install(.ready(try storage.recover(previous: previous))) }
         catch { retryLoad(); saveError = String(localized: "Could not restore the journal.") }
     }
@@ -254,6 +260,9 @@ final class AppModel {
     }
 
     func restore(_ restored: AppState) {
+        #if ACCOUNT_SYNC
+        AccountService.journalWillBeReplaced()
+        #endif
         var next = restored
         // Pending Health operations belong to the installation that queued them.
         next.nutrientWrites = [:]
@@ -646,3 +655,29 @@ final class AppModel {
         }
     }
 }
+
+#if ACCOUNT_SYNC
+extension AppModel {
+    /// Saves a journal changed by account sync. Health copies this iPhone wrote follow changed and removed entries;
+    /// entries from another device are not written to Health here.
+    func applySynced(_ synced: AppState) -> Bool {
+        guard recovery == nil else { return false }
+        var next = synced
+        let policy = MedicinePolicy(catalog + BundledDataPolicy.ingredients + ingredients, products: next.products,
+                                    medicationProducts: Set(next.settings.medicationMap.values))
+        let now = Dictionary(next.intakes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        for old in state.intakes where old.source == nil || old.source == .app {
+            guard next.nutrientWrites[old.id] != nil || !(old.healthSamples ?? [:]).isEmpty || !(old.healthSampleIds ?? []).isEmpty
+            else { continue }
+            if let new = now[old.id] {
+                if new != old { queueNutrients(new, in: &next, writing: next.settings.writeNutrientsToHealth && policy.allowsIntake(new)) }
+            } else {
+                queueNutrients(old, in: &next, writing: false)
+            }
+        }
+        guard commit(next) else { return false }
+        resumeHealthWrites()
+        return true
+    }
+}
+#endif

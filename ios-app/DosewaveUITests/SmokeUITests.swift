@@ -373,6 +373,8 @@ final class SmokeUITests: XCTestCase {
     /// Paragraphs that the audit reported as clipped while the screenshot of the same run showed them in full.
     private static let shownWhole: Set<String> = [
         "При более высоком уровне кофеина могут появиться дрожь или беспокойство. Чувствительность индивидуальна.",
+        // ru-example-day, run 50394416272: the chip under the peak time, shown whole on one line.
+        "Эффект может проявляться сейчас",
     ]
 
     @MainActor func testScreensEN() throws {

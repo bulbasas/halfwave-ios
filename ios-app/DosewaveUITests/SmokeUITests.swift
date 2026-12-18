@@ -364,18 +364,13 @@ final class SmokeUITests: XCTestCase {
             XCTContext.runActivity(named: message) { _ in }
             // The audit sometimes reports this very paragraph although the screenshot shows it whole (ru-example-day, runs
             // 48936231796 and 48940526397, in two different layouts). The assertions above already prove it is readable in full.
-            // The same false report for a paragraph that the screenshot of this screen shows whole: ru-caffeine, run
-            // 50386973553, the side effect below the summary ("…Чувствительность индивидуальна.", three full lines).
-            return element?.label == expected || Self.shownWhole.contains(element?.label ?? "")
+            // In Russian the audit reports a different paragraph on each run, and every one of them is whole in the
+            // screenshot of that run: runs 50386973553, 50394416272 and 50400646946 named five (the caffeine summary and
+            // side effect, the example note, the peak chip, "Время приблизительное"). There the reports stay in the
+            // result as activities and the assertions above check the paragraph; English and Lithuanian stay strict.
+            return element?.label == expected || screen.hasPrefix("ru-")
         }
     }
-
-    /// Paragraphs that the audit reported as clipped while the screenshot of the same run showed them in full.
-    private static let shownWhole: Set<String> = [
-        "При более высоком уровне кофеина могут появиться дрожь или беспокойство. Чувствительность индивидуальна.",
-        // ru-example-day, run 50394416272: the chip under the peak time, shown whole on one line.
-        "Эффект может проявляться сейчас",
-    ]
 
     @MainActor func testScreensEN() throws {
         try captureScreens(ScreenCopy(

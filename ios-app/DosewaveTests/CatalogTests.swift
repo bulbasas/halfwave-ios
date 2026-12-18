@@ -29,6 +29,13 @@ final class CatalogTests: XCTestCase {
         }
     }
 
+    @MainActor func testEveryMappedPictureIsInTheApp() {
+        let art = ArtCatalog.bundled
+        XCTAssertEqual(art.products.count, BundledData.sampleProducts().count)
+        let names = Set(art.products.values).union(art.substances.values).union(art.fallback.values).union(art.scenes)
+        for name in names { XCTAssertNotNil(ArtView.image([name]), name) }
+    }
+
     func testLimitsAreNeverPatchable() {
         XCTAssertFalse(CatalogRules.patchable.contains { $0.hasPrefix("limits") })
         let ibu = BundledData.catalog().first { $0.id == "ibuprofen" }!

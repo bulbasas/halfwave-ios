@@ -29,6 +29,9 @@ targets:
       - path: Dosewave/PrivacyInfo.xcprivacy
         buildPhase: resources
       - path: Shared
+      # Which picture stands for what; the same file the web app reads.
+      - path: i18n/art.json
+        buildPhase: resources
       - path: ../catalog
         excludes: [ai]
         buildPhase: resources
@@ -75,6 +78,7 @@ targets:
         excludes: [PrivacyInfo.xcprivacy]
       - path: DosewaveWidgets/PrivacyInfo.xcprivacy
         buildPhase: resources
+      - path: Dosewave/Presentation/Palette.swift
       - path: Dosewave/Presentation/PresentationBuild.swift
       - path: Dosewave/Presentation/SharedSnapshot.swift
       - path: Shared
@@ -115,6 +119,8 @@ targets:
       - path: EngineCheck/Fixtures
         buildPhase: resources
       - path: EngineCheck/Tests
+      - path: i18n/art.json
+        buildPhase: resources
       - path: ../catalog/ingredients.json
         buildPhase: resources
       - path: ../catalog/products.sample.json

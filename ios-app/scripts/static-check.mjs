@@ -62,7 +62,7 @@ for (const target of targets.keys()) {
     basenames.add(name);
   }
 }
-const shared = ['Dosewave/Presentation/PresentationBuild.swift', 'Dosewave/Presentation/SharedSnapshot.swift'];
+const shared = ['Dosewave/Presentation/Palette.swift', 'Dosewave/Presentation/PresentationBuild.swift', 'Dosewave/Presentation/SharedSnapshot.swift'];
 function expected(file) {
   if (['Package.swift', 'EngineCheck/Package.swift'].includes(file)) return [];
   if (shared.includes(file) || file.startsWith('Shared/')) return ['Dosewave', 'DosewaveWidgets'];
@@ -132,6 +132,19 @@ for (const file of new Set([...swiftFiles(''), ...membership.keys()])) {
       const loc = entry.localizations?.[lang];
       if (!loc?.stringUnit?.value && !loc?.variations?.plural) errors.push(file + ': missing ' + lang + ' for ' + key);
     }
+  }
+}
+// Every picture on the map is in the asset catalogue, and nothing else is.
+const art = JSON.parse(read('i18n/art.json'));
+const artDir = 'Dosewave/Resources/Assets.xcassets/Art';
+const mapped = new Set([art.products, art.substances, art.fallback].flatMap(Object.values).concat(art.scenes));
+const sets = new Set(readdirSync(path.join(root, artDir)).filter(name => name.endsWith('.imageset')).map(name => name.slice(0, -9)));
+if (JSON.parse(read(artDir + '/Contents.json')).properties?.['provides-namespace'] !== true) errors.push(artDir + ': the namespace is off, "Art/<name>" finds nothing');
+for (const name of mapped) if (!sets.has(name)) errors.push('i18n/art.json: no image set for ' + name);
+for (const name of sets) {
+  if (!mapped.has(name)) errors.push(artDir + ': ' + name + ' is not on the map');
+  for (const { filename } of JSON.parse(read(artDir + '/' + name + '.imageset/Contents.json')).images) {
+    if (filename && !statSync(path.join(root, artDir, name + '.imageset', filename), { throwIfNoEntry: false })) errors.push(artDir + ': ' + name + ' lacks ' + filename);
   }
 }
 if (errors.length) throw Error(errors.join('\n'));

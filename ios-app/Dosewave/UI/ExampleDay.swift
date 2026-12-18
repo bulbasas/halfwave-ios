@@ -3,15 +3,19 @@ import SwiftUI
 struct ExampleDay: View {
     @State private var today: TodayPresentation?
     var body: some View {
-        List {
+        CardScreen {
             Text("Example entries are separate from your journal.")
+                .font(Theme.Style.label)
                 .lineLimit(nil)
                 .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
             if let today {
-                ForEach(today.facts) { fact in FactRow(fact: fact, today: true) }
-                EffectChart(traces: today.traces, axis: today.axis)
-            } else { ProgressView() }
+                EffectCards(traces: today.traces, highlights: today.highlights, axis: today.axis, markers: today.markers,
+                            entries: today.entryFractions, showsEmpty: true)
+                VStack(alignment: .leading, spacing: 12) {
+                    ForEach(today.facts) { fact in FactRow(fact: fact, today: true) }
+                }.card()
+            } else { ProgressView().frame(maxWidth: .infinity, minHeight: 230).cardGround() }
         }
         .task {
             today = await Task.detached { JournalData.example(library: Library.bundled, date: Date()) }.value

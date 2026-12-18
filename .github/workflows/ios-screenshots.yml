@@ -4,6 +4,14 @@ name: ios-screenshots
 
 on:
   workflow_dispatch:
+    inputs:
+      accounts:
+        description: "Built like the version with accounts (ACCOUNT_SYNC), e.g. 1.1"
+        type: boolean
+        default: false
+      version:
+        description: "Version shown in the app"
+        default: "1.0"
 
 permissions:
   contents: read
@@ -38,6 +46,9 @@ jobs:
           print("SIMULATOR_ID=" + udid)
           ' >> "$GITHUB_ENV"
       - name: Take the screens in English, Russian and Lithuanian
+        env:
+          ACCOUNT_FLAG: ${{ inputs.accounts && 'ACCOUNT_SYNC' || '' }}
+          VERSION: ${{ inputs.version }}
         run: |
           xcrun simctl boot "$SIMULATOR_ID" || true
           xcrun simctl bootstatus "$SIMULATOR_ID" -b
@@ -48,7 +59,8 @@ jobs:
             -only-testing:DosewaveUITests/SmokeUITests/testScreensEN \
             -only-testing:DosewaveUITests/SmokeUITests/testScreensRU \
             -only-testing:DosewaveUITests/SmokeUITests/testScreensLT \
-            -resultBundlePath build/screens.xcresult test | tail -40
+            -resultBundlePath build/screens.xcresult \
+            MARKETING_VERSION="$VERSION" 'SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DEBUG ENGINE_CHECK '"$ACCOUNT_FLAG" test | tail -40
       - name: Export the pictures
         if: ${{ !cancelled() }}
         run: |

@@ -42,6 +42,10 @@ struct ProductEditor: View {
         NavigationStack {
             Form {
                 Section {
+                    model.art(draft, size: 96).frame(maxWidth: .infinity)
+                        .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
+                }
+                Section {
                     TextField("Name", text: $draft.name)
                     TextField("Brand", text: Binding(get: { draft.brand ?? "" }, set: { draft.brand = $0.isEmpty ? nil : $0 }))
                     TextField("Serving (e.g. 1 scoop = 10 g)", text: $draft.serving)
@@ -56,7 +60,7 @@ struct ProductEditor: View {
                         }
                     }
                 }
-                .listRowBackground(Theme.bg2)
+                .listRowBackground(Theme.card)
 
                 Section {
                     ForEach(Array(draft.items.enumerated()), id: \.offset) { index, item in
@@ -80,13 +84,13 @@ struct ProductEditor: View {
                 } header: { Text("Per serving") } footer: {
                     if !notes.isEmpty { Text(notes.joined(separator: "\n")) }
                 }
-                .listRowBackground(Theme.bg2)
+                .listRowBackground(Theme.card)
                 #if DEBUG && LABEL_SCAN
                 if let preview { ScanPublicationPreview(preview: preview) }
                 #endif
             }
-            .scrollContentBackground(.hidden)
-            .background(Theme.bg)
+            .tint(Theme.accent)
+            .warmList()
             .navigationTitle(JournalFormat.text(product == nil ? "New product" : "Product"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -137,7 +141,7 @@ private struct ItemEditor: View {
     var body: some View {
         let ing = model.ingredient(item.ingredientId)
         HStack {
-            IngredientDot(color: ing.map { Color(hex: $0.color) } ?? Theme.dim)
+            IngredientDot(color: ing.map { Color(hex: $0.color) } ?? Theme.muted)
             VStack(alignment: .leading, spacing: 1) {
                 Text(item.name?.display ?? pending?.name.display ?? model.ingredientName(item.ingredientId))
                 if item.needsReview == true {
@@ -145,7 +149,7 @@ private struct ItemEditor: View {
                     if let names = item.labelNames { Text(names.joined(separator: ", ")).font(.caption) }
                 }
                 if pending != nil || model.isPending(item.ingredientId) {
-                    Text("parameters under review").font(.caption).foregroundStyle(Theme.amber)
+                    Text("parameters under review").font(.caption).foregroundStyle(Theme.warning)
                 }
             }
             Spacer()

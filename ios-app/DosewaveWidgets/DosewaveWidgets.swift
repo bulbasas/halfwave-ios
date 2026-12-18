@@ -112,7 +112,7 @@ struct CurveWidget: Widget {
         StaticConfiguration(kind: SharedStore.widgetKind, provider: CurveProvider()) { entry in
             CurveWidgetView(entry: entry)
                 .accessibilityElement(children: .combine)
-                .containerBackground(Theme.bg, for: .widget)
+                .containerBackground(Theme.card, for: .widget)
         }
         .configurationDisplayName("Halfwave")
         .description("Estimated effects from your journal.")
@@ -129,7 +129,7 @@ struct DoseLiveActivity: Widget {
             if context.attributes.policyVersion == PresentationBuild.surfaceVersion {
                 HStack(spacing: 14) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(context.state.ingredientName.uppercased()).font(.caption).foregroundStyle(color)
+                        Text(context.state.ingredientName.uppercased()).font(.caption).foregroundStyle(SubstanceTint(hex: context.state.color).ink)
                         Text(SharedSnapshot.peakText(context.state.peakAt, now: Date())).font(.headline).foregroundStyle(Theme.text)
                         Text("workout \(context.attributes.workoutStart.formatted(date: .omitted, time: .shortened)) · \(context.attributes.productName)")
                             .font(.caption).foregroundStyle(Theme.muted).lineLimit(1)
@@ -141,7 +141,7 @@ struct DoseLiveActivity: Widget {
                     }
                 }
                 .padding(16)
-                .activityBackgroundTint(Theme.bg)
+                .activityBackgroundTint(Theme.card)
                 .activitySystemActionForegroundColor(Theme.text)
             } else { Text("Halfwave") }
         } dynamicIsland: { context in

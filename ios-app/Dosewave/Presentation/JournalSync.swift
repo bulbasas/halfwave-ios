@@ -293,6 +293,8 @@ struct SyncStore {
 
 enum SyncFailure: Error, Equatable {
     case offline, signedOut, deleted, rateLimited, tooLarge, server, journal, storage, stale
+    /// The account has not agreed yet to keeping its journal on the server: nothing was sent.
+    case consentRequired
     case epochChanged(String)
 }
 
@@ -703,7 +705,7 @@ final class JournalSync {
         var replace: @MainActor (AppState) -> Bool
     }
 
-    enum Outcome: Equatable { case synced, needsChoice, offline, signedOut, deleted, rateLimited, failed }
+    enum Outcome: Equatable { case synced, needsChoice, offline, signedOut, deleted, rateLimited, consentRequired, failed }
 
     /// The answer to `needsChoice`: combine this iPhone's journal with the account, or (a journal last synced with
     /// another account) replace what it shares with the account's.
@@ -778,6 +780,8 @@ final class JournalSync {
             return .deleted
         } catch SyncFailure.rateLimited {
             return .rateLimited
+        } catch SyncFailure.consentRequired {
+            return .consentRequired
         } catch {
             return .failed
         }
@@ -1140,6 +1144,7 @@ final class JournalSync {
         case 200: return data
         case 401: throw SyncFailure.signedOut
         case 403 where problem?.error == "account_deleted", 410: throw SyncFailure.deleted
+        case 403 where problem?.error == "consent_required": throw SyncFailure.consentRequired
         case 409 where problem?.error == "epoch_changed":
             guard let epoch = problem?.epoch else { throw SyncFailure.server }
             throw SyncFailure.epochChanged(epoch)

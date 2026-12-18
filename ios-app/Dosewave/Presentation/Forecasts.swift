@@ -39,6 +39,10 @@ actor Forecasts {
         data.activityTrace(for: product, now: now)
     }
 
+    func change(_ data: JournalData, adding entry: Intake, product: Product) -> EntryChange? {
+        data.change(adding: entry, product: product)
+    }
+
     func preview(_ data: JournalData, product: Product, date: Date, servings: Double, bedtime: Date) -> (lines: [EffectTrace], caffeineAtBedtime: Bool)? {
         data.preview(product: product, date: date, servings: servings, bedtime: bedtime)
     }

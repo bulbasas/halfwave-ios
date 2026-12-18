@@ -1224,5 +1224,81 @@
  "Replace the journal on this iPhone with the account's": {
   "ru": "Заменить журнал на этом iPhone журналом из аккаунта",
   "lt": "Pakeisti šio „iPhone“ žurnalą paskyros žurnalu"
+ },
+ "Estimated peak": {
+  "ru": "Расчётный пик",
+  "lt": "Numatoma viršūnė"
+ },
+ "Known totals today": {
+  "ru": "Известное количество за сегодня",
+  "lt": "Žinomas šios dienos kiekis"
+ },
+ "With this entry": {
+  "ru": "С этой записью",
+  "lt": "Su šiuo įrašu"
+ },
+ "Without it": {
+  "ru": "Без неё",
+  "lt": "Be jo"
+ },
+ "15 min ago": {
+  "ru": "15 мин назад",
+  "lt": "Prieš 15 min."
+ },
+ "1 hour ago": {
+  "ru": "Час назад",
+  "lt": "Prieš valandą"
+ },
+ "Increase": {
+  "ru": "Увеличить",
+  "lt": "Padidinti"
+ },
+ "Decrease": {
+  "ru": "Уменьшить",
+  "lt": "Sumažinti"
+ },
+ "Nothing found": {
+  "ru": "Ничего не найдено",
+  "lt": "Nieko nerasta"
+ },
+ "Keep your journal on the server?": {
+  "ru": "Хранить журнал на сервере?",
+  "lt": "Saugoti žurnalą serveryje?"
+ },
+ "Your journal holds information about your health: what you take, how much and when.": {
+  "ru": "В вашем журнале есть сведения о здоровье: что вы принимаете, сколько и когда.",
+  "lt": "Jūsų žurnale yra informacijos apie sveikatą: ką vartojate, kiek ir kada."
+ },
+ "To sync it between your devices and let assistants you connect use it, Halfwave keeps it on its server. Nothing from this journal is sent there until you agree.": {
+  "ru": "Чтобы журнал синхронизировался между вашими устройствами и был доступен подключённым вами ассистентам, Halfwave хранит его на своём сервере. Пока вы не согласитесь, ничего из журнала туда не отправляется.",
+  "lt": "Kad žurnalas būtų sinchronizuojamas tarp jūsų įrenginių ir juo galėtų naudotis jūsų prijungti asistentai, Halfwave jį saugo savo serveryje. Kol nesutiksite, iš žurnalo ten nieko nesiunčiama."
+ },
+ "You can withdraw this consent at any time by deleting your account in Settings.": {
+  "ru": "Согласие можно отозвать в любой момент, удалив аккаунт в настройках.",
+  "lt": "Sutikimą galite bet kada atšaukti ištrindami paskyrą nustatymuose."
+ },
+ "Privacy policy": {
+  "ru": "Политика конфиденциальности",
+  "lt": "Privatumo politika"
+ },
+ "I agree": {
+  "ru": "Согласен",
+  "lt": "Sutinku"
+ },
+ "Stay without an account": {
+  "ru": "Остаться без аккаунта",
+  "lt": "Likti be paskyros"
+ },
+ "Could not save your agreement. Check the connection and try again.": {
+  "ru": "Не удалось сохранить согласие. Проверьте соединение и попробуйте снова.",
+  "lt": "Nepavyko išsaugoti sutikimo. Patikrinkite ryšį ir bandykite dar kartą."
+ },
+ "Not saved to the server until you agree": {
+  "ru": "Не сохраняется на сервере, пока вы не согласитесь",
+  "lt": "Neišsaugoma serveryje, kol nesutiksite"
+ },
+ "Review": {
+  "ru": "Посмотреть",
+  "lt": "Peržiūrėti"
  }
 }

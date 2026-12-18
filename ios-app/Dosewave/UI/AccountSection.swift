@@ -6,6 +6,9 @@ import SwiftUI
 struct AccountSection: View {
     @Environment(AccountService.self) private var service
     @State private var confirmingDelete = false
+    /// The consent screen (ConsentView): opens by itself when sync waits for the consent; swiped away, it comes back
+    /// from the "Review" button.
+    @State private var askingConsent = false
 
     var body: some View {
         Section {
@@ -22,13 +25,18 @@ struct AccountSection: View {
                 Button("Sign in with Apple") { Task { await service.signInWithApple() } }
                 Button("Continue with Google") { Task { await service.signInWithGoogle() } }
             }
-            if let message = service.message { Text(message).font(.subheadline).foregroundStyle(Theme.amber) }
+            if let message = service.message { Text(message).font(.subheadline).foregroundStyle(Theme.warning) }
         } header: { Text("Account") } footer: {
             Text(service.signedIn ? "Deleting the account removes what is stored on the server. The journal on this iPhone stays."
                                   : "Optional. Your journal stays on this iPhone either way.")
         }
+        .listRowBackground(Theme.card)
         .disabled(service.busy)
         .task { await service.refresh() }
+        .onChange(of: service.sync, initial: true) { _, status in
+            if status == .consent { askingConsent = true }
+        }
+        .sheet(isPresented: $askingConsent) { ConsentView() }
     }
 
     /// One line about journal sync, or the first-sign-in question.
@@ -40,6 +48,9 @@ struct AccountSection: View {
             Text("Syncing…").foregroundStyle(.secondary)
         case .synced(let date):
             LabeledContent("Last synced", value: date.formatted(date: .abbreviated, time: .shortened))
+        case .consent:
+            Text("Not saved to the server until you agree").font(.subheadline).foregroundStyle(.secondary)
+            Button("Review") { askingConsent = true }
         case .choice(let otherAccount):
             if otherAccount {
                 Text("This iPhone's journal was last synced with another account. Combine it with this account, or replace it with this account's journal?")
@@ -55,7 +66,7 @@ struct AccountSection: View {
                 }
             }
         case .failed(let reason):
-            Text(reason).font(.subheadline).foregroundStyle(Theme.amber)
+            Text(reason).font(.subheadline).foregroundStyle(Theme.warning)
         }
         if let notice = service.syncNotice { Text(notice).font(.subheadline).foregroundStyle(.secondary) }
     }

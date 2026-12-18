@@ -63,6 +63,21 @@ final class AccountClientTests: XCTestCase {
         XCTAssertTrue(server.requests.allSatisfy { $0.value(forHTTPHeaderField: "Authorization") == "Bearer hws_1" })
     }
 
+    func testTheConsentIsReadAndGiven() async throws {
+        let server = Server()
+        server.answers = [(200, #"{"ok":true,"account":{"id":"a-1","consent":null}}"#),
+                          (200, #"{"ok":true,"consent":{"at":"2026-12-18T20:40:00+00:00","version":"2026-12-18"}}"#),
+                          (200, #"{"ok":true,"account":{"id":"a-1","consent":{"at":"2026-12-18T20:40:00+00:00","version":"2026-12-18"}}}"#)]
+        let before = try await AccountClient.account(session, base: base, transport: server.transport)
+        XCTAssertFalse(before.consented)
+        try await AccountClient.agree(session, base: base, transport: server.transport)
+        let after = try await AccountClient.account(session, base: base, transport: server.transport)
+        XCTAssertEqual(after, AccountClient.Account(id: "a-1", email: nil, consented: true))
+        XCTAssertEqual(server.requests.map { ($0.httpMethod ?? "") + " " + ($0.url?.path ?? "") },
+                       ["GET /api/me", "POST /api/consent", "GET /api/me"])
+        XCTAssertEqual(server.requests[1].value(forHTTPHeaderField: "Authorization"), "Bearer hws_1")
+    }
+
     func testFailuresAreToldApart() async {
         let server = Server()
         func failure(_ status: Int?, _ body: String = "{}") async -> AccountClient.Failure? {
@@ -74,6 +89,7 @@ final class AccountClientTests: XCTestCase {
         seen = await failure(400); XCTAssertEqual(seen, .refused)
         seen = await failure(401); XCTAssertEqual(seen, .signedOut)
         seen = await failure(403, #"{"ok":false,"error":"account_deleted"}"#); XCTAssertEqual(seen, .deleted)
+        seen = await failure(403, #"{"ok":false,"error":"consent_required"}"#); XCTAssertEqual(seen, .consentRequired)
         seen = await failure(503); XCTAssertEqual(seen, .server)
         seen = await failure(200, #"{"ok":false}"#); XCTAssertEqual(seen, .server)
         seen = await failure(200, #"{"ok":true}"#); XCTAssertEqual(seen, .server)

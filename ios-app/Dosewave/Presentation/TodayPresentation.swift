@@ -52,6 +52,36 @@ struct TodayPresentation {
     var axis: String
     var reminders: [JournalReminder]
 
+    /// Five times spread over the day, for the labels under a chart.
+    static func axis(_ interval: DateInterval, calendar: Calendar = .current) -> String {
+        [0, 1, 2, 3, 4].map { i in
+            JournalFormat.time(interval.start.addingTimeInterval(interval.duration * Double(i) / 4), calendar: calendar)
+        }.joined(separator: "     ")
+    }
+
+    /// Amounts recorded today per substance, as History counts them: known amounts only, medicines left out.
+    func knownTotals(_ data: JournalData) -> [KnownTotal] {
+        day.summaryEntries.knownTotalsByIngredient.compactMap { id, total in
+            data.reader.ingredients[id].map { KnownTotal(ingredient: $0, amount: total.amount, unit: total.unit) }
+        }.sorted { $0.name.localizedCaseInsensitiveCompare($1.name) == .orderedAscending }
+    }
+
+    /// Where the recorded entries stand on the day's axis, 0...1.
+    var entryFractions: [Double] {
+        guard let interval = Calendar.current.dateInterval(of: .day, for: day.date) else { return [] }
+        return facts.map { ($0.intake.startH - interval.start.epochHours) * 3600 / interval.duration }.filter { (0...1).contains($0) }
+    }
+
+    /// Potential benefits open the day; a day with side effects only opens with those.
+    var leadingTraces: [EffectTrace] {
+        let benefits = traces.filter { !$0.side }
+        return benefits.isEmpty ? traces : benefits
+    }
+
+    var furtherTraces: [EffectTrace] { traces.contains { !$0.side } ? traces.filter(\.side) : [] }
+
+    var nowFraction: Double? { markers.first { $0.id == "now" }?.fraction }
+
     var sharedExclusionExplanation: String? {
         guard traces.isEmpty, exclusions.count > 1, let reason = exclusions.first?.reason,
               exclusions.dropFirst().allSatisfy({ $0.reason == reason }) else { return nil }
@@ -80,14 +110,20 @@ struct TodayPresentation {
             markers.append(.init(id: "workout-\(w.startH)", fraction: (w.startH - from) / (to - from),
                                  label: JournalFormat.text("Workout") + " · " + JournalFormat.time(Date(timeIntervalSince1970: w.startH * 3600))))
         }
-        axis = [0, 1, 2, 3, 4].map { i in
-            JournalFormat.time(interval.start.addingTimeInterval(interval.duration * Double(i) / 4), calendar: calendar)
-        }.joined(separator: "     ")
+        axis = Self.axis(interval, calendar: calendar)
         var ctx = data.context
         ctx.intakes = ctx.intakes.filter(data.policy.allowsCombinationNote)
         combinations = ((try? Journal.interactionNotes(data.ingredients, ctx: ctx, from: from, to: to, asOf: date.timeIntervalSince1970 / 3600)) ?? [])
             .filter { $0.ingredients.allSatisfy { $0 == "ethanol" || data.policy.allowsIngredient($0) } }
     }
+}
+
+struct KnownTotal: Identifiable {
+    var ingredient: Ingredient
+    var amount: Double
+    var unit: String
+    var id: String { ingredient.id }
+    var name: String { ingredient.name.display }
 }
 
 struct EffectHighlight {
@@ -109,6 +145,9 @@ struct EffectHighlight {
         case .bedtime: return JournalFormat.text("Find your usual bedtime on the chart.")
         }
     }
+
+    /// The time to name in large type. None for what remains at bedtime: there the question is the bedtime, not the peak.
+    var peakDate: Date? { timing == .bedtime ? nil : trace.peakDate }
 
     static func forDay(_ traces: [EffectTrace], at now: Double) -> [Self] {
         [false, true].compactMap { side in

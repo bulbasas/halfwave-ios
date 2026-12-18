@@ -27,13 +27,13 @@ struct DosewaveApp: App {
         RootView()
             .environment(model)
             .environment(account)
-            .tint(Theme.pulse)
+            .tint(Theme.accent)
             .task { account.attach(model) }
             .onChange(of: model.revision) { _, _ in account.journalChanged() }
         #else
         RootView()
             .environment(model)
-            .tint(Theme.pulse)
+            .tint(Theme.accent)
         #endif
     }
 }

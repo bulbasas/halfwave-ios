@@ -138,8 +138,29 @@ struct EffectTrace: Identifiable {
     var axisStart: Double { line.times.first ?? 0 }
     var axisEnd: Double { line.times.last ?? 0 }
 
+    /// The estimated peak of the day. A curve highest at the edge of the day peaks outside it: no time to name.
+    var peakDate: Date? {
+        line.peak.t == axisStart || line.peak.t == axisEnd ? nil : Date(epochHours: line.peak.t)
+    }
+
+    /// The stretches where the curve stands above the axis, each with the point it rises from and returns to.
+    /// Along the axis there is no effect to draw.
+    var stretches: [[Point]] {
+        var out: [[Point]] = [], open: [Point] = []
+        for (i, point) in points.enumerated() {
+            if point.y > 0.01 {
+                if open.isEmpty, i > 0 { open.append(points[i - 1]) }
+                open.append(point)
+            } else if !open.isEmpty {
+                out.append(open + [point])
+                open = []
+            }
+        }
+        return open.isEmpty ? out : out + [open]
+    }
+
     func chartDescription(reference: Bool) -> String {
-        if !reference && (line.peak.t == axisStart || line.peak.t == axisEnd) {
+        if !reference && peakDate == nil {
             return name + " · " + ingredient.name.display
         }
         let at = reference ? JournalFormat.text("Hours after the entry · %@", JournalFormat.number(line.peak.t))

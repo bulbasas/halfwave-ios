@@ -15,6 +15,9 @@ enum AccountClient {
     struct Account: Equatable {
         let id: String
         let email: String?
+        /// The person agreed that the journal is kept on the server (`consent` of /api/me). Until then sync sends
+        /// nothing and the app shows its consent screen (docs/web-sync-api.md "Consent to keeping the journal").
+        var consented = false
     }
 
     enum Failure: Error, Equatable {
@@ -26,6 +29,8 @@ enum AccountClient {
         case signedOut
         /// The account was deleted; it cannot be opened again.
         case deleted
+        /// The account has not agreed yet to keeping its journal on the server.
+        case consentRequired
         case server
     }
 
@@ -73,7 +78,12 @@ enum AccountClient {
     static func account(_ session: Session, base: URL, transport: Transport) async throws -> Account {
         let answer = try await send("api/me", "GET", token: session.token, base: base, transport: transport)
         guard let account = answer["account"] as? [String: Any], let id = account["id"] as? String else { throw Failure.server }
-        return Account(id: id, email: account["email"] as? String)
+        return Account(id: id, email: account["email"] as? String, consented: account["consent"] is [String: Any])
+    }
+
+    /// The person agreed on the consent screen: the journal may be kept on the server from now on.
+    static func agree(_ session: Session, base: URL, transport: Transport) async throws {
+        _ = try await send("api/consent", "POST", token: session.token, base: base, transport: transport)
     }
 
     /// Ends this session on the server. The caller forgets the token whatever the answer is.
@@ -113,6 +123,7 @@ enum AccountClient {
         case 400: throw Failure.refused
         case 401: throw Failure.signedOut
         case 403 where answer["error"] as? String == "account_deleted": throw Failure.deleted
+        case 403 where answer["error"] as? String == "consent_required": throw Failure.consentRequired
         default: throw Failure.server
         }
     }

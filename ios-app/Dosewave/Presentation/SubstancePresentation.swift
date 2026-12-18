@@ -138,4 +138,26 @@ extension JournalData {
         }
         return (lines, remaining)
     }
+
+    /// The day's curves with a new entry and without it, for the entry exactly as it is being recorded.
+    func change(adding entry: Intake, product: Product) -> EntryChange? {
+        guard policy.allowsProduct(product), policy.allowsIntake(entry),
+              let day = Calendar.current.dateInterval(of: .day, for: Date(epochHours: entry.startH)) else { return nil }
+        var copy = self
+        copy.context.intakes.append(entry)
+        let from = day.start.epochHours, to = day.end.epochHours
+        let touched = Set(reader.read(entry).filter { $0.amount != nil }.map(\.ingredientId))
+        let after = copy.lines(from: from, to: to, now: entry.startH).filter { touched.contains($0.ingredient.id) }
+        guard !after.isEmpty else { return nil }
+        let ids = Set(after.map(\.id))
+        return EntryChange(before: lines(from: from, to: to, now: entry.startH).filter { ids.contains($0.id) }, after: after,
+                           at: (entry.startH - from) / (to - from))
+    }
+}
+
+struct EntryChange {
+    var before: [EffectTrace]
+    var after: [EffectTrace]
+    /// Where the new entry stands on the day's axis, 0...1.
+    var at: Double
 }

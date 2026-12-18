@@ -49,6 +49,9 @@ struct EntryDraft {
         original == nil && calendar.isDate(openingDate, inSameDayAs: now)
     }
 
+    /// The quick choices of a new entry: now, 15 minutes ago, an hour ago.
+    mutating func choose(minutesAgo minutes: Int, now: Date) { date = now.addingTimeInterval(Double(-60 * minutes)) }
+
     mutating func chooseYesterday(now: Date, calendar: Calendar = .current) {
         guard canChooseYesterday(now: now, calendar: calendar),
               let yesterday = calendar.date(byAdding: .day, value: -1, to: calendar.startOfDay(for: now)) else { return }
@@ -59,6 +62,20 @@ struct EntryDraft {
            calendar.isDate(target, inSameDayAs: yesterday) {
             date = target
         }
+    }
+
+    /// The amounts are the question itself when the entry is a plain amount or the product does not know its own.
+    var asksAmountFirst: Bool { directAmount || (!product.items.isEmpty && product.items.allSatisfy { $0.amount == nil }) }
+
+    /// Half a serving up or down. Never below half: zero servings is not an entry.
+    mutating func stepCount(_ direction: Int) {
+        let current = JournalFormat.parse(count) ?? 0
+        count = JournalFormat.input(max(0.5, ((current * 2).rounded() + Double(direction.signum())) / 2))
+    }
+
+    /// Everything the estimate depends on, so that a view recalculates it only when one of these changes.
+    var estimateKey: [String] {
+        [String(date.timeIntervalSince1970), count, String(unknown), String(food), volume, strength, minutes] + amounts
     }
 
     func entry(now: Date) -> Intake? {

@@ -14,6 +14,9 @@ final class AccountService {
         case off, syncing, synced(Date)
         /// The first-sign-in question; `otherAccount`: this iPhone's journal was last synced with another account.
         case choice(otherAccount: Bool)
+        /// The account has not agreed yet to keeping its journal on the server: nothing is sent until it does
+        /// (UI/ConsentView.swift). The journal on this iPhone is not touched.
+        case consent
         case failed(String)
     }
 
@@ -94,6 +97,26 @@ final class AccountService {
         try? await AccountClient.signOut(session, base: base, transport: transport)
     }
 
+    /// The person agreed on the consent screen: the server records it, then sync starts with what waited.
+    func agree() async {
+        guard let current = session, !busy else { return }
+        busy = true
+        message = nil
+        var agreed = false
+        do {
+            try await AccountClient.agree(current, base: base, transport: transport)
+            if session == current, let who = account {
+                account = AccountClient.Account(id: who.id, email: who.email, consented: true)
+                agreed = true
+            }
+        }
+        catch AccountClient.Failure.signedOut { forget(); message = String(localized: "The session ended. Sign in again.") }
+        catch AccountClient.Failure.deleted { forgetSync(); forget(); message = String(localized: "This account was deleted.") }
+        catch { message = String(localized: "Could not save your agreement. Check the connection and try again.") }
+        busy = false
+        if agreed { await syncNow() }
+    }
+
     /// Deletes the account and everything synced to the server. The journal on this iPhone stays.
     func deleteAccount() async {
         guard let session else { return }
@@ -134,9 +157,12 @@ final class AccountService {
         var choice = choice
         repeat {
             again = false
-            if account == nil { await refresh() }
+            // Before the consent the account is asked again each time: it may have agreed on the website meanwhile.
+            if account == nil || account?.consented == false { await refresh() }
             guard let current = session else { return }
             guard let account else { sync = .failed(String(localized: "Not synced. Try again later.")); return }
+            // Nothing of the journal goes to the server before the person agrees (UI/ConsentView.swift).
+            guard account.consented else { sync = .consent; return }
             guard model.recovery == nil else { return }
             let engine = syncEngine(for: account.id, model: model)
             sync = .syncing
@@ -198,6 +224,11 @@ final class AccountService {
         case .offline: sync = .failed(String(localized: "Not synced: no connection."))
         case .rateLimited: sync = .failed(String(localized: "Too many changes today. Sync continues tomorrow."))
         case .failed: sync = .failed(String(localized: "Not synced. Try again later."))
+        case .consentRequired:
+            // The server holds no consent after all (the answer of /api/me was older): ask again, send nothing.
+            if let who = account { account = AccountClient.Account(id: who.id, email: who.email, consented: false) }
+            sync = .consent
+            return
         case .signedOut:
             forget()
             message = String(localized: "The session ended. Sign in again.")

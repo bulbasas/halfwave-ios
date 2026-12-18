@@ -22,24 +22,24 @@ struct ScanView: View {
                     if let image {
                         Image(uiImage: image).resizable().scaledToFit()
                             .frame(maxHeight: 340)
-                            .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                            .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.card, style: .continuous))
                             .overlay { if busy { ScanSweep() } }
                     } else {
                         VStack(spacing: 12) {
-                            IconBadge(systemImage: "camera.viewfinder", color: Theme.pulse, size: 64)
+                            SceneImage(name: "scan-label", size: 132)
                             Text("Take a photo of the ingredients on the pack — straight on, without glare.")
                                 .multilineTextAlignment(.center).font(.body).foregroundStyle(Theme.muted)
                         }
                         .padding(24)
                         .frame(maxWidth: .infinity, minHeight: 240)
-                        .background(Theme.bg2, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                        .background(Theme.card, in: RoundedRectangle(cornerRadius: Theme.Radius.card, style: .continuous))
                     }
                     if busy { Text("Reading the label…").font(.body).foregroundStyle(Theme.muted) }
-                    if let error { Text(error).font(.body).foregroundStyle(Theme.amber).multilineTextAlignment(.center) }
+                    if let error { Text(error).font(.body).foregroundStyle(Theme.warning).multilineTextAlignment(.center) }
                     HStack(spacing: 12) {
                         if UIImagePickerController.isSourceTypeAvailable(.camera),
                            Bundle.main.object(forInfoDictionaryKey: "NSCameraUsageDescription") != nil {
-                            PillButton(title: "Camera", systemImage: "camera", tint: Theme.pulse, filled: true) { showCamera = true }
+                            Button { showCamera = true } label: { Label("Camera", systemImage: "camera") }.buttonStyle(PrimaryButtonStyle())
                         }
                         PhotosPicker(selection: $pick, matching: .images) {
                             Label("From photos", systemImage: "photo").font(.body.weight(.semibold))
@@ -185,12 +185,12 @@ private struct ScanSweep: View {
     @State private var phase: CGFloat = -1
     var body: some View {
         GeometryReader { geo in
-            LinearGradient(colors: [.clear, Theme.pulse.opacity(0.3), .clear], startPoint: .top, endPoint: .bottom)
+            LinearGradient(colors: [.clear, Theme.accent.opacity(0.3), .clear], startPoint: .top, endPoint: .bottom)
                 .frame(height: 80)
                 .offset(y: phase * geo.size.height)
                 .onAppear { withAnimation(.easeInOut(duration: 1.4).repeatForever(autoreverses: true)) { phase = 1 } }
         }
-        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+        .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.card, style: .continuous))
         .allowsHitTesting(false)
     }
 }

@@ -190,6 +190,23 @@
     "%lld%%": {
       "shouldTranslate": false
     },
+    "1 hour ago": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Час назад"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prieš valandą"
+          }
+        }
+      }
+    },
     "1 serving": {
       "localizations": {
         "ru": {
@@ -202,6 +219,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "1 porcija"
+          }
+        }
+      }
+    },
+    "15 min ago": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "15 мин назад"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prieš 15 min."
           }
         }
       }
@@ -941,6 +975,22 @@
         }
       }
     },
+    "Could not save your agreement. Check the connection and try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось сохранить согласие. Проверьте соединение и попробуйте снова."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nepavyko išsaugoti sutikimo. Patikrinkite ryšį ir bandykite dar kartą."
+          }
+        }
+      }
+    },
     "Could not save your changes.": {
       "extractionState": "manual",
       "localizations": {
@@ -1103,6 +1153,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dienos su įrašais: %@ iš 7"
+          }
+        }
+      }
+    },
+    "Decrease": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уменьшить"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sumažinti"
           }
         }
       }
@@ -1487,6 +1554,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pagal dienoraščio įrašus numatomas poveikis."
+          }
+        }
+      }
+    },
+    "Estimated peak": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Расчётный пик"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numatoma viršūnė"
           }
         }
       }
@@ -1914,6 +1998,22 @@
         }
       }
     },
+    "I agree": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Согласен"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sutinku"
+          }
+        }
+      }
+    },
     "I log medicines": {
       "localizations": {
         "ru": {
@@ -2009,6 +2109,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Atsižvelgta į užregistruotą pradinį lygį."
+          }
+        }
+      }
+    },
+    "Increase": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Увеличить"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padidinti"
           }
         }
       }
@@ -2115,6 +2232,22 @@
         }
       }
     },
+    "Keep your journal on the server?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хранить журнал на сервере?"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saugoti žurnalą serveryje?"
+          }
+        }
+      }
+    },
     "Known total · %@ · %@": {
       "extractionState": "manual",
       "localizations": {
@@ -2128,6 +2261,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Žinoma suma · %@ · %@"
+          }
+        }
+      }
+    },
+    "Known totals today": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Известное количество за сегодня"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žinomas šios dienos kiekis"
           }
         }
       }
@@ -2779,6 +2929,22 @@
         }
       }
     },
+    "Not saved to the server until you agree": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не сохраняется на сервере, пока вы не согласитесь"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neišsaugoma serveryje, kol nesutiksite"
+          }
+        }
+      }
+    },
     "Not sure — please check": {
       "localizations": {
         "ru": {
@@ -2839,6 +3005,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ne tas"
+          }
+        }
+      }
+    },
+    "Nothing found": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ничего не найдено"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nieko nerasta"
           }
         }
       }
@@ -3130,6 +3313,22 @@
       }
     },
     "Privacy": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Политика конфиденциальности"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privatumo politika"
+          }
+        }
+      }
+    },
+    "Privacy policy": {
       "localizations": {
         "ru": {
           "stringUnit": {
@@ -3526,6 +3725,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Atkurti ankstesnę įrašytą versiją"
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Посмотреть"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peržiūrėti"
           }
         }
       }
@@ -4061,6 +4276,22 @@
         }
       }
     },
+    "Stay without an account": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остаться без аккаунта"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Likti be paskyros"
+          }
+        }
+      }
+    },
     "Strength per dose": {
       "localizations": {
         "ru": {
@@ -4536,6 +4767,22 @@
         }
       }
     },
+    "To sync it between your devices and let assistants you connect use it, Halfwave keeps it on its server. Nothing from this journal is sent there until you agree.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы журнал синхронизировался между вашими устройствами и был доступен подключённым вами ассистентам, Halfwave хранит его на своём сервере. Пока вы не согласитесь, ничего из журнала туда не отправляется."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kad žurnalas būtų sinchronizuojamas tarp jūsų įrenginių ir juo galėtų naudotis jūsų prijungti asistentai, Halfwave jį saugo savo serveryje. Kol nesutiksite, iš žurnalo ten nieko nesiunčiama."
+          }
+        }
+      }
+    },
     "Today": {
       "localizations": {
         "ru": {
@@ -4833,6 +5080,40 @@
         }
       }
     },
+    "With this entry": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "С этой записью"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su šiuo įrašu"
+          }
+        }
+      }
+    },
+    "Without it": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без неё"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Be jo"
+          }
+        }
+      }
+    },
     "Workout": {
       "extractionState": "manual",
       "localizations": {
@@ -4916,6 +5197,22 @@
         }
       }
     },
+    "You can withdraw this consent at any time by deleting your account in Settings.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Согласие можно отозвать в любой момент, удалив аккаунт в настройках."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sutikimą galite bet kada atšaukti ištrindami paskyrą nustatymuose."
+          }
+        }
+      }
+    },
     "You noticed": {
       "extractionState": "manual",
       "localizations": {
@@ -4946,6 +5243,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dienoraščio atverti nepavyko. Pakeitimų įrašymas sustabdytas. Galite užverti „Halfwave“ ir bandyti vėliau."
+          }
+        }
+      }
+    },
+    "Your journal holds information about your health: what you take, how much and when.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В вашем журнале есть сведения о здоровье: что вы принимаете, сколько и когда."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jūsų žurnale yra informacijos apie sveikatą: ką vartojate, kiek ir kada."
           }
         }
       }

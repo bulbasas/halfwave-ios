@@ -37,10 +37,11 @@ struct SettingsView: View {
                             }
                             Button("Cancel", role: .cancel) {}
                         }
-                    if let msg = model.healthMessage { Text(msg).font(.subheadline).foregroundStyle(Theme.amber) }
+                    if let msg = model.healthMessage { Text(msg).font(.subheadline).foregroundStyle(Theme.warning) }
                 } header: { Text("Apple Health") } footer: {
                     if !model.state.settings.usesHealth { Text("Halfwave does not read from or write to Health. Entries imported earlier stay until you erase them.") }
                 }
+                .listRowBackground(Theme.card)
 
                 Section {
                     NavigationLink("Add a reminder") { ReminderEditor() }
@@ -64,6 +65,7 @@ struct SettingsView: View {
                         }
                     }
                 } header: { Text("Your reminders") }
+                .listRowBackground(Theme.card)
 
                 Section {
                     if let data = model.state.exportData() {
@@ -71,9 +73,9 @@ struct SettingsView: View {
                     }
                     Button("Import from a file") { importing = true }
                     NavigationLink("See an example") { ExampleDay() }.accessibilityIdentifier("settings.example")
-                    if let importError { Text(importError).font(.caption).foregroundStyle(Theme.pulse) }
+                    if let importError { Text(importError).font(.caption).foregroundStyle(Theme.danger) }
                 } header: { Text("Data") }
-                .listRowBackground(Theme.bg2)
+                .listRowBackground(Theme.card)
 
                 Section {
                     // iOS keeps a per-app language on the app's Settings page; the app follows it.
@@ -89,7 +91,7 @@ struct SettingsView: View {
                 } footer: {
                     Text("Halfwave follows the iPhone's language. To use another one just for Halfwave, tap above and choose Language.")
                 }
-                .listRowBackground(Theme.bg2)
+                .listRowBackground(Theme.card)
 
                 Section {
                     Link("Privacy", destination: AppLanguage.current.url(for: .privacy))
@@ -104,10 +106,10 @@ struct SettingsView: View {
                     }
                     .font(.subheadline).foregroundStyle(Theme.muted)
                 }
-                .listRowBackground(Theme.bg2)
+                .listRowBackground(Theme.card)
             }
-            .scrollContentBackground(.hidden)
-            .background(Theme.bg)
+            .tint(Theme.accent)
+            .warmList()
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -154,7 +156,7 @@ struct SettingsView: View {
                     : "Record medicines and the time you took them in your journal.")
                  : "Reading medications from Health needs iOS 26."))
         }
-        .listRowBackground(Theme.bg2)
+        .listRowBackground(Theme.card)
     }
 
     private func importState(_ result: Result<URL, Error>) {

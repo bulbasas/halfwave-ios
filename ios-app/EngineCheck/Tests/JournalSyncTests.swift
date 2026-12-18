@@ -27,6 +27,8 @@ final class JournalSyncTests: XCTestCase {
         var pageSize = 500
         var loseNextPushAnswer = false
         var accountDeleted = false
+        /// The account has not agreed yet to keeping its journal: pushes are refused (api/app/sync.py).
+        var consentMissing = false
 
         /// A change made on the web; nil deletes.
         func put(_ kind: String, _ id: String, _ data: JSONValue?) {
@@ -70,6 +72,7 @@ final class JournalSyncTests: XCTestCase {
                 guard request.value(forHTTPHeaderField: "X-Halfwave-Field-Mask") == "1",
                       let body = try? JSONDecoder().decode(JSONValue.self, from: request.httpBody ?? Data()),
                       case .array(let mutations)? = body["mutations"], mutations.count <= 200 else { return (400, ["ok": false]) }
+                if consentMissing { return (403, ["ok": false, "error": "consent_required"]) }
                 guard body["epoch"] == .string(epoch) else { return epochChanged() }
                 pushes.append(mutations)
                 let results = mutations.map(apply)
@@ -478,6 +481,19 @@ final class JournalSyncTests: XCTestCase {
         let deleted = await phone.engine(server).run(token: "t")
         XCTAssertEqual(deleted, .deleted)
         XCTAssertNil(phone.saved)
+    }
+
+    @MainActor func testARefusedConsentStopsTheRunAndSendsNothing() async throws {
+        let server = Server()
+        server.consentMissing = true
+        var journal = AppState()
+        journal.products = [coffee]
+        journal.intakes = [intake("i-1", 490_001)]
+        let phone = Phone(journal)
+        let outcome = await phone.engine(server).run(token: "t")
+        XCTAssertEqual(outcome, .consentRequired)
+        XCTAssertTrue(server.pushes.isEmpty)
+        XCTAssertTrue(server.rows.isEmpty)
     }
 
     @MainActor func testTheWebsClearMarkersStay() async throws {
